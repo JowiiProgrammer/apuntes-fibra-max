@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 127,
+  "version": 128,
   "sections": [
     {
       "id": "tarifas",
@@ -898,7 +898,7 @@
             },
             {
               "id": "altas-n-forma-pago",
-              "md": "Normalmente es **Banco**, con el **IBAN** que puso en la web. Si el número de cuenta no es correcto, pon forma de pago **tarjeta** y reclama el número de cuenta al abonado.",
+              "md": "Normalmente es **Banco**, con el **IBAN** que puso en la web. Lo copias del detalle del alta (**Ver**) con su botón de copiar. Sale **siempre**, también en las altas con **pago en recepción**.\n\nSi el número de cuenta no es correcto, pon forma de pago **tarjeta** y reclama el número de cuenta al abonado.",
               "type": "callout",
               "title": "Forma de pago",
               "variant": "info"
@@ -991,7 +991,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-11-30"
         },
         {
           "id": "altas-familias",
