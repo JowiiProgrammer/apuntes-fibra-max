@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 128,
+  "version": 129,
   "sections": [
     {
       "id": "tarifas",
@@ -562,6 +562,13 @@
                 }
               ],
               "start": 1
+            },
+            {
+              "id": "altas-n-falta-mp",
+              "type": "callout",
+              "variant": "danger",
+              "title": "Si sale en rojo «Falta: DATOS MATCHPOINT»",
+              "md": "En la lista de **Altas web**, ese aviso quiere decir que **los datos de esa alta todavía no se han pasado a Matchpoint**. Pásalos siguiendo los pasos de este apartado."
             },
             {
               "id": "altas-shot-erp",
