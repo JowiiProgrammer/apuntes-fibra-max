@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 130,
+  "version": 131,
   "sections": [
     {
       "id": "tarifas",
@@ -606,6 +606,13 @@
               ]
             },
             {
+              "id": "altas-n-menores",
+              "type": "callout",
+              "variant": "info",
+              "title": "Altas de menores: la autorización",
+              "md": "Si el alta es de un **menor**, hace falta su **autorización**. Cuando la tengas, **envíasela a Carlos Huertas**: él es quien las guarda. Hasta entonces, el alta no se puede marcar como **Completado**."
+            },
+            {
               "id": "altas-shot-erp",
               "alt": "Cuadro de mando, Control abonados, Altas web",
               "src": "/capturas/erp-altas-web.png",
@@ -1027,7 +1034,8 @@
               "id": "altas-n-despues",
               "type": "checklist",
               "items": [
-                "Agrega el contacto del cliente al teléfono"
+                "Agrega el contacto del cliente al teléfono",
+                "Si es menor: enviar la autorización a Carlos Huertas (él la guarda)"
               ],
               "title": "Al terminar"
             }
