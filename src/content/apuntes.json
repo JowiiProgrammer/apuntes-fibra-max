@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 126,
+  "version": 127,
   "sections": [
     {
       "id": "tarifas",
@@ -2999,18 +2999,18 @@
               "title": "Recoge los datos"
             },
             {
-              "md": "Envía estos datos por email a **Anna Canal**: es quien hace las facturas.",
-              "title": "Envíaselos a Anna Canal"
+              "md": "Envía estos datos por email a **Mónica**: es quien hace las facturas.",
+              "title": "Envíaselos a Mónica"
             },
             {
-              "md": "Mejor si pones al cliente en **copia oculta**, porque le llegará la factura cuando Anna la haya hecho.",
+              "md": "Mejor si pones al cliente en **copia oculta**, porque le llegará la factura cuando Mónica la haya hecho.",
               "title": "Copia oculta al cliente"
             }
           ]
         }
       ],
       "children": [],
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-30"
     },
     {
       "id": "tareas",
@@ -3771,6 +3771,7 @@
         {
           "id": "fitness-unlimited",
           "note": "Entre semana 6–23 h · fines de semana 7–21 h y festivos",
+          "alias": "Fitness Unlimited",
           "label": "Fitness Ilimitado",
           "values": {
             "anual": 500,
@@ -3779,12 +3780,12 @@
             "trimestral": 175
           },
           "centros": "Todos",
-          "matricula": true,
-          "alias": "Fitness Unlimited"
+          "matricula": true
         },
         {
           "id": "fitness-sunrise",
           "note": "Entre semana 6–16 h (última entrada 16 h, salida 17 h) · fines de semana 7–21 h y festivos",
+          "alias": "Fitness Sunrise",
           "label": "Fitness de mañanas + fin de semana",
           "values": {
             "anual": 400,
@@ -3793,20 +3794,19 @@
             "trimestral": 150
           },
           "centros": "Todos",
-          "matricula": true,
-          "alias": "Fitness Sunrise"
+          "matricula": true
         },
         {
           "id": "fitness-weekend",
           "note": "Fines de semana 7–21 h y festivos · acceso fuera de horario: suplemento de 6 €",
+          "alias": "Fitness Weekend",
           "label": "Fin de semana",
           "values": {
             "anual": 250,
             "mensual": 29
           },
           "centros": "Todos",
-          "matricula": true,
-          "alias": "Fitness Weekend"
+          "matricula": true
         }
       ],
       "title": "Fitness",
@@ -3840,13 +3840,13 @@
         {
           "id": "fp-unlimited",
           "note": "Entre semana 6–23 h · fines de semana 7–21 h y festivos · pádel con reserva de pista",
+          "alias": "Fitness & Pádel Unlimited",
           "label": "Pádel + Gym",
           "values": {
             "mensual": 90
           },
           "centros": "Cabrera",
-          "matricula": true,
-          "alias": "Fitness & Pádel Unlimited"
+          "matricula": true
         }
       ],
       "title": "Fitness + Pádel",
@@ -3899,13 +3899,13 @@
         {
           "id": "fitness-unlimited-familias",
           "note": "Horario completo: entre semana 6–23 h · fines de semana 7–21 h y festivos",
+          "alias": "Fitness Unlimited Familias",
           "label": "Fitness Ilimitado Familias",
           "values": {
             "mensual": 49
           },
           "centros": "Todos",
-          "matricula": true,
-          "alias": "Fitness Unlimited Familias"
+          "matricula": true
         }
       ],
       "title": "Familias",
