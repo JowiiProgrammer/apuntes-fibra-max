@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 131,
+  "version": 132,
   "sections": [
     {
       "id": "tarifas",
@@ -564,53 +564,68 @@
               "start": 1
             },
             {
-              "id": "altas-n-falta-mp",
+              "id": "altas-n-colores",
               "type": "callout",
-              "variant": "danger",
+              "variant": "info",
+              "title": "Colores del pago en Altas web",
+              "md": "En la columna de **pago** de **Altas web** cada alta sale con un color:\n\n- **Verde · Pagado Transferencia**\n- **Azul · Pagado Tarjeta**\n- **Amarillo · Pagado Efectivo**\n- **Rojo · Pendiente de pago en recepción**, con el **importe pendiente**. Al lado tiene un **check**: márcalo cuando lo cobres y pasa a pagado con el importe cobrado."
+            },
+            {
+              "id": "altas-n-shot-colores",
+              "type": "screenshot",
+              "src": "/capturas/erp-altas-colores-pago.png",
+              "alt": "Columna de pago de Altas web con los colores de cada forma de pago",
+              "caption": "Altas web: rojo = pendiente en recepción (con su check), azul = tarjeta, verde = transferencia.",
+              "annotations": []
+            },
+            {
+              "id": "altas-n-falta-mp",
+              "md": "En la lista de **Altas web** hay dos checks por alta:\n\n1. **Datos Matchpoint** (**1**): márcalo en cuanto hayas **metido los datos en Matchpoint**, **aunque falte algo** (la autorización del menor, el pago en recepción…).\n2. **Completado** (**2**): solo se puede marcar cuando ya está **todo hecho**. Mientras tanto, debajo sale en rojo lo que falta, por ejemplo **«Falta: Pago en Recepción y DATOS MATCHPOINT»**.",
+              "type": "callout",
               "title": "Columnas «Datos Matchpoint» y «Completado»",
-              "md": "En la lista de **Altas web** hay dos checks por alta:\n\n1. **Datos Matchpoint** (**1**): márcalo en cuanto hayas **metido los datos en Matchpoint**, **aunque falte algo** (la autorización del menor, el pago en recepción…).\n2. **Completado** (**2**): solo se puede marcar cuando ya está **todo hecho**. Mientras tanto, debajo sale en rojo lo que falta, por ejemplo **«Falta: Pago en Recepción y DATOS MATCHPOINT»**."
+              "variant": "danger"
             },
             {
               "id": "altas-n-shot-checks",
-              "type": "screenshot",
-              "src": "/capturas/erp-altas-datos-matchpoint.jpg",
               "alt": "Lista de Altas web con las columnas Completado y Datos Matchpoint",
+              "src": "/capturas/erp-altas-datos-matchpoint.jpg",
+              "type": "screenshot",
               "caption": "Altas web: check de Datos Matchpoint (1) y de Completado (2), con lo que falta en rojo.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 94,
+                  "w": 14.4,
                   "x": 18.6,
                   "y": 4,
-                  "w": 14.4,
-                  "h": 94
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 34.6,
-                  "y": 8
+                  "y": 8,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 94,
+                  "w": 14,
                   "x": 3,
                   "y": 4,
-                  "w": 14,
-                  "h": 94
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 1.6,
-                  "y": 8
+                  "y": 8,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "altas-n-menores",
+              "md": "Si el alta es de un **menor**, hace falta su **autorización**. Cuando la tengas, **envíasela a Carlos Huertas**: él es quien las guarda. Hasta entonces, el alta no se puede marcar como **Completado**.",
               "type": "callout",
-              "variant": "info",
               "title": "Altas de menores: la autorización",
-              "md": "Si el alta es de un **menor**, hace falta su **autorización**. Cuando la tengas, **envíasela a Carlos Huertas**: él es quien las guarda. Hasta entonces, el alta no se puede marcar como **Completado**."
+              "variant": "info"
             },
             {
               "id": "altas-shot-erp",
@@ -1019,8 +1034,8 @@
               "type": "steps",
               "items": [
                 {
-                  "title": "Marca los checks en Altas web",
-                  "md": "Vuelve a **Control abonados → Altas web**. En cuanto hayas metido los datos, marca **Datos Matchpoint**, aunque falte algo. Cuando ya esté todo (por ejemplo, el pago en recepción), marca **Completado**: pasa al **Histórico** con tu nombre en **Gestionada por**."
+                  "md": "Vuelve a **Control abonados → Altas web**. En cuanto hayas metido los datos, marca **Datos Matchpoint**, aunque falte algo. Cuando ya esté todo (por ejemplo, el pago en recepción), marca **Completado**: pasa al **Histórico** con tu nombre en **Gestionada por**.",
+                  "title": "Marca los checks en Altas web"
                 }
               ],
               "start": 11
@@ -1041,7 +1056,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-11-30"
+          "updatedAt": "2026-12-01"
         },
         {
           "id": "altas-familias",
@@ -3815,10 +3830,17 @@
     },
     {
       "id": "altas-datos-matchpoint",
-      "date": "2026-11-30",
-      "title": "Altas web: nueva columna «Datos Matchpoint»",
       "md": "En **Control abonados → Altas web** hay una columna nueva, **Datos Matchpoint**:\n\n- Márcala en cuanto **metas los datos en Matchpoint**, **aunque falte algo** (autorización del menor, pago en recepción…).\n- Cuando tengas **todos los checks**, ya te dejará marcar **Completado**.\n\nLo que falta sale en rojo debajo. Más en [Pasar el alta a Matchpoint](#altas-normales).",
-      "image": "/capturas/erp-altas-datos-matchpoint.jpg"
+      "date": "2026-11-30",
+      "image": "/capturas/erp-altas-datos-matchpoint.jpg",
+      "title": "Altas web: nueva columna «Datos Matchpoint»"
+    },
+    {
+      "id": "altas-colores-pago",
+      "date": "2026-12-01",
+      "title": "Altas web: el pago sale por colores",
+      "md": "En **Altas web** la forma de pago ya sale diferenciada:\n\n- **Transferencia:** verde\n- **Tarjeta:** azul\n- **Efectivo:** amarillo\n- **Pendiente de pago en recepción:** rojo, con el importe pendiente y su check para marcarlo al cobrar.\n\nMás en [Pasar el alta a Matchpoint](#altas-normales).",
+      "image": "/capturas/erp-altas-colores-pago.png"
     }
   ],
   "priceTables": [
