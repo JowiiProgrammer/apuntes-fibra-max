@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 133,
+  "version": 134,
   "sections": [
     {
       "id": "tarifas",
@@ -1676,118 +1676,105 @@
             {
               "id": "rd-pasos",
               "type": "steps",
-              "start": 1,
               "items": [
                 {
-                  "title": "Recibe el fichero",
-                  "md": "Cuando nos llega de administración el fichero de **recibos devueltos** del banco, descárgalo y guárdalo."
+                  "md": "Cuando nos llega de administración el fichero de **recibos devueltos** del banco, descárgalo y guárdalo.",
+                  "title": "Recibe el fichero"
                 },
                 {
-                  "title": "Matchpoint → Registrar devoluciones",
-                  "md": "Entra en Matchpoint: **Económicas → Devoluciones** y pulsa **Nueva devolución**. Se abre el asistente **Registrar devoluciones** de 4 pasos. **Hasta el último paso no se guarda nada.**"
+                  "md": "Entra en Matchpoint: **Económicas → Devoluciones** y pulsa **Nueva devolución**. Se abre el asistente **Registrar devoluciones** de 4 pasos. **Hasta el último paso no se guarda nada.**",
+                  "title": "Matchpoint → Registrar devoluciones"
                 },
                 {
-                  "title": "Paso 1 · Fichero del banco",
-                  "md": "- En **¿Cómo te llegan las devoluciones?** deja **Fichero del banco** (**1**). Si el banco solo da un PDF o un listado, elige **A mano** y marca los cargos devueltos uno a uno.\n- Pulsa **Seleccionar archivo** (**2**) y elige el fichero (.xml, .txt o .q19).\n- **Fecha de la devolución** (**3**): la que indica el banco. La **cuenta del club** no se toca.\n- Pulsa **Siguiente: revisar** (**4**)."
+                  "md": "- En **¿Cómo te llegan las devoluciones?** deja **Fichero del banco** (**1**). Si el banco solo da un PDF o un listado, elige **A mano** y marca los cargos devueltos uno a uno.\n- Pulsa **Seleccionar archivo** (**2**) y elige el fichero (.xml, .txt o .q19).\n- **Fecha de la devolución** (**3**): la que indica el banco. La **cuenta del club** no se toca.\n- Pulsa **Siguiente: revisar** (**4**).",
+                  "title": "Paso 1 · Fichero del banco"
                 }
-              ]
+              ],
+              "start": 1
             },
             {
               "id": "rd-shot-1",
-              "type": "screenshot",
-              "src": "/capturas/devoluciones-1-fichero.png",
               "alt": "Registrar devoluciones, paso 1: fichero del banco",
+              "src": "/capturas/devoluciones-1-fichero.png",
+              "type": "screenshot",
               "caption": "Paso 1: Fichero del banco (1), Seleccionar archivo (2), fecha (3) y Siguiente (4).",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 6.9,
+                  "w": 69,
                   "x": 3.9,
                   "y": 33.1,
-                  "w": 69,
-                  "h": 6.9
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 74.2,
-                  "y": 36.5
+                  "y": 36.5,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 5.5,
+                  "w": 25.8,
                   "x": 5.2,
                   "y": 56.2,
-                  "w": 25.8,
-                  "h": 5.5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 32.4,
-                  "y": 59
+                  "y": 59,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 4.5,
+                  "w": 10,
                   "x": 3.9,
                   "y": 78.6,
-                  "w": 10,
-                  "h": 4.5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 3,
                   "x": 15.3,
-                  "y": 80.8
+                  "y": 80.8,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 5,
+                  "w": 11.8,
                   "x": 86.4,
                   "y": 94.8,
-                  "w": 11.8,
-                  "h": 5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 4,
                   "x": 84.6,
-                  "y": 97.3
+                  "y": 97.3,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "rd-pasos-b",
               "type": "steps",
-              "start": 4,
               "items": [
                 {
-                  "title": "Paso 2 · Revisar",
-                  "md": "Comprueba que los **cargos** que salen son los del fichero y pulsa **Siguiente**."
+                  "md": "Comprueba que los **cargos** que salen son los del fichero y pulsa **Siguiente**.",
+                  "title": "Paso 2 · Revisar"
                 },
                 {
-                  "title": "Paso 3 · Gastos y opciones",
-                  "md": "- **Gastos que te ha cobrado el banco** (**1**): el total de esta devolución (es un gasto del club).\n- **Gastos a cargar al cliente por cada cargo devuelto** (**2**): **6**.\n- **Forma de pago en la que dejar los recibos devueltos** (**3**): **Efectivo**, para que no vuelvan a entrar en la próxima remesa.\n- **Abonar documentos…**: déjalo **sin marcar**.\n- Pulsa **Siguiente: confirmar** (**4**)."
+                  "md": "- **Gastos que te ha cobrado el banco**: **no se rellena**, déjalo vacío.\n- **Gastos a cargar al cliente por cada cargo devuelto** (**1**): aquí van los gastos, **6**.\n- **Forma de pago en la que dejar los recibos devueltos** (**2**): **Efectivo**, para que no vuelvan a entrar en la próxima remesa.\n- **Abonar documentos…**: déjalo **sin marcar**.\n- Pulsa **Siguiente: confirmar** (**3**).",
+                  "title": "Paso 3 · Gastos y opciones"
                 }
-              ]
+              ],
+              "start": 4
             },
             {
               "id": "rd-shot-2",
-              "type": "screenshot",
-              "src": "/capturas/devoluciones-2-gastos.png",
               "alt": "Registrar devoluciones, paso 3: gastos y opciones",
-              "caption": "Paso 3: gastos del banco (1), 6 € al cliente (2), forma de pago Efectivo (3) y Siguiente (4).",
+              "src": "/capturas/devoluciones-2-gastos.png",
+              "type": "screenshot",
+              "caption": "Paso 3: 6 € de gastos al cliente (1), forma de pago Efectivo (2) y Siguiente (3). Los gastos del banco no se rellenan.",
               "annotations": [
-                {
-                  "kind": "box",
-                  "x": 1.5,
-                  "y": 37.9,
-                  "w": 9.4,
-                  "h": 4.9
-                },
-                {
-                  "kind": "marker",
-                  "n": 1,
-                  "x": 12,
-                  "y": 40.3
-                },
                 {
                   "kind": "box",
                   "x": 23.2,
@@ -1797,7 +1784,7 @@
                 },
                 {
                   "kind": "marker",
-                  "n": 2,
+                  "n": 1,
                   "x": 33.7,
                   "y": 40.3
                 },
@@ -1810,7 +1797,7 @@
                 },
                 {
                   "kind": "marker",
-                  "n": 3,
+                  "n": 2,
                   "x": 24.6,
                   "y": 67.9
                 },
@@ -1823,7 +1810,7 @@
                 },
                 {
                   "kind": "marker",
-                  "n": 4,
+                  "n": 3,
                   "x": 83.8,
                   "y": 95.2
                 }
@@ -1832,108 +1819,108 @@
             {
               "id": "rd-pasos-c",
               "type": "steps",
-              "start": 6,
               "items": [
                 {
-                  "title": "Paso 4 · Confirmar",
-                  "md": "Revisa el resumen (cargos, importe, gastos y fecha) y pulsa **Registrar devolución** (**1**). Los recibos vuelven a **pendientes** en la ficha de cada cliente y pasan a forma de pago **Efectivo**."
+                  "md": "Revisa el resumen (cargos, importe, gastos y fecha) y pulsa **Registrar devolución** (**1**). Los recibos vuelven a **pendientes** en la ficha de cada cliente y pasan a forma de pago **Efectivo**.",
+                  "title": "Paso 4 · Confirmar"
                 }
-              ]
+              ],
+              "start": 6
             },
             {
               "id": "rd-shot-3",
-              "type": "screenshot",
-              "src": "/capturas/devoluciones-3-confirmar.png",
               "alt": "Registrar devoluciones, paso 4: confirmar",
+              "src": "/capturas/devoluciones-3-confirmar.png",
+              "type": "screenshot",
               "caption": "Paso 4: resumen y botón Registrar devolución (1).",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 7.3,
+                  "w": 13.8,
                   "x": 85.8,
                   "y": 89.8,
-                  "w": 13.8,
-                  "h": 7.3
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 84,
-                  "y": 93.4
+                  "y": 93.4,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "rd-pasos-d",
               "type": "steps",
-              "start": 7,
               "items": [
                 {
-                  "title": "Abre la devolución",
-                  "md": "Sale **«Devolución nº … registrada»**. Pulsa **Ver la devolución nº …** (**1**)."
+                  "md": "Sale **«Devolución nº … registrada»**. Pulsa **Ver la devolución nº …** (**1**).",
+                  "title": "Abre la devolución"
                 }
-              ]
+              ],
+              "start": 7
             },
             {
               "id": "rd-shot-4",
-              "type": "screenshot",
-              "src": "/capturas/devoluciones-4-registrada.png",
               "alt": "Devolución registrada con el botón Ver la devolución",
+              "src": "/capturas/devoluciones-4-registrada.png",
+              "type": "screenshot",
               "caption": "Devolución registrada: Ver la devolución (1).",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 10.7,
+                  "w": 15.5,
                   "x": 3.4,
                   "y": 81.7,
-                  "w": 15.5,
-                  "h": 10.7
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 20.3,
-                  "y": 87
+                  "y": 87,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "rd-pasos-e",
               "type": "steps",
-              "start": 8,
               "items": [
                 {
-                  "title": "Exporta a Excel",
-                  "md": "En la ficha de la devolución pulsa **Exportar** (**1**): es el Excel de las devoluciones que hay que pasar a Carlos Huertas (siguiente paso)."
+                  "md": "En la ficha de la devolución pulsa **Exportar** (**1**): es el Excel de las devoluciones que hay que pasar a Carlos Huertas (siguiente paso).",
+                  "title": "Exporta a Excel"
                 }
-              ]
+              ],
+              "start": 8
             },
             {
               "id": "rd-shot-5",
-              "type": "screenshot",
-              "src": "/capturas/devoluciones-5-ficha.png",
               "alt": "Ficha de la devolución con el botón Exportar",
+              "src": "/capturas/devoluciones-5-ficha.png",
+              "type": "screenshot",
               "caption": "Ficha de la devolución: Exportar (1). La lista de clientes de abajo se ha quitado de la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 6.3,
+                  "w": 5.6,
                   "x": 40.4,
                   "y": 90.7,
-                  "w": 5.6,
-                  "h": 6.3
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 38.6,
-                  "y": 93.8
+                  "y": 93.8,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "rd-error",
+              "md": "La devolución se puede eliminar desde **Devoluciones registradas** (enlace de arriba en Registrar devoluciones) y los recibos vuelven a cobrados.",
               "type": "callout",
-              "variant": "tip",
               "title": "¿Y si te equivocas?",
-              "md": "La devolución se puede eliminar desde **Devoluciones registradas** (enlace de arriba en Registrar devoluciones) y los recibos vuelven a cobrados."
+              "variant": "tip"
             },
             {
               "id": "rd-pasos-2",
