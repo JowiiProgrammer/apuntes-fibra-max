@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 134,
+  "version": 135,
   "sections": [
     {
       "id": "tarifas",
@@ -1776,43 +1776,43 @@
               "caption": "Paso 3: 6 € de gastos al cliente (1), forma de pago Efectivo (2) y Siguiente (3). Los gastos del banco no se rellenan.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 4.9,
+                  "w": 9.4,
                   "x": 23.2,
                   "y": 37.9,
-                  "w": 9.4,
-                  "h": 4.9
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 33.7,
-                  "y": 40.3
+                  "y": 40.3,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 4.9,
+                  "w": 22,
                   "x": 1.5,
                   "y": 65.5,
-                  "w": 22,
-                  "h": 4.9
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 24.6,
-                  "y": 67.9
+                  "y": 67.9,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 5.2,
+                  "w": 13.9,
                   "x": 85.6,
                   "y": 92.6,
-                  "w": 13.9,
-                  "h": 5.2
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 3,
                   "x": 83.8,
-                  "y": 95.2
+                  "y": 95.2,
+                  "kind": "marker"
                 }
               ]
             },
@@ -2385,10 +2385,26 @@
           "type": "download",
           "title": "Plantilla de pedido BIG",
           "fileName": "Plantilla pedido BIG.xlsx"
+        },
+        {
+          "id": "pe-plantilla-lifepro",
+          "type": "download",
+          "title": "Plantilla de pedido LIFE PRO",
+          "href": "/documentos/plantilla-pedido-life-pro.xlsx",
+          "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "fileName": "Plantilla pedido LIFE PRO.xlsx"
+        },
+        {
+          "id": "pe-plantilla-amix",
+          "type": "download",
+          "title": "Plantilla de pedido AMIX",
+          "href": "/documentos/plantilla-pedido-amix.xlsx",
+          "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "fileName": "Plantilla pedido AMIX.xlsx"
         }
       ],
       "children": [],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "venta-suplementacion",
