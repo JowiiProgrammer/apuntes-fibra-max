@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 135,
+  "version": 136,
   "sections": [
     {
       "id": "tarifas",
@@ -1400,7 +1400,7 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "En la pantalla que se abre, selecciona la **fecha** (**1** en la captura de abajo): el **último día del mes que no caiga en fin de semana**. Por ejemplo, si el último día del mes es sábado o domingo, pon el día anterior que no sea fin de semana.",
+                  "md": "En la pantalla que se abre, selecciona la **fecha** (**1** en la captura de abajo): el **último día del mes que no caiga en fin de semana**. Si el último día del mes cae en **sábado o domingo**, pon el **viernes anterior**. Ejemplo: si el mes acaba en domingo 31, la fecha de baja es el **viernes 29**.",
                   "title": "Fecha de baja"
                 },
                 {
@@ -1488,7 +1488,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-11-24"
+          "updatedAt": "2026-12-02"
         },
         {
           "id": "bajas-directas",
@@ -2388,18 +2388,18 @@
         },
         {
           "id": "pe-plantilla-lifepro",
-          "type": "download",
-          "title": "Plantilla de pedido LIFE PRO",
           "href": "/documentos/plantilla-pedido-life-pro.xlsx",
           "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "type": "download",
+          "title": "Plantilla de pedido LIFE PRO",
           "fileName": "Plantilla pedido LIFE PRO.xlsx"
         },
         {
           "id": "pe-plantilla-amix",
-          "type": "download",
-          "title": "Plantilla de pedido AMIX",
           "href": "/documentos/plantilla-pedido-amix.xlsx",
           "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "type": "download",
+          "title": "Plantilla de pedido AMIX",
           "fileName": "Plantilla pedido AMIX.xlsx"
         }
       ],
