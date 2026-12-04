@@ -1,5 +1,6 @@
-import { ImagePlus, Megaphone, Plus, Trash2, X } from 'lucide-react'
+import { ImagePlus, Maximize2, Megaphone, Plus, Trash2, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { uid, useApuntes } from '../store'
 import type { Novedad } from '../types'
 import { Field } from './editors'
@@ -39,6 +40,7 @@ export function Novedades() {
   const sorted = useMemo(() => [...items].sort((a, b) => b.date.localeCompare(a.date)), [items])
   const [seen, setSeen] = useState<Set<string>>(readSeen)
   const [open, setOpen] = useState(false)
+  const [zoom, setZoom] = useState<{ src: string; alt: string } | null>(null)
   const unread = sorted.filter((n) => !seen.has(n.id)).length
 
   useEffect(() => {
@@ -50,10 +52,15 @@ export function Novedades() {
 
   useEffect(() => {
     if (!open) return
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }
+    // Escape cierra primero la imagen ampliada y, si no hay, el panel.
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      if (zoom) setZoom(null)
+      else setOpen(false)
+    }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [open])
+  }, [open, zoom])
 
   const update = (id: string, patch: Partial<Novedad>) => mutate((d) => {
     const n = d.novedades?.find((x) => x.id === id)
@@ -97,7 +104,11 @@ export function Novedades() {
                 </div>
                 <Field value={n.title} placeholder="Título" onCommit={(title) => update(n.id, { title })} />
                 <RichField value={n.md} placeholder="Texto de la novedad" onCommit={(md) => update(n.id, { md })} />
-                {n.image && <img className="novedades__img" src={n.image} alt="" />}
+                {n.image && (
+                  <button className="novedades__zoom" onClick={() => setZoom({ src: n.image!, alt: n.title })} title="Ampliar imagen">
+                    <img className="novedades__img" src={n.image} alt="" />
+                  </button>
+                )}
                 <div className="field-row">
                   <label className="btn btn--sm btn--ghost">
                     <ImagePlus size={14} /> {n.image ? 'Cambiar imagen' : 'Añadir imagen'}
@@ -129,7 +140,12 @@ export function Novedades() {
                 <p className="novedades__date">{fmt(n.date)}</p>
                 <p className="novedades__title">{n.title}</p>
                 <Markdown md={n.md} />
-                {n.image && <img className="novedades__img" src={n.image} alt={n.title} loading="lazy" />}
+                {n.image && (
+                  <button className="novedades__zoom" onClick={() => setZoom({ src: n.image!, alt: n.title })} title="Ampliar imagen">
+                    <img className="novedades__img" src={n.image} alt={n.title} loading="lazy" />
+                    <span className="shot__zoom"><Maximize2 size={14} /></span>
+                  </button>
+                )}
               </article>
             ))}
           </div>
@@ -140,6 +156,13 @@ export function Novedades() {
         <span>Novedades</span>
         {unread > 0 && !editMode && <span className="novedades__badge">{unread}</span>}
       </button>
+      {zoom && createPortal(
+        <div className="lightbox" role="dialog" aria-label={zoom.alt} onClick={() => setZoom(null)} data-search-skip>
+          <button className="lightbox__close" aria-label="Cerrar"><X /></button>
+          <img className="lightbox__img" src={zoom.src} alt={zoom.alt} onClick={(e) => e.stopPropagation()} />
+        </div>,
+        document.body,
+      )}
     </div>
   )
 }

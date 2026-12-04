@@ -523,6 +523,9 @@ kbd {
 .novedades__panel.is-editing { width: min(460px, calc(100vw - 40px)); max-height: min(80vh, 680px); }
 .novedades__add { margin: 12px 0 4px; }
 .novedades__img, .novedades__item img { display: block; max-width: 100%; max-height: 360px; margin: 8px auto 0; border-radius: var(--radius-sm); }
+.novedades__zoom { position: relative; display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.novedades__zoom:hover .shot__zoom { opacity: 1; }
+.lightbox__img { max-width: min(1400px, 100%); max-height: calc(100vh - 80px); width: auto; border-radius: var(--radius-sm); cursor: default; }
 .novedades__item--edit { display: flex; flex-direction: column; gap: 8px; }
 .novedades__date { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: .08em; color: var(--muted); }
 .novedades__title { margin: 2px 0 6px; font-weight: 700; }
