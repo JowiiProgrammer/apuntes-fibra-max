@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 136,
+  "version": 137,
   "sections": [
     {
       "id": "tarifas",
@@ -1046,6 +1046,21 @@
               "type": "text"
             },
             {
+              "id": "altas-n-abonos",
+              "type": "callout",
+              "variant": "info",
+              "title": "Control abonados → Abonos (en pruebas)",
+              "md": "En **Control abonados → Abonos** sale la gente que coge un abono **trimestral**, **semestral** o **anual**: nº de abono, centro, inicio del periodo, **fecha fin del abono**, duración y tarifa.\n\n- **No hay que hacer nada** en esta pantalla.\n- Mientras esté en pruebas, **comprueba que las altas y renovaciones** con uno de estos abonos que gestionas **salen aquí**. Si alguna no sale, avisa.\n\nPuedes filtrar por **duración** y buscar por **nombre o nº de abono**."
+            },
+            {
+              "id": "altas-n-shot-abonos",
+              "type": "screenshot",
+              "src": "/capturas/erp-abonos.png",
+              "alt": "Pantalla Abonos de Control abonados con los abonos trimestrales, semestrales y anuales",
+              "caption": "Control abonados → Abonos. Nombres y nº de abono cambiados en la captura.",
+              "annotations": []
+            },
+            {
               "id": "altas-n-despues",
               "type": "checklist",
               "items": [
@@ -1056,7 +1071,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-12-01"
+          "updatedAt": "2026-12-04"
         },
         {
           "id": "altas-familias",
@@ -4023,6 +4038,13 @@
       "date": "2026-12-01",
       "image": "/capturas/erp-altas-colores-pago.png",
       "title": "Altas web: el pago sale por colores"
+    },
+    {
+      "id": "erp-abonos",
+      "date": "2026-12-04",
+      "title": "Nuevo apartado «Abonos» (en pruebas)",
+      "md": "En el Cuadro de mando hay un apartado nuevo: **Control abonados → Abonos**. Ahí sale la gente que coge abonos **trimestrales, semestrales o anuales**.\n\n- **No hay que hacer nada** en esta pantalla.\n- Mientras estamos en pruebas, **mira que las altas y renovaciones** con estos abonos que gestionas **te salgan aquí**.\n\nMás en [Pasar el alta a Matchpoint](#altas-normales).",
+      "image": "/capturas/erp-abonos.png"
     }
   ],
   "priceTables": [
