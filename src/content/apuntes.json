@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 137,
+  "version": 138,
   "sections": [
     {
       "id": "tarifas",
@@ -1047,16 +1047,16 @@
             },
             {
               "id": "altas-n-abonos",
+              "md": "En **Control abonados → Abonos** sale la gente que coge un abono **trimestral**, **semestral** o **anual**: nº de abono, centro, inicio del periodo, **fecha fin del abono**, duración y tarifa.\n\n- **No hay que hacer nada** en esta pantalla.\n- Mientras esté en pruebas, **comprueba que las altas y renovaciones** con uno de estos abonos que gestionas **salen aquí**. Si alguna no sale, avisa.\n\nPuedes filtrar por **duración** y buscar por **nombre o nº de abono**.",
               "type": "callout",
-              "variant": "info",
               "title": "Control abonados → Abonos (en pruebas)",
-              "md": "En **Control abonados → Abonos** sale la gente que coge un abono **trimestral**, **semestral** o **anual**: nº de abono, centro, inicio del periodo, **fecha fin del abono**, duración y tarifa.\n\n- **No hay que hacer nada** en esta pantalla.\n- Mientras esté en pruebas, **comprueba que las altas y renovaciones** con uno de estos abonos que gestionas **salen aquí**. Si alguna no sale, avisa.\n\nPuedes filtrar por **duración** y buscar por **nombre o nº de abono**."
+              "variant": "info"
             },
             {
               "id": "altas-n-shot-abonos",
-              "type": "screenshot",
-              "src": "/capturas/erp-abonos.png",
               "alt": "Pantalla Abonos de Control abonados con los abonos trimestrales, semestrales y anuales",
+              "src": "/capturas/erp-abonos.png",
+              "type": "screenshot",
               "caption": "Control abonados → Abonos. Nombres y nº de abono cambiados en la captura.",
               "annotations": []
             },
@@ -1960,6 +1960,48 @@
               "variant": "info"
             },
             {
+              "id": "rd-exclusiones",
+              "type": "callout",
+              "variant": "warning",
+              "title": "Que no le llegue el aviso a alguien: Exclusiones",
+              "md": "Si a una persona **no le tiene que llegar el email** reclamándole el recibo devuelto, añádela en el Cuadro de mando: **Control abonados → Recibos devueltos → Exclusiones de avisos**.\n\nEjemplo: le hemos cobrado un recibo **por error** y le decimos que lo devuelva. Así no le llega un email reclamándole el importe.\n\n- En **Nombre y apellidos** (**1**) pon el **nombre completo tal y como sale en Matchpoint**. Lo mejor es **copiarlo y pegarlo** desde Matchpoint: si no es igual, **no lo reconoce**.\n- El **Motivo** es opcional.\n- Pulsa **Añadir exclusión** (**2**).\n\nSi ya no hace falta, pulsa **Quitar exclusión** en su fila."
+            },
+            {
+              "id": "rd-shot-exclusiones",
+              "type": "screenshot",
+              "src": "/capturas/erp-recibos-devueltos-exclusiones.png",
+              "alt": "Recibos devueltos del Cuadro de mando: exclusiones de avisos",
+              "caption": "Exclusiones de avisos: nombre completo como en Matchpoint (1) y Añadir exclusión (2). Nombres cambiados en la captura.",
+              "annotations": [
+                {
+                  "kind": "box",
+                  "x": 15.1,
+                  "y": 28.1,
+                  "w": 36.5,
+                  "h": 4.9
+                },
+                {
+                  "kind": "marker",
+                  "n": 1,
+                  "x": 13.6,
+                  "y": 30.6
+                },
+                {
+                  "kind": "box",
+                  "x": 89.7,
+                  "y": 28.3,
+                  "w": 8.8,
+                  "h": 4.7
+                },
+                {
+                  "kind": "marker",
+                  "n": 2,
+                  "x": 88.2,
+                  "y": 30.7
+                }
+              ]
+            },
+            {
               "id": "rd-paga",
               "md": "Se cobra en su ficha, **Facturación y Cobro → Deudas** (o por **transferencia**).\n\n- **Viene en el mismo mes:** paga el **recibo devuelto** más la **comisión de 6 €** de siempre.\n- **Viene pasados meses:** se le **quita la deuda del recibo devuelto** (mira [Anular un recibo](#anular-recibo)) y **solo paga la deuda acumulada** de la Cuota penalización (20 € por cada mes que no ha venido).\n\nCuando haya pagado, vuelve a ponerle **su cuota de siempre** en **Abonos → lápiz** y revisa el **próximo pago**.",
               "type": "callout",
@@ -1968,7 +2010,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-12-01"
+          "updatedAt": "2026-12-10"
         }
       ],
       "updatedAt": "2026-11-24"
@@ -4041,10 +4083,17 @@
     },
     {
       "id": "erp-abonos",
-      "date": "2026-12-04",
-      "title": "Nuevo apartado «Abonos» (en pruebas)",
       "md": "En el Cuadro de mando hay un apartado nuevo: **Control abonados → Abonos**. Ahí sale la gente que coge abonos **trimestrales, semestrales o anuales**.\n\n- **No hay que hacer nada** en esta pantalla.\n- Mientras estamos en pruebas, **mira que las altas y renovaciones** con estos abonos que gestionas **te salgan aquí**.\n\nMás en [Pasar el alta a Matchpoint](#altas-normales).",
-      "image": "/capturas/erp-abonos.png"
+      "date": "2026-12-04",
+      "image": "/capturas/erp-abonos.png",
+      "title": "Nuevo apartado «Abonos» (en pruebas)"
+    },
+    {
+      "id": "erp-recibos-exclusiones",
+      "date": "2026-12-10",
+      "title": "Recibos devueltos: exclusiones de avisos",
+      "md": "En el Cuadro de mando hay un apartado nuevo: **Control abonados → Recibos devueltos**. Ahí pon **solo el nombre** del abonado al que **no** le tiene que llegar el email reclamándole el recibo.\n\nEjemplo: le hemos cobrado un recibo por error y le decimos que lo devuelva.\n\n**Importante:** el nombre **completo tal y como sale en Matchpoint**. Mejor **cópialo y pégalo**: si no es exactamente igual, no lo reconoce.\n\nMás en [Recibos devueltos](#recibos-devueltos).",
+      "image": "/capturas/erp-recibos-devueltos-exclusiones.png"
     }
   ],
   "priceTables": [
