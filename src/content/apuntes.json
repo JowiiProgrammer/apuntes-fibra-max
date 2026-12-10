@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 140,
+  "version": 141,
   "sections": [
     {
       "id": "tarifas",
@@ -238,52 +238,65 @@
             },
             {
               "id": "mp-checks",
+              "md": "- En el **menú de la izquierda**, al lado de **EP/Bonos**, sale el **número de compras pendientes** (**1** en la primera captura).\n- En la lista hay dos checks, **como en Altas web** (segunda captura):\n  1. **Datos Matchpoint** (**1**): márcalo cuando hayas **metido los datos en Matchpoint**.\n  2. **Completado** (**2**): cuando ya esté **todo hecho**. La compra **desaparece de la lista**.\n- Debajo de cada check sale **quién lo marcó y cuándo**.",
               "type": "callout",
-              "variant": "info",
-              "title": "Contador de pendientes y check «Datos Matchpoint»",
-              "md": "- En el **menú de la izquierda**, al lado de **EP/Bonos**, sale el **número de compras pendientes** (**1** en la primera captura).\n- En la lista hay una columna **Datos Matchpoint** (**1** en la segunda captura): márcala cuando hayas **metido los datos en Matchpoint**.\n- Funciona **como en Altas web**: cuando ya esté todo hecho, marca **Completado** y **desaparece de la lista**."
+              "title": "Contador de pendientes y checks «Datos Matchpoint» y «Completado»",
+              "variant": "info"
             },
             {
               "id": "mp-shot-menu-contador",
-              "type": "screenshot",
-              "src": "/capturas/erp-menu-ep-bonos-contador.png",
               "alt": "Menú Control abonados con el contador de EP/Bonos",
+              "src": "/capturas/erp-menu-ep-bonos-contador.png",
+              "type": "screenshot",
               "caption": "Menú de la izquierda: compras de EP/Bonos pendientes (1).",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 17,
+                  "w": 82,
                   "x": 14.5,
                   "y": 44,
-                  "w": 82,
-                  "h": 17
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 10.5,
-                  "y": 52.5
+                  "y": 52.5,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "mp-shot-datos-mp",
+              "alt": "Lista de EP/Bonos con las columnas Completado y Datos Matchpoint",
+              "src": "/capturas/erp-ep-bonos-completado.png",
               "type": "screenshot",
-              "src": "/capturas/erp-ep-bonos-datos-matchpoint.png",
-              "alt": "Lista de EP/Bonos con la columna Datos Matchpoint",
-              "caption": "EP/Bonos: check de Datos Matchpoint (1). Datos de la persona cambiados en la captura.",
+              "caption": "EP/Bonos: check de Datos Matchpoint (1) y de Completado (2). Debajo sale quién lo marcó y cuándo. Datos de la persona cambiados en la captura.",
               "annotations": [
                 {
                   "kind": "box",
-                  "x": 85.4,
-                  "y": 64.5,
-                  "w": 7.7,
-                  "h": 34.5
+                  "x": 10.3,
+                  "y": 2,
+                  "w": 8.6,
+                  "h": 96
                 },
                 {
                   "kind": "marker",
                   "n": 1,
-                  "x": 83.6,
-                  "y": 70
+                  "x": 20.2,
+                  "y": 12
+                },
+                {
+                  "kind": "box",
+                  "x": 0.6,
+                  "y": 2,
+                  "w": 9.2,
+                  "h": 96
+                },
+                {
+                  "kind": "marker",
+                  "n": 2,
+                  "x": 1.6,
+                  "y": 12
                 }
               ]
             },
@@ -531,13 +544,13 @@
             {
               "id": "mp-pasos-14",
               "type": "steps",
-              "start": 14,
               "items": [
                 {
-                  "title": "Marca los checks en EP/Bonos",
-                  "md": "Vuelve a **Control abonados → EP/Bonos** y marca **Datos Matchpoint**. Cuando esté todo hecho, marca **Completado** y la compra desaparece de la lista, igual que en Altas web."
+                  "md": "Vuelve a **Control abonados → EP/Bonos** y marca **Datos Matchpoint**. Cuando esté todo hecho, marca **Completado** y la compra desaparece de la lista, igual que en Altas web.",
+                  "title": "Marca los checks en EP/Bonos"
                 }
-              ]
+              ],
+              "start": 14
             }
           ],
           "children": [],
@@ -4159,10 +4172,10 @@
     },
     {
       "id": "erp-ep-bonos-checks",
+      "md": "Novedades en **Control abonados → EP/Bonos**:\n\n- En el **menú de la izquierda** sale el **número de bonos pendientes**.\n- Nueva columna **Datos Matchpoint**: márcala cuando hayas metido los datos en Matchpoint.\n- Nueva columna **Completado**: igual que en **Altas web**, cuando esté todo hecho márcala y desaparece de la lista.\n\nMás en [Entradas puntuales y bonos en Matchpoint](#tarifas-matchpoint).",
       "date": "2026-12-10",
-      "title": "EP/Bonos: contador y check «Datos Matchpoint»",
-      "md": "Novedades en **Control abonados → EP/Bonos**:\n\n- En el **menú de la izquierda** sale el **número de bonos pendientes**.\n- Nueva columna **Datos Matchpoint**: márcala cuando hayas metido los datos en Matchpoint.\n- Igual que en **Altas web**: cuando esté todo, marca **Completado** y desaparece de la lista.\n\nMás en [Entradas puntuales y bonos en Matchpoint](#tarifas-matchpoint).",
-      "image": "/capturas/erp-ep-bonos-datos-matchpoint.png"
+      "image": "/capturas/erp-ep-bonos-completado.png",
+      "title": "EP/Bonos: contador y checks «Datos Matchpoint» y «Completado»"
     }
   ],
   "priceTables": [
