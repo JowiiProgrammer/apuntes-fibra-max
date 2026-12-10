@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 142,
+  "version": 143,
   "sections": [
     {
       "id": "tarifas",
@@ -273,30 +273,30 @@
               "caption": "EP/Bonos: check de Datos Matchpoint (1) y de Completado (2). Debajo sale quién lo marcó y cuándo.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 96,
+                  "w": 25.4,
                   "x": 27.1,
                   "y": 2,
-                  "w": 25.4,
-                  "h": 96
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 54.5,
-                  "y": 14
+                  "y": 14,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 96,
+                  "w": 24.6,
                   "x": 1.2,
                   "y": 2,
-                  "w": 24.6,
-                  "h": 96
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 2.5,
-                  "y": 14
+                  "y": 14,
+                  "kind": "marker"
                 }
               ]
             },
@@ -4176,6 +4176,13 @@
       "date": "2026-12-10",
       "image": "/capturas/erp-ep-bonos-completado.png?v=2",
       "title": "EP/Bonos: contador y checks «Datos Matchpoint» y «Completado»"
+    },
+    {
+      "id": "bono-navidad-2026",
+      "date": "2026-12-10",
+      "title": "Bono Navidad: 50 €",
+      "md": "Para quien viene a pasar las fiestas: **Bono Navidad** por **50 €**.\n\n- Válido **del 18/12/2026 al 10/01/2027**.\n- **Acceso completo** al gimnasio durante esas fechas.\n- Solo da acceso **en esas fechas**.",
+      "image": "/novedades/bono-navidad-2026.jpg"
     }
   ],
   "priceTables": [
