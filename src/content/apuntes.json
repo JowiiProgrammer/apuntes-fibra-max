@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 141,
+  "version": 142,
   "sections": [
     {
       "id": "tarifas",
@@ -268,35 +268,35 @@
             {
               "id": "mp-shot-datos-mp",
               "alt": "Lista de EP/Bonos con las columnas Completado y Datos Matchpoint",
-              "src": "/capturas/erp-ep-bonos-completado.png",
+              "src": "/capturas/erp-ep-bonos-completado.png?v=2",
               "type": "screenshot",
-              "caption": "EP/Bonos: check de Datos Matchpoint (1) y de Completado (2). Debajo sale quién lo marcó y cuándo. Datos de la persona cambiados en la captura.",
+              "caption": "EP/Bonos: check de Datos Matchpoint (1) y de Completado (2). Debajo sale quién lo marcó y cuándo.",
               "annotations": [
                 {
                   "kind": "box",
-                  "x": 10.3,
+                  "x": 27.1,
                   "y": 2,
-                  "w": 8.6,
+                  "w": 25.4,
                   "h": 96
                 },
                 {
                   "kind": "marker",
                   "n": 1,
-                  "x": 20.2,
-                  "y": 12
+                  "x": 54.5,
+                  "y": 14
                 },
                 {
                   "kind": "box",
-                  "x": 0.6,
+                  "x": 1.2,
                   "y": 2,
-                  "w": 9.2,
+                  "w": 24.6,
                   "h": 96
                 },
                 {
                   "kind": "marker",
                   "n": 2,
-                  "x": 1.6,
-                  "y": 12
+                  "x": 2.5,
+                  "y": 14
                 }
               ]
             },
@@ -4174,7 +4174,7 @@
       "id": "erp-ep-bonos-checks",
       "md": "Novedades en **Control abonados → EP/Bonos**:\n\n- En el **menú de la izquierda** sale el **número de bonos pendientes**.\n- Nueva columna **Datos Matchpoint**: márcala cuando hayas metido los datos en Matchpoint.\n- Nueva columna **Completado**: igual que en **Altas web**, cuando esté todo hecho márcala y desaparece de la lista.\n\nMás en [Entradas puntuales y bonos en Matchpoint](#tarifas-matchpoint).",
       "date": "2026-12-10",
-      "image": "/capturas/erp-ep-bonos-completado.png",
+      "image": "/capturas/erp-ep-bonos-completado.png?v=2",
       "title": "EP/Bonos: contador y checks «Datos Matchpoint» y «Completado»"
     }
   ],
