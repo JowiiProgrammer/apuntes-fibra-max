@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 143,
+  "version": 144,
   "sections": [
     {
       "id": "tarifas",
@@ -2513,7 +2513,7 @@
         {
           "id": "pe-plantilla-big",
           "href": "/documentos/plantilla-pedido-big.xlsx",
-          "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido BIG",
           "fileName": "Plantilla pedido BIG.xlsx"
@@ -2521,7 +2521,7 @@
         {
           "id": "pe-plantilla-lifepro",
           "href": "/documentos/plantilla-pedido-life-pro.xlsx",
-          "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido LIFE PRO",
           "fileName": "Plantilla pedido LIFE PRO.xlsx"
@@ -2529,14 +2529,21 @@
         {
           "id": "pe-plantilla-amix",
           "href": "/documentos/plantilla-pedido-amix.xlsx",
-          "note": "Excel · Elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta.",
+          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido AMIX",
           "fileName": "Plantilla pedido AMIX.xlsx"
+        },
+        {
+          "id": "pe-recepcion",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Cuando llega el pedido: hoja «Recepción»",
+          "md": "Abre el **mismo Excel del pedido** y ve a la pestaña **Recepción** (la roja). Salen **solos** los productos a los que pusiste cantidad en la primera hoja.\n\n- **Recibido:** elige **Sí**, **No** o **Parcial**.\n- **Observaciones:** por ejemplo, «no hay stock» o «llegan 2 de 4».\n- Arriba se ve cuántos han llegado (por ejemplo, «3 de 5 recibidos»).\n\nUna vez enviado el pedido, **no cambies las cantidades** de la primera hoja: la lista de Recepción se recolocaría y las marcas no cuadrarían."
         }
       ],
       "children": [],
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "venta-suplementacion",
@@ -4179,10 +4186,10 @@
     },
     {
       "id": "bono-navidad-2026",
-      "date": "2026-12-10",
-      "title": "Bono Navidad: 50 €",
       "md": "Para quien viene a pasar las fiestas: **Bono Navidad** por **50 €**.\n\n- Válido **del 18/12/2026 al 10/01/2027**.\n- **Acceso completo** al gimnasio durante esas fechas.\n- Solo da acceso **en esas fechas**.",
-      "image": "/novedades/bono-navidad-2026.jpg"
+      "date": "2026-12-10",
+      "image": "/novedades/bono-navidad-2026.jpg",
+      "title": "Bono Navidad: 50 €"
     }
   ],
   "priceTables": [
