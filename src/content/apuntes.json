@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 144,
+  "version": 145,
   "sections": [
     {
       "id": "tarifas",
@@ -2496,7 +2496,7 @@
           "type": "steps",
           "items": [
             {
-              "md": "Apunta el pedido en la **plantilla de Excel** de pedidos. Ten en cuenta el **pedido mínimo**: **depende de la marca** (cada proveedor tiene el suyo).",
+              "md": "Apunta el pedido en la **plantilla de Excel** de pedidos. Ten en cuenta el **pedido mínimo**: **depende de la marca** (cada proveedor tiene el suyo).\n\nGuarda el archivo como **PEDIDO MARCA fecha**, con la fecha del día en que haces el pedido. Ejemplo: **PEDIDO BIG 11-12-2026**.",
               "title": "Rellena la plantilla"
             },
             {
@@ -2513,7 +2513,7 @@
         {
           "id": "pe-plantilla-big",
           "href": "/documentos/plantilla-pedido-big.xlsx",
-          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
+          "note": "Excel · Hoja «Pedido»: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido BIG",
           "fileName": "Plantilla pedido BIG.xlsx"
@@ -2521,7 +2521,7 @@
         {
           "id": "pe-plantilla-lifepro",
           "href": "/documentos/plantilla-pedido-life-pro.xlsx",
-          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
+          "note": "Excel · Hoja «Pedido»: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido LIFE PRO",
           "fileName": "Plantilla pedido LIFE PRO.xlsx"
@@ -2529,17 +2529,17 @@
         {
           "id": "pe-plantilla-amix",
           "href": "/documentos/plantilla-pedido-amix.xlsx",
-          "note": "Excel · Hoja1: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
+          "note": "Excel · Hoja «Pedido»: elige el centro, pon la cantidad en las casillas rosas y añade observaciones si hace falta. Hoja «Recepción»: para revisar el pedido cuando llega.",
           "type": "download",
           "title": "Plantilla de pedido AMIX",
           "fileName": "Plantilla pedido AMIX.xlsx"
         },
         {
           "id": "pe-recepcion",
+          "md": "Abre el **mismo Excel del pedido** (el que guardaste como **PEDIDO MARCA fecha**) y ve a la pestaña **Recepción** (la roja). Salen **solos** los productos a los que pusiste cantidad en la hoja **Pedido**.\n\n- **Recibido:** elige **Sí**, **No** o **Parcial**.\n- **Observaciones:** por ejemplo, «no hay stock» o «llegan 2 de 4».\n- Arriba se ve cuántos han llegado (por ejemplo, «3 de 5 recibidos»).\n\nUna vez enviado el pedido, **no cambies las cantidades** de la hoja Pedido: la lista de Recepción se recolocaría y las marcas no cuadrarían.",
           "type": "callout",
-          "variant": "tip",
           "title": "Cuando llega el pedido: hoja «Recepción»",
-          "md": "Abre el **mismo Excel del pedido** y ve a la pestaña **Recepción** (la roja). Salen **solos** los productos a los que pusiste cantidad en la primera hoja.\n\n- **Recibido:** elige **Sí**, **No** o **Parcial**.\n- **Observaciones:** por ejemplo, «no hay stock» o «llegan 2 de 4».\n- Arriba se ve cuántos han llegado (por ejemplo, «3 de 5 recibidos»).\n\nUna vez enviado el pedido, **no cambies las cantidades** de la primera hoja: la lista de Recepción se recolocaría y las marcas no cuadrarían."
+          "variant": "tip"
         }
       ],
       "children": [],
