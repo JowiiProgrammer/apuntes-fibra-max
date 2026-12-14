@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 152,
+  "version": 153,
   "sections": [
     {
       "id": "tarifas",
@@ -1816,7 +1816,7 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "Más abajo, en **Fecha Próxima Cuota** (**2**), vuelve a poner la **fecha del próximo pago**. Fíjate en **Cuotas Abonadas Hasta**: si está pagado hasta el 31/12/2026, el próximo pago es el **01/01/2027**.",
+                  "md": "Más abajo, en **Fecha Próxima Cuota** (**2**), vuelve a poner la fecha del próximo pago: **siempre el día 1 del mes siguiente** a **Cuotas Abonadas Hasta**. Ejemplo: si está pagado hasta el 31/12/2026, pon **01/01/2027**.",
                   "title": "Vuelve a poner la Fecha próxima cuota"
                 },
                 {
@@ -3811,45 +3811,45 @@
         },
         {
           "id": "revision-cuadro-mando",
-          "title": "Revisión del Cuadro de mando",
           "lead": "Abonados en los que el programa detecta algo raro en Matchpoint.",
+          "title": "Revisión del Cuadro de mando",
           "blocks": [
             {
               "id": "rev-pruebas",
+              "md": "Este apartado se está probando y se irán añadiendo **normas** para que detecte más cosas.",
               "type": "callout",
-              "variant": "info",
               "title": "En pruebas",
-              "md": "Este apartado se está probando y se irán añadiendo **normas** para que detecte más cosas."
+              "variant": "info"
             },
             {
               "id": "rev-pasos",
               "type": "steps",
-              "start": 1,
               "items": [
                 {
-                  "title": "Mira quién sale en Revisión",
-                  "md": "En el Cuadro de mando, apartado **[Revisión](https://erp.fibra-max.com/control/revision)**, van saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**."
+                  "md": "En el Cuadro de mando, apartado **[Revisión](https://erp.fibra-max.com/control/revision)**, van saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**.",
+                  "title": "Mira quién sale en Revisión"
                 },
                 {
-                  "title": "Corrígelo en Matchpoint",
-                  "md": "Entra en su ficha de Matchpoint y arregla lo que esté mal."
+                  "md": "Entra en su ficha de Matchpoint y arregla lo que esté mal.",
+                  "title": "Corrígelo en Matchpoint"
                 },
                 {
-                  "title": "Marca el check",
-                  "md": "Cuando lo hayas corregido en Matchpoint, **marca el check**. Así el resto del equipo sabe que ya está arreglado."
+                  "md": "Cuando lo hayas corregido en Matchpoint, **marca el check**. Así el resto del equipo sabe que ya está arreglado.",
+                  "title": "Marca el check"
                 },
                 {
-                  "title": "Si vuelve a salir",
-                  "md": "Si la persona **vuelve a salir**, es que el programa **lo sigue detectando como que está mal**. Revísalo otra vez en Matchpoint."
+                  "md": "Si la persona **vuelve a salir**, es que el programa **lo sigue detectando como que está mal**. Revísalo otra vez en Matchpoint.",
+                  "title": "Si vuelve a salir"
                 }
-              ]
+              ],
+              "start": 1
             },
             {
               "id": "rev-avisa",
+              "md": "- Si sale alguien marcado como que **está mal** y en realidad **está bien**, **avísalo**.\n- Si se te ocurre **algo más que podría revisar** el programa, **avísalo** también.\n\nLa idea es ir añadiendo **normas** al programa para que detecte este tipo de cosas.",
               "type": "callout",
-              "variant": "tip",
               "title": "Avisa de lo que veas",
-              "md": "- Si sale alguien marcado como que **está mal** y en realidad **está bien**, **avísalo**.\n- Si se te ocurre **algo más que podría revisar** el programa, **avísalo** también.\n\nLa idea es ir añadiendo **normas** al programa para que detecte este tipo de cosas."
+              "variant": "tip"
             }
           ],
           "children": [],
@@ -4485,16 +4485,16 @@
     },
     {
       "id": "revertir-baja",
-      "md": "Si alguien tenía la **baja programada** y al final se queda, en Matchpoint entra en la **ficha del abono** y:\n\n1. **Borra la Fecha de baja** (al lado de Estado).\n2. Vuelve a poner la **Fecha Próxima Cuota** (la del próximo pago).\n3. Pulsa **Guardar y Cerrar**.\n\nCon capturas en [Revertir una baja](#revertir-baja).",
+      "md": "Si alguien tenía la **baja programada** y al final se queda, en Matchpoint entra en la **ficha del abono** y:\n\n1. **Borra la Fecha de baja** (al lado de Estado).\n2. Vuelve a poner la **Fecha Próxima Cuota**: siempre el **día 1 del mes siguiente** a «Cuotas Abonadas Hasta».\n3. Pulsa **Guardar y Cerrar**.\n\nCon capturas en [Revertir una baja](#revertir-baja).",
       "date": "2026-12-14",
       "image": "/capturas/mp-revertir-baja-fecha.png",
       "title": "Nuevo apunte: revertir una baja"
     },
     {
       "id": "erp-revision",
+      "md": "En **Revisión** del Cuadro de mando irán saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**.\n\n- **Corrígelo en Matchpoint** y luego **marca el check**, para que el resto sepa que ya está arreglado.\n- Si **vuelve a salir**, es que lo sigue detectando como que está mal.\n- **Avisa** si sale algo como que está mal y está bien, o si se te ocurre algo más que podría revisar. La idea es ir añadiendo **normas** al programa.\n\nMás en [Revisión del Cuadro de mando](#revision-cuadro-mando).",
       "date": "2026-12-14",
-      "title": "Cuadro de mando: Revisión (en pruebas)",
-      "md": "En **Revisión** del Cuadro de mando irán saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**.\n\n- **Corrígelo en Matchpoint** y luego **marca el check**, para que el resto sepa que ya está arreglado.\n- Si **vuelve a salir**, es que lo sigue detectando como que está mal.\n- **Avisa** si sale algo como que está mal y está bien, o si se te ocurre algo más que podría revisar. La idea es ir añadiendo **normas** al programa.\n\nMás en [Revisión del Cuadro de mando](#revision-cuadro-mando)."
+      "title": "Cuadro de mando: Revisión (en pruebas)"
     }
   ],
   "priceTables": [
