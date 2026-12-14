@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 149,
+  "version": 150,
   "sections": [
     {
       "id": "tarifas",
@@ -183,7 +183,7 @@
             },
             {
               "id": "mp-aviso-comprobante",
-              "md": "Las compras de la web llegan al Cuadro de mando: [erp.fibra-max.com](https://erp.fibra-max.com/) → **Control abonados → EP/Bonos**.\n\n- Pestaña **Vigentes** (las que están en vigor) e **Histórico** (las que ya han caducado). Puedes filtrar por **centro** y por **tipo** (entrada puntual o bono).\n- Búscala por **nombre, email, teléfono, producto o referencia**.\n- En cada compra ves el **producto**, la **vigencia** (desde → hasta), el **importe** y el **pago** («Pagado · comunicado por Web»).\n- El **ojo** (Detalle) abre todos sus datos: nombre, DNI, teléfono, correo, dirección… Te sirven para registrarla en Matchpoint.\n\nCompruébalo ahí antes de dar el acceso. Si sale **«Pendiente de pago · efectivo en recepción»**, en el paso 11 pulsa **Crear** (no «Crear y Cobrar») para que le quede la deuda. Cuando pague, marca el **check** que tiene al lado (**Cobro en efectivo recibido en recepción**).\n\nSi lo pagó con tarjeta, puede tener el bono en el móvil: después del pago la web le deja añadirlo a **Apple Wallet** o **Google Wallet**.",
+              "md": "Las compras de la web llegan al Cuadro de mando: [erp.fibra-max.com](https://erp.fibra-max.com/) → **Control abonados → EP/Bonos**.\n\n- Pestaña **Vigentes** (las que están en vigor) e **Histórico** (las que ya han caducado). Puedes filtrar por **centro** y por **tipo** (entrada puntual o bono).\n- Búscala por **nombre, email, teléfono, producto o referencia**.\n- En cada compra ves el **producto**, la **vigencia** (desde → hasta), el **importe** y el **pago** («Pagado · comunicado por Web»).\n- El **ojo** (Detalle) abre todos sus datos: nombre, DNI, teléfono, correo, dirección… Te sirven para registrarla en Matchpoint.\n\nCompruébalo ahí antes de dar el acceso. Si sale **«Pendiente de pago»** (pago en recepción), en el paso 11 pulsa **Crear** (no «Crear y Cobrar») para que le quede la deuda. Cuando venga a pagar (normalmente en **efectivo**, aunque también puede ser con **tarjeta**), cóbrale y marca el **check** que tiene al lado.\n\nSi lo pagó con tarjeta, puede tener el bono en el móvil: después del pago la web le deja añadirlo a **Apple Wallet** o **Google Wallet**.",
               "type": "callout",
               "title": "Si lo compró por la web: EP/Bonos",
               "variant": "info"
@@ -463,12 +463,12 @@
               "type": "steps",
               "items": [
                 {
-                  "title": "Elige el bono",
-                  "md": "Selecciona el **bono correspondiente** en el desplegable."
+                  "md": "Selecciona el **bono correspondiente** en el desplegable.",
+                  "title": "Elige el bono"
                 },
                 {
-                  "title": "Crear o Crear y Cobrar",
-                  "md": "- **Pone pago en recepción** (en EP/Bonos: «Pendiente de pago · efectivo en recepción»): pulsa **Crear**. Se le genera la **deuda** y queda **pendiente de pago** hasta que pague en recepción.\n- **En cualquier otro caso**: como siempre, **Crear y Cobrar** con método **transferencia**."
+                  "md": "- **Pone pago en recepción** (en EP/Bonos: «Pendiente de pago»): pulsa **Crear**. Se le genera la **deuda** y queda **pendiente de pago** hasta que venga a pagar a recepción. Normalmente paga en **efectivo**, pero también puede pagar con **tarjeta**.\n- **En cualquier otro caso**: como siempre, **Crear y Cobrar** con método **transferencia**.",
+                  "title": "Crear o Crear y Cobrar"
                 }
               ],
               "start": 10
@@ -560,11 +560,18 @@
               "variant": "warning"
             },
             {
+              "id": "mp-navidad-alerta",
+              "type": "callout",
+              "variant": "danger",
+              "title": "Revisa los Bonos Navidad pendientes de pago",
+              "md": "Del **18/12/2026 al 10/01/2027**, revisa **cada día** en **Control abonados → EP/Bonos** los **Bonos Navidad** que siguen en **Pendiente de pago**.\n\n- Cuando venga, **cóbrale** (efectivo o tarjeta) y marca el **check** de cobro en el Cuadro de mando.\n- Comprueba que en **Matchpoint** también deja de estar pendiente."
+            },
+            {
               "id": "mp-navidad-pasos-1",
               "type": "steps",
               "items": [
                 {
-                  "md": "En **Control abonados → EP/Bonos** sale con la etiqueta **BONO NAVIDAD** (**1**). Mientras no paga, pone **Sin activar · pago pendiente** y **Pendiente de pago · efectivo en recepción** (**2**).",
+                  "md": "En **Control abonados → EP/Bonos** sale con la etiqueta **BONO NAVIDAD** (**1**). Si eligió pagar en recepción, pone **Sin activar · pago pendiente** y **Pendiente de pago** (**2**). Normalmente paga en **efectivo**, pero también puede ser con **tarjeta**.",
                   "title": "Míralo en el Cuadro de mando"
                 }
               ],
@@ -4329,7 +4336,7 @@
     },
     {
       "id": "bono-navidad-2026",
-      "md": "Para quien viene a pasar las fiestas: **Bono Navidad** por **50 €**.\n\n- Válido **del 18/12/2026 al 10/01/2027**.\n- **Acceso completo** al gimnasio durante esas fechas.\n- Solo da acceso **en esas fechas**.\n\nCómo darlo de alta en Matchpoint: [Entradas puntuales y bonos en Matchpoint](#tarifas-matchpoint) (al final).",
+      "md": "Para quien viene a pasar las fiestas: **Bono Navidad** por **50 €**.\n\n- Válido **del 18/12/2026 al 10/01/2027**.\n- **Acceso completo** al gimnasio durante esas fechas.\n- Solo da acceso **en esas fechas**.\n\n⚠️ **Revisa cada día** en **EP/Bonos** los Bonos Navidad que estén **Pendiente de pago** y cóbralos cuando vengan (efectivo o tarjeta).\n\nCómo darlo de alta en Matchpoint: [Entradas puntuales y bonos en Matchpoint](#tarifas-matchpoint) (al final).",
       "date": "2026-12-10",
       "image": "/novedades/bono-navidad-2026.jpg",
       "title": "Bono Navidad: 50 €"
