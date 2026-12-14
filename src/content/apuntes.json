@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 146,
+  "version": 147,
   "sections": [
     {
       "id": "tarifas",
@@ -554,146 +554,146 @@
             },
             {
               "id": "mp-navidad-intro",
+              "md": "Se da de alta **igual que un bono** (pasos de arriba), pero en Matchpoint se pulsa **Crear** (no «Crear y Cobrar»). Así el bono queda creado con **la deuda de 50 €** pendiente, que paga en recepción.",
               "type": "callout",
-              "variant": "warning",
               "title": "Bono Navidad (50 €, del 18/12/2026 al 10/01/2027)",
-              "md": "Se da de alta **igual que un bono** (pasos de arriba), pero con estas diferencias: en Matchpoint se pulsa **Crear** (no «Crear y Cobrar») y el bono queda **pendiente de pago** hasta que pague en recepción."
+              "variant": "warning"
             },
             {
               "id": "mp-navidad-pasos-1",
               "type": "steps",
-              "start": 1,
               "items": [
                 {
-                  "title": "Míralo en el Cuadro de mando",
-                  "md": "En **Control abonados → EP/Bonos** sale con la etiqueta **BONO NAVIDAD** (**1**). Mientras no paga, pone **Sin activar · pago pendiente** y **Pendiente de pago · efectivo en recepción** (**2**)."
+                  "md": "En **Control abonados → EP/Bonos** sale con la etiqueta **BONO NAVIDAD** (**1**). Mientras no paga, pone **Sin activar · pago pendiente** y **Pendiente de pago · efectivo en recepción** (**2**).",
+                  "title": "Míralo en el Cuadro de mando"
                 }
-              ]
+              ],
+              "start": 1
             },
             {
               "id": "mp-navidad-shot-erp",
-              "type": "screenshot",
-              "src": "/capturas/erp-bono-navidad-pendiente.png",
               "alt": "EP/Bonos con dos Bonos Navidad pendientes de pago",
+              "src": "/capturas/erp-bono-navidad-pendiente.png",
+              "type": "screenshot",
               "caption": "EP/Bonos: etiqueta BONO NAVIDAD (1) y pago pendiente en recepción (2). Datos de las personas cambiados en la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 5.5,
+                  "w": 7.2,
                   "x": 20.6,
                   "y": 62.8,
-                  "w": 7.2,
-                  "h": 5.5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 19,
-                  "y": 65.5
+                  "y": 65.5,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 15.8,
+                  "w": 11.9,
                   "x": 81.7,
                   "y": 54.7,
-                  "w": 11.9,
-                  "h": 15.8
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 80.2,
-                  "y": 62.5
+                  "y": 62.5,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "mp-navidad-pasos-2",
               "type": "steps",
-              "start": 2,
               "items": [
                 {
-                  "title": "Contrata el bono en Matchpoint",
-                  "md": "En la ficha del cliente: **Bonos → Contratar nuevo Bono**. En **Bono** elige el **BONO NAVIDAD 50€ 18/12-10/01** de tu centro (**1**). El importe sale solo: **50,00**."
+                  "md": "En la ficha del cliente: **Bonos → Contratar nuevo Bono**. En **Bono** elige el **BONO NAVIDAD 50€ 18/12-10/01** de tu centro (**1**). El importe sale solo: **50,00**.",
+                  "title": "Contrata el bono en Matchpoint"
                 },
                 {
-                  "title": "Pulsa «Crear»",
-                  "md": "Pulsa **Crear** (**2**), **no** «Crear y Cobrar» ni «Crear y Marcar como Cobrado»: así queda **pendiente de pago**."
+                  "md": "Pulsa **Crear** (**2**), **no** «Crear y Cobrar» ni «Crear y Marcar como Cobrado». Con **Crear** se le genera la **deuda de 50 €** y queda **pendiente de pago**.",
+                  "title": "Pulsa «Crear»"
                 }
-              ]
+              ],
+              "start": 2
             },
             {
               "id": "mp-navidad-shot-crear",
-              "type": "screenshot",
-              "src": "/capturas/mp-bono-navidad-crear.png",
               "alt": "Formulario de bono en Matchpoint con el Bono Navidad y el botón Crear",
+              "src": "/capturas/mp-bono-navidad-crear.png",
+              "type": "screenshot",
               "caption": "Matchpoint: elige el Bono Navidad (1) y pulsa Crear (2). Titular y cuenta cambiados en la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 5.3,
+                  "w": 41.2,
                   "x": 30.5,
                   "y": 31.3,
-                  "w": 41.2,
-                  "h": 5.3
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 73.6,
-                  "y": 34
+                  "y": 34,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 5,
+                  "w": 7.1,
                   "x": 22.3,
                   "y": 84.6,
-                  "w": 7.1,
-                  "h": 5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 20.4,
-                  "y": 87.1
+                  "y": 87.1,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "mp-navidad-pasos-4",
               "type": "steps",
-              "start": 4,
               "items": [
                 {
-                  "title": "Comprueba que queda pendiente de pago",
-                  "md": "En la pestaña **Bonos** del cliente tiene que salir **Programado**, **Pendiente de pago** y **Sin estrenar** (**1**)."
+                  "md": "En la pestaña **Bonos** del cliente tiene que salir **Programado**, **Pendiente de pago** y **Sin estrenar** (**1**).",
+                  "title": "Comprueba que queda pendiente de pago"
                 }
-              ]
+              ],
+              "start": 4
             },
             {
               "id": "mp-navidad-shot-mp",
-              "type": "screenshot",
-              "src": "/capturas/mp-bono-navidad-programado.png",
               "alt": "Bono Navidad en Matchpoint: Programado, Pendiente de pago, Sin estrenar",
+              "src": "/capturas/mp-bono-navidad-programado.png",
+              "type": "screenshot",
               "caption": "Matchpoint: el bono queda Programado, Pendiente de pago y Sin estrenar (1).",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 46,
+                  "w": 12.8,
                   "x": 52.2,
                   "y": 46,
-                  "w": 12.8,
-                  "h": 46
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 50.7,
-                  "y": 69
+                  "y": 69,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "mp-navidad-deuda",
+              "md": "Comprueba que pone **Pendiente de pago** en los dos sitios:\n\n- En **Matchpoint**, pestaña **Bonos** del cliente.\n- En el **Cuadro de mando**, **EP/Bonos**.",
               "type": "callout",
-              "variant": "danger",
-              "title": "Ojo: todavía no sale como deuda",
-              "md": "Aunque está pendiente de cobro, **la deuda no sale** en la ficha del cliente hasta que empieza la validez del bono (seguramente a partir del **18/12**).\n\nPor eso, **revisa siempre** que ponga **Pendiente de pago** en los dos sitios:\n\n- En **Matchpoint**, pestaña **Bonos** del cliente.\n- En el **Cuadro de mando**, **EP/Bonos**."
+              "title": "Revisa siempre que quede pendiente de pago",
+              "variant": "warning"
             }
           ],
           "children": [],
