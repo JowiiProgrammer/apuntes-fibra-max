@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 153,
+  "version": 154,
   "sections": [
     {
       "id": "tarifas",
@@ -3720,6 +3720,41 @@
           ],
           "children": [],
           "updatedAt": "2026-11-24"
+        },
+        {
+          "id": "trabajadores-externos",
+          "title": "Registro de trabajadores externos",
+          "lead": "Horas de entrada y salida de las empresas externas que vienen a trabajar al centro.",
+          "blocks": [
+            {
+              "id": "ext-descarga",
+              "type": "download",
+              "title": "Registro de trabajadores externos (Excel)",
+              "href": "/documentos/registro-trabajadores-externos.xlsx",
+              "note": "Una hoja por empresa y una hoja «Resumen» con el total de horas de cada una."
+            },
+            {
+              "id": "ext-pasos",
+              "type": "steps",
+              "start": 1,
+              "items": [
+                {
+                  "title": "Busca la hoja de la empresa",
+                  "md": "Cada empresa tiene su hoja. Si es una **empresa nueva**, duplica la hoja **«Plantilla»** y pon el nombre de la empresa. En la hoja **Resumen** tienes la explicación para añadirla."
+                },
+                {
+                  "title": "Apunta la jornada",
+                  "md": "Escribe la **fecha** (y el **trabajador**, si quieres) y anota las horas en las **casillas rosas** (hh:mm): entrada, descanso y salida. El **descanso** y las **horas trabajadas** se calculan solas. Si no hacen descanso, deja vacías «Salida descanso» y «Vuelta descanso»."
+                },
+                {
+                  "title": "Guárdalo en el OneDrive común",
+                  "md": "Una vez guardado, **guárdalo en el OneDrive común «Recepciones»**, en la **carpeta de tu centro**."
+                }
+              ]
+            }
+          ],
+          "children": [],
+          "updatedAt": "2026-12-14"
         },
         {
           "id": "turno-mananas",
