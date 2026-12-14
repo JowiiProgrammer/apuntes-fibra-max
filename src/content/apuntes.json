@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 150,
+  "version": 151,
   "sections": [
     {
       "id": "tarifas",
@@ -561,10 +561,10 @@
             },
             {
               "id": "mp-navidad-alerta",
+              "md": "Del **18/12/2026 al 10/01/2027**, revisa **cada día** en **Control abonados → EP/Bonos** los **Bonos Navidad** que siguen en **Pendiente de pago**.\n\n- Cuando venga, **cóbrale** (efectivo o tarjeta) y marca el **check** de cobro en el Cuadro de mando.\n- Comprueba que en **Matchpoint** también deja de estar pendiente.",
               "type": "callout",
-              "variant": "danger",
               "title": "Revisa los Bonos Navidad pendientes de pago",
-              "md": "Del **18/12/2026 al 10/01/2027**, revisa **cada día** en **Control abonados → EP/Bonos** los **Bonos Navidad** que siguen en **Pendiente de pago**.\n\n- Cuando venga, **cóbrale** (efectivo o tarjeta) y marca el **check** de cobro en el Cuadro de mando.\n- Comprueba que en **Matchpoint** también deja de estar pendiente."
+              "variant": "danger"
             },
             {
               "id": "mp-navidad-pasos-1",
@@ -1768,6 +1768,102 @@
           ],
           "children": [],
           "updatedAt": "2026-11-23"
+        },
+        {
+          "id": "revertir-baja",
+          "title": "Revertir una baja",
+          "lead": "Cuando alguien tenía la baja programada y al final se queda.",
+          "blocks": [
+            {
+              "id": "rv-pasos-1",
+              "type": "steps",
+              "start": 1,
+              "items": [
+                {
+                  "title": "Abre la ficha del abono",
+                  "md": "Busca a la persona en Matchpoint con el **muñeco con lupa**, ve a **Abonos** y pulsa **Ficha** en su abono. También lo encuentras en **Clientes → Abonos**, filtrando por **Baja programada**."
+                },
+                {
+                  "title": "Borra la Fecha de baja",
+                  "md": "Arriba, al lado de **Estado**, está la **Fecha de baja** (**1**). **Bórrala** y deja el campo vacío."
+                }
+              ]
+            },
+            {
+              "id": "rv-shot-fecha",
+              "type": "screenshot",
+              "src": "/capturas/mp-revertir-baja-fecha.png",
+              "alt": "Ficha del abono en Matchpoint con la Fecha de baja",
+              "caption": "Ficha del abono: la Fecha de baja (1) es la que hay que borrar. Datos cambiados en la captura.",
+              "annotations": [
+                {
+                  "kind": "box",
+                  "x": 75,
+                  "y": 57,
+                  "w": 9,
+                  "h": 10.5
+                },
+                {
+                  "kind": "marker",
+                  "n": 1,
+                  "x": 79.4,
+                  "y": 50
+                }
+              ]
+            },
+            {
+              "id": "rv-pasos-2",
+              "type": "steps",
+              "start": 3,
+              "items": [
+                {
+                  "title": "Vuelve a poner la Fecha próxima cuota",
+                  "md": "Más abajo, en **Fecha Próxima Cuota** (**2**), vuelve a poner la **fecha del próximo pago**. Fíjate en **Cuotas Abonadas Hasta**: si está pagado hasta el 31/12/2026, el próximo pago es el **01/01/2027**."
+                },
+                {
+                  "title": "Guardar y Cerrar",
+                  "md": "Pulsa **Guardar y Cerrar** (**3**). En **Abonos** ya no tiene que salir como **Baja programada**."
+                }
+              ]
+            },
+            {
+              "id": "rv-shot-cuota",
+              "type": "screenshot",
+              "src": "/capturas/mp-revertir-baja-proxima-cuota.png",
+              "alt": "Ficha del abono en Matchpoint con Fecha Próxima Cuota y Guardar y Cerrar",
+              "caption": "Fecha Próxima Cuota (2) y Guardar y Cerrar (3). Datos cambiados en la captura.",
+              "annotations": [
+                {
+                  "kind": "box",
+                  "x": 37.8,
+                  "y": 19.2,
+                  "w": 8.2,
+                  "h": 12.4
+                },
+                {
+                  "kind": "marker",
+                  "n": 2,
+                  "x": 49,
+                  "y": 25.4
+                },
+                {
+                  "kind": "box",
+                  "x": 42.4,
+                  "y": 85,
+                  "w": 9,
+                  "h": 12
+                },
+                {
+                  "kind": "marker",
+                  "n": 3,
+                  "x": 46.9,
+                  "y": 78
+                }
+              ]
+            }
+          ],
+          "children": [],
+          "updatedAt": "2026-12-14"
         },
         {
           "id": "baja-medica",
@@ -4340,6 +4436,13 @@
       "date": "2026-12-10",
       "image": "/novedades/bono-navidad-2026.jpg",
       "title": "Bono Navidad: 50 €"
+    },
+    {
+      "id": "revertir-baja",
+      "date": "2026-12-14",
+      "title": "Nuevo apunte: revertir una baja",
+      "md": "Si alguien tenía la **baja programada** y al final se queda, en Matchpoint entra en la **ficha del abono** y:\n\n1. **Borra la Fecha de baja** (al lado de Estado).\n2. Vuelve a poner la **Fecha Próxima Cuota** (la del próximo pago).\n3. Pulsa **Guardar y Cerrar**.\n\nCon capturas en [Revertir una baja](#revertir-baja).",
+      "image": "/capturas/mp-revertir-baja-fecha.png"
     }
   ],
   "priceTables": [
