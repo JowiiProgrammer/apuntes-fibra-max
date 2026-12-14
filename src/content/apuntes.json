@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 148,
+  "version": 149,
   "sections": [
     {
       "id": "tarifas",
@@ -183,7 +183,7 @@
             },
             {
               "id": "mp-aviso-comprobante",
-              "md": "Las compras de la web llegan al Cuadro de mando: [erp.fibra-max.com](https://erp.fibra-max.com/) → **Control abonados → EP/Bonos**.\n\n- Pestaña **Vigentes** (las que están en vigor) e **Histórico** (las que ya han caducado). Puedes filtrar por **centro** y por **tipo** (entrada puntual o bono).\n- Búscala por **nombre, email, teléfono, producto o referencia**.\n- En cada compra ves el **producto**, la **vigencia** (desde → hasta), el **importe** y el **pago** («Pagado · comunicado por Web»).\n- El **ojo** (Detalle) abre todos sus datos: nombre, DNI, teléfono, correo, dirección… Te sirven para registrarla en Matchpoint.\n\nCompruébalo ahí antes de dar el acceso. Si sale **«Pendiente de pago · efectivo en recepción»**, cóbralo en el paso 11 y después marca el **check** que tiene al lado (**Cobro en efectivo recibido en recepción**).\n\nSi lo pagó con tarjeta, puede tener el bono en el móvil: después del pago la web le deja añadirlo a **Apple Wallet** o **Google Wallet**.",
+              "md": "Las compras de la web llegan al Cuadro de mando: [erp.fibra-max.com](https://erp.fibra-max.com/) → **Control abonados → EP/Bonos**.\n\n- Pestaña **Vigentes** (las que están en vigor) e **Histórico** (las que ya han caducado). Puedes filtrar por **centro** y por **tipo** (entrada puntual o bono).\n- Búscala por **nombre, email, teléfono, producto o referencia**.\n- En cada compra ves el **producto**, la **vigencia** (desde → hasta), el **importe** y el **pago** («Pagado · comunicado por Web»).\n- El **ojo** (Detalle) abre todos sus datos: nombre, DNI, teléfono, correo, dirección… Te sirven para registrarla en Matchpoint.\n\nCompruébalo ahí antes de dar el acceso. Si sale **«Pendiente de pago · efectivo en recepción»**, en el paso 11 pulsa **Crear** (no «Crear y Cobrar») para que le quede la deuda. Cuando pague, marca el **check** que tiene al lado (**Cobro en efectivo recibido en recepción**).\n\nSi lo pagó con tarjeta, puede tener el bono en el móvil: después del pago la web le deja añadirlo a **Apple Wallet** o **Google Wallet**.",
               "type": "callout",
               "title": "Si lo compró por la web: EP/Bonos",
               "variant": "info"
@@ -463,12 +463,12 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "Selecciona el **bono correspondiente** en el desplegable y pulsa **Crear y Cobrar**.",
-                  "title": "Elige el bono y cobra"
+                  "title": "Elige el bono",
+                  "md": "Selecciona el **bono correspondiente** en el desplegable."
                 },
                 {
-                  "md": "Elige el método de pago: **efectivo** o **tarjeta** si paga en recepción, o **transferencia** si sale como **pagado por la web** en EP/Bonos.",
-                  "title": "Método de pago"
+                  "title": "Crear o Crear y Cobrar",
+                  "md": "- **Pone pago en recepción** (en EP/Bonos: «Pendiente de pago · efectivo en recepción»): pulsa **Crear**. Se le genera la **deuda** y queda **pendiente de pago** hasta que pague en recepción.\n- **En cualquier otro caso**: como siempre, **Crear y Cobrar** con método **transferencia**."
                 }
               ],
               "start": 10
@@ -478,7 +478,7 @@
               "alt": "Formulario Bono de Matchpoint con el desplegable de bono y el botón Crear y Cobrar",
               "src": "/capturas/bonos-3-formulario-bono.png",
               "type": "screenshot",
-              "caption": "Formulario del bono: elige el bono y pulsa Crear y Cobrar.",
+              "caption": "Formulario del bono: elige el bono y pulsa Crear y Cobrar (o Crear si pone pago en recepción).",
               "annotations": [
                 {
                   "h": 6.15,
@@ -554,7 +554,7 @@
             },
             {
               "id": "mp-navidad-intro",
-              "md": "Se da de alta **igual que un bono** (pasos de arriba). Lo único que cambia es el botón al crearlo en Matchpoint:\n\n- **Pone pago en recepción** (pendiente de pago en el Cuadro de mando): pulsa **Crear**. Se le genera la **deuda de 50 €** y la paga en recepción.\n- **Ya está pagado** (por la web): como siempre, **Crear y Cobrar** con **transferencia**.\n\nLos pasos de abajo son para el caso de **pago en recepción**.",
+              "md": "Se da de alta **igual que un bono** (pasos de arriba), con la misma regla en el paso 11: **Crear** si pone **pago en recepción** (se le genera la **deuda de 50 €**) y, si no, **Crear y Cobrar** con **transferencia**.\n\nLos pasos de abajo son para el caso de **pago en recepción**.",
               "type": "callout",
               "title": "Bono Navidad (50 €, del 18/12/2026 al 10/01/2027)",
               "variant": "warning"
@@ -614,8 +614,8 @@
                   "title": "Contrata el bono en Matchpoint"
                 },
                 {
-                  "title": "Pago en recepción: pulsa «Crear»",
-                  "md": "**Solo si pone pago en recepción**: pulsa **Crear** (**2**), no «Crear y Cobrar» ni «Crear y Marcar como Cobrado». Con **Crear** se le genera la **deuda de 50 €** y queda **pendiente de pago**.\n\nSi ya está **pagado por la web**, pulsa **Crear y Cobrar** con **transferencia**, como cualquier bono."
+                  "md": "**Pago en recepción**: pulsa **Crear** (**2**), no «Crear y Cobrar» ni «Crear y Marcar como Cobrado». Se le genera la **deuda de 50 €** y queda **pendiente de pago**.\n\nEn cualquier otro caso, **Crear y Cobrar** con **transferencia**, como siempre.",
+                  "title": "Pago en recepción: pulsa «Crear»"
                 }
               ],
               "start": 2
