@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 151,
+  "version": 152,
   "sections": [
     {
       "id": "tarifas",
@@ -1771,93 +1771,93 @@
         },
         {
           "id": "revertir-baja",
-          "title": "Revertir una baja",
           "lead": "Cuando alguien tenía la baja programada y al final se queda.",
+          "title": "Revertir una baja",
           "blocks": [
             {
               "id": "rv-pasos-1",
               "type": "steps",
-              "start": 1,
               "items": [
                 {
-                  "title": "Abre la ficha del abono",
-                  "md": "Busca a la persona en Matchpoint con el **muñeco con lupa**, ve a **Abonos** y pulsa **Ficha** en su abono. También lo encuentras en **Clientes → Abonos**, filtrando por **Baja programada**."
+                  "md": "Busca a la persona en Matchpoint con el **muñeco con lupa**, ve a **Abonos** y pulsa **Ficha** en su abono. También lo encuentras en **Clientes → Abonos**, filtrando por **Baja programada**.",
+                  "title": "Abre la ficha del abono"
                 },
                 {
-                  "title": "Borra la Fecha de baja",
-                  "md": "Arriba, al lado de **Estado**, está la **Fecha de baja** (**1**). **Bórrala** y deja el campo vacío."
+                  "md": "Arriba, al lado de **Estado**, está la **Fecha de baja** (**1**). **Bórrala** y deja el campo vacío.",
+                  "title": "Borra la Fecha de baja"
                 }
-              ]
+              ],
+              "start": 1
             },
             {
               "id": "rv-shot-fecha",
-              "type": "screenshot",
-              "src": "/capturas/mp-revertir-baja-fecha.png",
               "alt": "Ficha del abono en Matchpoint con la Fecha de baja",
+              "src": "/capturas/mp-revertir-baja-fecha.png",
+              "type": "screenshot",
               "caption": "Ficha del abono: la Fecha de baja (1) es la que hay que borrar. Datos cambiados en la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 10.5,
+                  "w": 9,
                   "x": 75,
                   "y": 57,
-                  "w": 9,
-                  "h": 10.5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 79.4,
-                  "y": 50
+                  "y": 50,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "rv-pasos-2",
               "type": "steps",
-              "start": 3,
               "items": [
                 {
-                  "title": "Vuelve a poner la Fecha próxima cuota",
-                  "md": "Más abajo, en **Fecha Próxima Cuota** (**2**), vuelve a poner la **fecha del próximo pago**. Fíjate en **Cuotas Abonadas Hasta**: si está pagado hasta el 31/12/2026, el próximo pago es el **01/01/2027**."
+                  "md": "Más abajo, en **Fecha Próxima Cuota** (**2**), vuelve a poner la **fecha del próximo pago**. Fíjate en **Cuotas Abonadas Hasta**: si está pagado hasta el 31/12/2026, el próximo pago es el **01/01/2027**.",
+                  "title": "Vuelve a poner la Fecha próxima cuota"
                 },
                 {
-                  "title": "Guardar y Cerrar",
-                  "md": "Pulsa **Guardar y Cerrar** (**3**). En **Abonos** ya no tiene que salir como **Baja programada**."
+                  "md": "Pulsa **Guardar y Cerrar** (**3**). En **Abonos** ya no tiene que salir como **Baja programada**.",
+                  "title": "Guardar y Cerrar"
                 }
-              ]
+              ],
+              "start": 3
             },
             {
               "id": "rv-shot-cuota",
-              "type": "screenshot",
-              "src": "/capturas/mp-revertir-baja-proxima-cuota.png",
               "alt": "Ficha del abono en Matchpoint con Fecha Próxima Cuota y Guardar y Cerrar",
+              "src": "/capturas/mp-revertir-baja-proxima-cuota.png",
+              "type": "screenshot",
               "caption": "Fecha Próxima Cuota (2) y Guardar y Cerrar (3). Datos cambiados en la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 12.4,
+                  "w": 8.2,
                   "x": 37.8,
                   "y": 19.2,
-                  "w": 8.2,
-                  "h": 12.4
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 49,
-                  "y": 25.4
+                  "y": 25.4,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 12,
+                  "w": 9,
                   "x": 42.4,
                   "y": 85,
-                  "w": 9,
-                  "h": 12
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 3,
                   "x": 46.9,
-                  "y": 78
+                  "y": 78,
+                  "kind": "marker"
                 }
               ]
             }
@@ -3808,6 +3808,52 @@
           ],
           "children": [],
           "updatedAt": "2026-10-09"
+        },
+        {
+          "id": "revision-cuadro-mando",
+          "title": "Revisión del Cuadro de mando",
+          "lead": "Abonados en los que el programa detecta algo raro en Matchpoint.",
+          "blocks": [
+            {
+              "id": "rev-pruebas",
+              "type": "callout",
+              "variant": "info",
+              "title": "En pruebas",
+              "md": "Este apartado se está probando y se irán añadiendo **normas** para que detecte más cosas."
+            },
+            {
+              "id": "rev-pasos",
+              "type": "steps",
+              "start": 1,
+              "items": [
+                {
+                  "title": "Mira quién sale en Revisión",
+                  "md": "En el Cuadro de mando, apartado **[Revisión](https://erp.fibra-max.com/control/revision)**, van saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**."
+                },
+                {
+                  "title": "Corrígelo en Matchpoint",
+                  "md": "Entra en su ficha de Matchpoint y arregla lo que esté mal."
+                },
+                {
+                  "title": "Marca el check",
+                  "md": "Cuando lo hayas corregido en Matchpoint, **marca el check**. Así el resto del equipo sabe que ya está arreglado."
+                },
+                {
+                  "title": "Si vuelve a salir",
+                  "md": "Si la persona **vuelve a salir**, es que el programa **lo sigue detectando como que está mal**. Revísalo otra vez en Matchpoint."
+                }
+              ]
+            },
+            {
+              "id": "rev-avisa",
+              "type": "callout",
+              "variant": "tip",
+              "title": "Avisa de lo que veas",
+              "md": "- Si sale alguien marcado como que **está mal** y en realidad **está bien**, **avísalo**.\n- Si se te ocurre **algo más que podría revisar** el programa, **avísalo** también.\n\nLa idea es ir añadiendo **normas** al programa para que detecte este tipo de cosas."
+            }
+          ],
+          "children": [],
+          "updatedAt": "2026-12-14"
         }
       ],
       "updatedAt": "2026-11-24"
@@ -4439,10 +4485,16 @@
     },
     {
       "id": "revertir-baja",
-      "date": "2026-12-14",
-      "title": "Nuevo apunte: revertir una baja",
       "md": "Si alguien tenía la **baja programada** y al final se queda, en Matchpoint entra en la **ficha del abono** y:\n\n1. **Borra la Fecha de baja** (al lado de Estado).\n2. Vuelve a poner la **Fecha Próxima Cuota** (la del próximo pago).\n3. Pulsa **Guardar y Cerrar**.\n\nCon capturas en [Revertir una baja](#revertir-baja).",
-      "image": "/capturas/mp-revertir-baja-fecha.png"
+      "date": "2026-12-14",
+      "image": "/capturas/mp-revertir-baja-fecha.png",
+      "title": "Nuevo apunte: revertir una baja"
+    },
+    {
+      "id": "erp-revision",
+      "date": "2026-12-14",
+      "title": "Cuadro de mando: Revisión (en pruebas)",
+      "md": "En **Revisión** del Cuadro de mando irán saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**.\n\n- **Corrígelo en Matchpoint** y luego **marca el check**, para que el resto sepa que ya está arreglado.\n- Si **vuelve a salir**, es que lo sigue detectando como que está mal.\n- **Avisa** si sale algo como que está mal y está bien, o si se te ocurre algo más que podría revisar. La idea es ir añadiendo **normas** al programa.\n\nMás en [Revisión del Cuadro de mando](#revision-cuadro-mando)."
     }
   ],
   "priceTables": [
