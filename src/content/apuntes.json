@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 147,
+  "version": 148,
   "sections": [
     {
       "id": "tarifas",
@@ -554,7 +554,7 @@
             },
             {
               "id": "mp-navidad-intro",
-              "md": "Se da de alta **igual que un bono** (pasos de arriba), pero en Matchpoint se pulsa **Crear** (no «Crear y Cobrar»). Así el bono queda creado con **la deuda de 50 €** pendiente, que paga en recepción.",
+              "md": "Se da de alta **igual que un bono** (pasos de arriba). Lo único que cambia es el botón al crearlo en Matchpoint:\n\n- **Pone pago en recepción** (pendiente de pago en el Cuadro de mando): pulsa **Crear**. Se le genera la **deuda de 50 €** y la paga en recepción.\n- **Ya está pagado** (por la web): como siempre, **Crear y Cobrar** con **transferencia**.\n\nLos pasos de abajo son para el caso de **pago en recepción**.",
               "type": "callout",
               "title": "Bono Navidad (50 €, del 18/12/2026 al 10/01/2027)",
               "variant": "warning"
@@ -614,8 +614,8 @@
                   "title": "Contrata el bono en Matchpoint"
                 },
                 {
-                  "md": "Pulsa **Crear** (**2**), **no** «Crear y Cobrar» ni «Crear y Marcar como Cobrado». Con **Crear** se le genera la **deuda de 50 €** y queda **pendiente de pago**.",
-                  "title": "Pulsa «Crear»"
+                  "title": "Pago en recepción: pulsa «Crear»",
+                  "md": "**Solo si pone pago en recepción**: pulsa **Crear** (**2**), no «Crear y Cobrar» ni «Crear y Marcar como Cobrado». Con **Crear** se le genera la **deuda de 50 €** y queda **pendiente de pago**.\n\nSi ya está **pagado por la web**, pulsa **Crear y Cobrar** con **transferencia**, como cualquier bono."
                 }
               ],
               "start": 2
