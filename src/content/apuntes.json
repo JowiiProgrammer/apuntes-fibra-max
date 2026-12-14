@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 154,
+  "version": 155,
   "sections": [
     {
       "id": "tarifas",
@@ -3723,34 +3723,34 @@
         },
         {
           "id": "trabajadores-externos",
-          "title": "Registro de trabajadores externos",
           "lead": "Horas de entrada y salida de las empresas externas que vienen a trabajar al centro.",
+          "title": "Registro de trabajadores externos",
           "blocks": [
             {
               "id": "ext-descarga",
-              "type": "download",
-              "title": "Registro de trabajadores externos (Excel)",
               "href": "/documentos/registro-trabajadores-externos.xlsx",
-              "note": "Una hoja por empresa y una hoja «Resumen» con el total de horas de cada una."
+              "note": "Una hoja por empresa y una hoja «Resumen» con el total de horas de cada una.",
+              "type": "download",
+              "title": "Registro de trabajadores externos (Excel)"
             },
             {
               "id": "ext-pasos",
               "type": "steps",
-              "start": 1,
               "items": [
                 {
-                  "title": "Busca la hoja de la empresa",
-                  "md": "Cada empresa tiene su hoja. Si es una **empresa nueva**, duplica la hoja **«Plantilla»** y pon el nombre de la empresa. En la hoja **Resumen** tienes la explicación para añadirla."
+                  "md": "Cada empresa tiene su hoja. Si es una **empresa nueva**, duplica la hoja **«Plantilla»** y pon el nombre de la empresa. En la hoja **Resumen** tienes la explicación para añadirla.",
+                  "title": "Busca la hoja de la empresa"
                 },
                 {
-                  "title": "Apunta la jornada",
-                  "md": "Escribe la **fecha** (y el **trabajador**, si quieres) y anota las horas en las **casillas rosas** (hh:mm): entrada, descanso y salida. El **descanso** y las **horas trabajadas** se calculan solas. Si no hacen descanso, deja vacías «Salida descanso» y «Vuelta descanso»."
+                  "md": "Escribe la **fecha** (y el **trabajador**, si quieres) y anota las horas en las **casillas rosas** (hh:mm): entrada, descanso y salida. El **descanso** y las **horas trabajadas** se calculan solas. Si no hacen descanso, deja vacías «Salida descanso» y «Vuelta descanso».",
+                  "title": "Apunta la jornada"
                 },
                 {
-                  "title": "Guárdalo en el OneDrive común",
-                  "md": "Una vez guardado, **guárdalo en el OneDrive común «Recepciones»**, en la **carpeta de tu centro**."
+                  "md": "Una vez guardado, **guárdalo en el OneDrive común «Recepciones»**, en la **carpeta de tu centro**.",
+                  "title": "Guárdalo en el OneDrive común"
                 }
-              ]
+              ],
+              "start": 1
             }
           ],
           "children": [],
@@ -4530,6 +4530,12 @@
       "md": "En **Revisión** del Cuadro de mando irán saliendo las personas en las que el programa detecta **algo raro en Matchpoint**. Por ejemplo, **fechas que están mal** o **que falta alguna**.\n\n- **Corrígelo en Matchpoint** y luego **marca el check**, para que el resto sepa que ya está arreglado.\n- Si **vuelve a salir**, es que lo sigue detectando como que está mal.\n- **Avisa** si sale algo como que está mal y está bien, o si se te ocurre algo más que podría revisar. La idea es ir añadiendo **normas** al programa.\n\nMás en [Revisión del Cuadro de mando](#revision-cuadro-mando).",
       "date": "2026-12-14",
       "title": "Cuadro de mando: Revisión (en pruebas)"
+    },
+    {
+      "id": "trabajadores-externos",
+      "date": "2026-12-14",
+      "title": "Registro de trabajadores externos (Excel)",
+      "md": "Ya podéis descargar el **Excel para registrar las horas** de las empresas externas que vienen a trabajar al centro: una hoja por empresa, con entrada, descanso y salida. Las horas se calculan solas.\n\n**Importante:** una vez guardado, guardadlo en el **OneDrive común «Recepciones»**, en la **carpeta de vuestro centro**.\n\nDescárgalo en [Registro de trabajadores externos](#trabajadores-externos)."
     }
   ],
   "priceTables": [
