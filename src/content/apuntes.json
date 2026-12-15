@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 155,
+  "version": 156,
   "sections": [
     {
       "id": "tarifas",
@@ -2223,7 +2223,7 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "En la ficha de la devolución pulsa **Exportar** (**1**): es el Excel de las devoluciones que hay que pasar a Carlos Huertas (siguiente paso).",
+                  "md": "En la ficha de la devolución pulsa **Exportar** (**1**): es el Excel de las devoluciones que hay que **subir al Cuadro de mando** (siguiente paso).",
                   "title": "Exporta a Excel"
                 }
               ],
@@ -2263,15 +2263,57 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "Pásale a **Carlos Huertas** el **Excel de las devoluciones** que acabas de exportar.\n\nYa **no** se apunta nada en el Excel **Recibos Devueltos**.",
-                  "title": "Pásale el Excel a Carlos Huertas"
+                  "title": "Sube el Excel al Cuadro de mando",
+                  "md": "En el [Cuadro de mando](https://erp.fibra-max.com/) ve a **Control abonados → Recibos devueltos**, pestaña **Recibos** (**1**), y pulsa **Subir Excel** (**2**). Elige el Excel de las devoluciones que acabas de exportar.\n\nYa **no** se le envía el Excel a Carlos Huertas: lo subimos nosotros aquí. Y ya **no** se apunta nada en el Excel **Recibos Devueltos**."
+                }
+              ],
+              "start": 9
+            },
+            {
+              "id": "rd-shot-subir",
+              "type": "screenshot",
+              "src": "/capturas/erp-recibos-devueltos-subir-excel.png",
+              "alt": "Recibos devueltos del Cuadro de mando con el botón Subir Excel",
+              "caption": "Control abonados → Recibos devueltos: pestaña Recibos (1) y Subir Excel (2).",
+              "annotations": [
+                {
+                  "kind": "box",
+                  "x": 0.6,
+                  "y": 38.5,
+                  "w": 6.5,
+                  "h": 14
                 },
+                {
+                  "kind": "marker",
+                  "n": 1,
+                  "x": 3.9,
+                  "y": 33
+                },
+                {
+                  "kind": "box",
+                  "x": 8.4,
+                  "y": 76.5,
+                  "w": 8.9,
+                  "h": 18.5
+                },
+                {
+                  "kind": "marker",
+                  "n": 2,
+                  "x": 12.9,
+                  "y": 69
+                }
+              ]
+            },
+            {
+              "id": "rd-pasos-3",
+              "type": "steps",
+              "start": 10,
+              "items": [
                 {
                   "md": "A cada persona con recibo devuelto, en su perfil ve a **Abonos → lápiz** y cambia el **Tipo de abono** a **Cuota penalización** (**20 € al mes**). Revisa que la **fecha de próximo pago** quede bien y guarda.\n\nEsta cuota **no pasa a remesa**: cada mes que no venga a pagar, se le queda como **deuda**.",
                   "title": "Ponle la Cuota penalización"
                 }
-              ],
-              "start": 9
+              ]
             },
             {
               "id": "rd-avisos",
@@ -2331,7 +2373,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2026-12-15"
         }
       ],
       "updatedAt": "2026-11-24"
@@ -3669,7 +3711,7 @@
               "type": "checklist",
               "items": [
                 "Revisión y modificación del Excel de cambios (situaciones extraordinarias) y Matchpoint",
-                "Recibos devueltos: cargarlos en Matchpoint, pasar el Excel de devoluciones a Carlos Huertas y poner la Cuota penalización",
+                "Recibos devueltos: cargarlos en Matchpoint, subir el Excel de devoluciones al Cuadro de mando y poner la Cuota penalización",
                 "Gestión de renovaciones (en recepción)"
               ],
               "title": "Del día 1 al 10"
@@ -4533,9 +4575,16 @@
     },
     {
       "id": "trabajadores-externos",
+      "md": "Ya podéis descargar el **Excel para registrar las horas** de las empresas externas que vienen a trabajar al centro: una hoja por empresa, con entrada, descanso y salida. Las horas se calculan solas.\n\n**Importante:** una vez guardado, guardadlo en el **OneDrive común «Recepciones»**, en la **carpeta de vuestro centro**.\n\nDescárgalo en [Registro de trabajadores externos](#trabajadores-externos).",
       "date": "2026-12-14",
-      "title": "Registro de trabajadores externos (Excel)",
-      "md": "Ya podéis descargar el **Excel para registrar las horas** de las empresas externas que vienen a trabajar al centro: una hoja por empresa, con entrada, descanso y salida. Las horas se calculan solas.\n\n**Importante:** una vez guardado, guardadlo en el **OneDrive común «Recepciones»**, en la **carpeta de vuestro centro**.\n\nDescárgalo en [Registro de trabajadores externos](#trabajadores-externos)."
+      "title": "Registro de trabajadores externos (Excel)"
+    },
+    {
+      "id": "recibos-devueltos-subir-excel",
+      "date": "2026-12-15",
+      "title": "Recibos devueltos: el Excel se sube al Cuadro de mando",
+      "md": "Cambio al gestionar los recibos devueltos: el **Excel exportado de la devolución** ya **no** se le envía a Carlos Huertas. Lo **subimos nosotros directamente** en el Cuadro de mando:\n\n**Control abonados → Recibos devueltos → pestaña Recibos → Subir Excel.**\n\nMás en [Recibos devueltos](#recibos-devueltos).",
+      "image": "/capturas/erp-recibos-devueltos-subir-excel.png"
     }
   ],
   "priceTables": [
