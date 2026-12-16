@@ -4280,115 +4280,115 @@
             },
             {
               "id": "ar-devuelto",
+              "md": "Al anular un recibo, en **Abonos** el cobro puede quedar como **Devuelto**. Para ponerlo **Al corriente**, marca como cobrado el ticket de esa cuota (pasos 7 a 9).",
               "type": "callout",
-              "variant": "warning",
               "title": "Si después el abono sale como «Devuelto»",
-              "md": "Al anular un recibo, en **Abonos** el cobro puede quedar como **Devuelto**. Para ponerlo **Al corriente**, marca como cobrado el ticket de esa cuota (pasos 7 a 9)."
+              "variant": "warning"
             },
             {
               "id": "ar-7",
               "type": "steps",
-              "start": 7,
               "items": [
                 {
-                  "title": "Facturación y Cobro → Ventas y Abonos",
-                  "md": "En la ficha del abonado ve a **Facturación y Cobro**, pestaña **Ventas y Abonos**. Busca el **ticket** de la cuota que **no está marcado como cobrado**: la casilla **Cob.** está vacía. Pulsa su **lápiz** verde."
+                  "md": "En la ficha del abonado ve a **Facturación y Cobro**, pestaña **Ventas y Abonos**. Busca el **ticket** de la cuota que **no está marcado como cobrado**: la casilla **Cob.** está vacía. Pulsa su **lápiz** verde.",
+                  "title": "Facturación y Cobro → Ventas y Abonos"
                 }
-              ]
+              ],
+              "start": 7
             },
             {
               "id": "ar-shot-ventas",
-              "type": "screenshot",
-              "src": "/capturas/mp-al-corriente-ventas.png",
               "alt": "Facturación y Cobro, pestaña Ventas y Abonos, con la columna Cob. y el lápiz de cada ticket",
+              "src": "/capturas/mp-al-corriente-ventas.png",
+              "type": "screenshot",
               "caption": "Ventas y Abonos: la columna Cob. dice si el ticket está cobrado; el lápiz verde abre el ticket.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 8,
+                  "w": 7.6,
                   "x": 0,
                   "y": 2.6,
-                  "w": 7.6,
-                  "h": 8
+                  "kind": "box"
                 },
                 {
-                  "kind": "box",
+                  "h": 59,
+                  "w": 2.8,
                   "x": 84,
                   "y": 40.2,
-                  "w": 2.8,
-                  "h": 59
+                  "kind": "box"
                 },
                 {
-                  "kind": "box",
+                  "h": 50.6,
+                  "w": 2.2,
                   "x": 94.8,
                   "y": 48.6,
-                  "w": 2.2,
-                  "h": 50.6
+                  "kind": "box"
                 }
               ]
             },
             {
               "id": "ar-8",
               "type": "steps",
-              "start": 8,
               "items": [
                 {
-                  "title": "Marcar como Cobrado",
-                  "md": "Dentro del ticket pulsa **Marcar como Cobrado** (**1**)."
+                  "md": "Dentro del ticket pulsa **Marcar como Cobrado** (**1**).",
+                  "title": "Marcar como Cobrado"
                 },
                 {
-                  "title": "Actualizar",
-                  "md": "Pulsa **Actualizar** (**2**). En **Abonos** ya saldrá **Al corriente**."
+                  "md": "Pulsa **Actualizar** (**2**). En **Abonos** ya saldrá **Al corriente**.",
+                  "title": "Actualizar"
                 }
-              ]
+              ],
+              "start": 8
             },
             {
               "id": "ar-shot-ticket",
-              "type": "screenshot",
-              "src": "/capturas/mp-al-corriente-ticket.png",
               "alt": "Ticket de Matchpoint con los botones Marcar como Cobrado y Actualizar",
+              "src": "/capturas/mp-al-corriente-ticket.png",
+              "type": "screenshot",
               "caption": "Ticket: Marcar como Cobrado (1) y Actualizar (2). En la captura sale en gris porque ese ticket ya estaba cobrado.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 10.4,
+                  "w": 7.7,
                   "x": 66.4,
                   "y": 86.8,
-                  "w": 7.7,
-                  "h": 10.4
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 1,
                   "x": 70.2,
-                  "y": 80.6
+                  "y": 80.6,
+                  "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 10.4,
+                  "w": 4.2,
                   "x": 54.2,
                   "y": 86.8,
-                  "w": 4.2,
-                  "h": 10.4
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 2,
                   "x": 56.3,
-                  "y": 80.6
+                  "y": 80.6,
+                  "kind": "marker"
                 }
               ]
             },
             {
               "id": "ar-shot-abono",
-              "type": "screenshot",
-              "src": "/capturas/mp-al-corriente-abono.png",
               "alt": "Abono en Matchpoint con el cobro Al corriente",
+              "src": "/capturas/mp-al-corriente-abono.png",
+              "type": "screenshot",
               "caption": "Resultado: en Abonos, el cobro sale Al corriente. Nombre cambiado en la captura.",
               "annotations": [
                 {
-                  "kind": "box",
+                  "h": 22,
+                  "w": 5.4,
                   "x": 49.1,
                   "y": 42,
-                  "w": 5.4,
-                  "h": 22
+                  "kind": "box"
                 }
               ]
             }
@@ -4702,10 +4702,10 @@
     },
     {
       "id": "abono-al-corriente",
-      "date": "2026-12-16",
-      "title": "Poner el abono «Al corriente» en Matchpoint",
       "md": "Si al **anular un recibo** el abono queda como **Devuelto** en Matchpoint:\n\n1. Ve a **Facturación y Cobro → Ventas y Abonos**.\n2. Busca el **ticket que no está marcado como cobrado** (casilla **Cob.** vacía) y pulsa su **lápiz**.\n3. Pulsa **Marcar como Cobrado** y luego **Actualizar**.\n\nYa saldrá **Al corriente**. Con capturas en [Anular un recibo](#anular-recibo).",
-      "image": "/capturas/mp-al-corriente-ticket.png"
+      "date": "2026-12-16",
+      "image": "/capturas/mp-al-corriente-ticket.png",
+      "title": "Poner el abono «Al corriente» en Matchpoint"
     }
   ],
   "priceTables": [
