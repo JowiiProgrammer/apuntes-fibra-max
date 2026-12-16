@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 158,
+  "version": 159,
   "sections": [
     {
       "id": "tarifas",
@@ -3741,10 +3741,10 @@
             },
             {
               "id": "im-escritorio",
+              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien.**",
               "type": "callout",
-              "variant": "warning",
               "title": "Ábrelo desde la carpeta del escritorio, no desde el navegador",
-              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien.**"
+              "variant": "warning"
             },
             {
               "id": "im-pasos",
@@ -4414,98 +4414,134 @@
       "blocks": [
         {
           "id": "ca-donde",
+          "md": "Excel **CONTROL ABONADOS FIBRA MAX**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Es el mismo para **todos los centros** y **los avisos cuentan para todos los centros**.",
           "type": "callout",
-          "variant": "info",
           "title": "Dónde está",
-          "md": "Excel **CONTROL DE ACTITUDES**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Es el mismo para **todos los centros** y **los avisos cuentan para todos los centros**."
+          "variant": "info"
         },
         {
           "id": "ca-escritorio",
+          "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien** (las macros y los botones no van). Igual que el Excel de [mantenimiento](#incidencias-mantenimiento).",
           "type": "callout",
-          "variant": "warning",
           "title": "Ábrelo desde la carpeta del escritorio, no desde el navegador",
-          "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien** (las macros y los botones no van). Igual que el Excel de [mantenimiento](#incidencias-mantenimiento)."
+          "variant": "warning"
         },
         {
           "id": "ca-pasos",
           "type": "steps",
-          "start": 1,
           "items": [
             {
-              "title": "Revisa el control de accesos",
-              "md": "En Matchpoint revisa el **control de accesos** (**Control Acceso → Historial de accesos** o **Accesos en vivo**) para tener el **nombre y apellido** de la persona."
+              "md": "En Matchpoint revisa el **control de accesos** (**Control Acceso → Historial de accesos** o **Accesos en vivo**) para tener el **nombre y apellido** de la persona.",
+              "title": "Revisa el control de accesos"
             },
             {
-              "title": "Apunta el aviso en el Excel",
-              "md": "Como se explica justo debajo."
+              "md": "Como se explica justo debajo.",
+              "title": "Apunta el aviso en el Excel"
             },
             {
-              "title": "Coméntaselo a Alex",
-              "md": "Antes de nada, **coméntaselo primero a Alex**."
+              "md": "Antes de nada, **coméntaselo primero a Alex**.",
+              "title": "Coméntaselo a Alex"
             },
             {
-              "title": "Aviso por escrito y expulsiones: con autorización",
-              "md": "Si **Alex o Xevi** lo **autorizan**, el **aviso por escrito** o la **expulsión** se lo **enviamos nosotros directamente** desde recepción. Sin su autorización, no se envía."
+              "md": "Si **Alex o Xevi** lo **autorizan**, el **aviso por escrito** o la **expulsión** se lo **enviamos nosotros directamente** desde recepción. Sin su autorización, no se envía.",
+              "title": "Aviso por escrito y expulsiones: con autorización"
             }
-          ]
+          ],
+          "start": 1
+        },
+        {
+          "id": "ca-colores",
+          "type": "text",
+          "md": "### Cada centro tiene su pestaña y color\n\n- **Granollers:** rojo\n- **Blanes:** azul\n- **Cabrera:** verde\n- **Mataró:** dorado\n- **Mollet:** morado"
         },
         {
           "id": "ca-apuntar",
-          "type": "text",
-          "md": "### Apuntar un aviso en el Excel\n\nSi Excel lo pide, activa las macros (**«Habilitar contenido»**)."
+          "md": "### Apuntar un aviso en el Excel\n\nSi Excel lo pide, activa las macros (**«Habilitar contenido»**).",
+          "type": "text"
         },
         {
           "id": "ca-excel",
           "type": "steps",
+          "items": [
+            {
+              "md": "Solo en la de **tu centro**. No escribas en la de otro.",
+              "title": "Entra en la pestaña FORM de tu centro"
+            },
+            {
+              "md": "En **Tipo**, elige **Abonado** o **Coche**. Solo salen las casillas de ese tipo.",
+              "title": "Elige el tipo"
+            },
+            {
+              "md": "El **nombre del abonado** o la **matrícula**.",
+              "title": "Escribe quién es"
+            },
+            {
+              "md": "Pon **quién lo apunta**, el **motivo** y **qué ha pasado**. Si dejas la **fecha** vacía, se pone la de hoy. Si es un **coche**, añade **modelo y color**.",
+              "title": "Rellena el aviso"
+            },
+            {
+              "md": "Y confirma.",
+              "title": "Pulsa AÑADIR AVISO"
+            }
+          ],
+          "start": 1
+        },
+        {
+          "id": "ca-fichas",
+          "md": "Si la persona ya tiene avisos, se suma el siguiente. Si salen **nombres parecidos**, elige el correcto para no duplicarlo.",
+          "type": "callout",
+          "title": "No hace falta crear fichas nuevas",
+          "variant": "tip"
+        },
+        {
+          "id": "ca-sistema",
+          "md": "**Abonados**\n\n1. Aviso verbal y anotarlo.\n2. Aviso formal por escrito.\n3. Expulsión 1 semana.\n4. Valorar expulsión definitiva.\n\n**Parking**\n\n1. Un aviso más y se llama a la grúa.\n2. A partir del segundo, llamar a la grúa.",
+          "type": "callout",
+          "title": "Qué toca según el nivel",
+          "variant": "warning"
+        },
+        {
+          "id": "ca-graves",
+          "md": "En **Sanción directa** se puede poner **expulsión de X semanas o definitiva**, sin esperar a los niveles. El **Nivel** solo se rellena si lo quieres poner a mano.",
+          "type": "callout",
+          "title": "Casos graves (solo abonados)",
+          "variant": "danger"
+        },
+        {
+          "id": "ca-buscar",
+          "md": "### Buscar a alguien\n\n- Botón **BUSCAR ABONADO** en tu formulario.\n- O pestaña **BUSCAR**: escribe parte del nombre, apellido o matrícula en la **casilla rosa** y pulsa **Enter**.",
+          "type": "text"
+        },
+        {
+          "id": "ca-eliminar",
+          "type": "text",
+          "md": "### Eliminar una ficha"
+        },
+        {
+          "id": "ca-eliminar-pasos",
+          "type": "steps",
           "start": 1,
           "items": [
             {
-              "title": "Entra en la pestaña FORM de tu centro",
-              "md": "Solo en la de **tu centro**. No escribas en la de otro."
+              "title": "Pestaña FICHAS → ELIMINAR FICHA",
+              "md": "Sirve también para **parking**."
             },
             {
-              "title": "Elige el tipo",
-              "md": "En **Tipo**, elige **Abonado** o **Coche**."
+              "title": "Busca la ficha",
+              "md": "Escribe el **nombre** o la **matrícula** y elige el **número**."
             },
             {
-              "title": "Escribe quién es",
-              "md": "El **nombre del abonado** o la **matrícula**."
-            },
-            {
-              "title": "Rellena el aviso",
-              "md": "Pon **quién lo apunta**, el **motivo** y **qué ha pasado**. Si dejas la **fecha** vacía, se pone la de hoy. Si es un **coche**, añade **modelo y color**."
-            },
-            {
-              "title": "Pulsa AÑADIR AVISO",
-              "md": "Y confirma."
+              "title": "Pon quién la elimina y confirma",
+              "md": "Se borran **todos sus avisos** y queda anotado en **HISTORIAL**."
             }
           ]
         },
         {
-          "id": "ca-fichas",
-          "type": "callout",
-          "variant": "tip",
-          "title": "No hace falta crear fichas nuevas",
-          "md": "Si la persona ya tiene avisos, se suma el siguiente. Si salen **nombres parecidos**, elige el correcto para no duplicarlo."
-        },
-        {
-          "id": "ca-sistema",
-          "type": "callout",
-          "variant": "warning",
-          "title": "Qué toca según el nivel",
-          "md": "**Abonados**\n\n1. Aviso verbal y anotarlo.\n2. Aviso formal por escrito.\n3. Expulsión 1 semana.\n4. Valorar expulsión definitiva.\n\n**Parking**\n\n1. Un aviso más y se llama a la grúa.\n2. A partir del segundo, llamar a la grúa."
-        },
-        {
-          "id": "ca-graves",
+          "id": "ca-no-borrar",
           "type": "callout",
           "variant": "danger",
-          "title": "Casos graves (solo abonados)",
-          "md": "En **Sanción directa** se puede poner **expulsión de X semanas o definitiva**, sin esperar a los niveles. El **Nivel** solo se rellena si lo quieres poner a mano."
-        },
-        {
-          "id": "ca-buscar",
-          "type": "text",
-          "md": "### Buscar a alguien\n\n- Botón **BUSCAR ABONADO** en tu formulario.\n- O pestaña **BUSCAR**: escribe parte del nombre, apellido o matrícula en la **casilla rosa** y pulsa **Enter**."
+          "title": "No borres filas a mano",
+          "md": "Para quitar una ficha usa siempre **ELIMINAR FICHA**."
         }
       ],
       "children": [],
@@ -4781,9 +4817,9 @@
     },
     {
       "id": "control-actitudes",
+      "md": "Para apuntar **avisos a abonados o coches** (parking). Es el Excel **CONTROL ABONADOS FIBRA MAX**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Cada centro tiene su pestaña y su color.\n\n⚠️ **Ábrelo desde la carpeta del escritorio vinculada al OneDrive**, no desde el navegador, o no funcionará bien (igual que el de mantenimiento).\n\nCómo apuntar un aviso, qué toca según el nivel, cómo buscar a alguien y cómo eliminar una ficha en [Control de actitudes y normativa de sala](#control-actitudes).",
       "date": "2026-12-16",
-      "title": "Nuevo Excel de Control de actitudes",
-      "md": "Para apuntar **avisos a abonados o coches** (parking). Está en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**.\n\n⚠️ **Ábrelo desde la carpeta del escritorio vinculada al OneDrive**, no desde el navegador, o no funcionará bien (igual que el de mantenimiento).\n\nCómo apuntar un aviso, qué toca según el nivel y cómo buscar a alguien en [Control de actitudes y normativa de sala](#control-actitudes)."
+      "title": "Nuevo Excel de Control de actitudes"
     }
   ],
   "priceTables": [
