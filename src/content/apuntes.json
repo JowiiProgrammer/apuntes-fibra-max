@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 157,
+  "version": 158,
   "sections": [
     {
       "id": "tarifas",
@@ -3740,6 +3740,13 @@
               "variant": "info"
             },
             {
+              "id": "im-escritorio",
+              "type": "callout",
+              "variant": "warning",
+              "title": "Ábrelo desde la carpeta del escritorio, no desde el navegador",
+              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien.**"
+            },
+            {
               "id": "im-pasos",
               "type": "steps",
               "items": [
@@ -3761,7 +3768,7 @@
             }
           ],
           "children": [],
-          "updatedAt": "2026-11-24"
+          "updatedAt": "2026-12-16"
         },
         {
           "id": "trabajadores-externos",
@@ -4401,43 +4408,108 @@
     },
     {
       "id": "control-actitudes",
-      "lead": "Para registrar una incidencia o el incumplimiento de la normativa por parte de un abonado.",
+      "lead": "Para apuntar avisos a abonados que no cumplen la normativa o a coches del parking, y saber qué toca según los avisos que lleve.",
       "group": "Incidencias",
       "title": "Control de actitudes y normativa de sala",
       "blocks": [
         {
+          "id": "ca-donde",
+          "type": "callout",
+          "variant": "info",
+          "title": "Dónde está",
+          "md": "Excel **CONTROL DE ACTITUDES**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Es el mismo para **todos los centros** y **los avisos cuentan para todos los centros**."
+        },
+        {
+          "id": "ca-escritorio",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ábrelo desde la carpeta del escritorio, no desde el navegador",
+          "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien** (las macros y los botones no van). Igual que el Excel de [mantenimiento](#incidencias-mantenimiento)."
+        },
+        {
           "id": "ca-pasos",
           "type": "steps",
+          "start": 1,
           "items": [
             {
-              "md": "En Matchpoint revisa el **control de accesos** (**Control Acceso → Historial de accesos** o **Accesos en vivo**) para tener el **nombre y apellido** de la persona.",
-              "title": "Revisa el control de accesos"
+              "title": "Revisa el control de accesos",
+              "md": "En Matchpoint revisa el **control de accesos** (**Control Acceso → Historial de accesos** o **Accesos en vivo**) para tener el **nombre y apellido** de la persona."
             },
             {
-              "md": "En el Excel **CONTROL ACTITUDES ABONADOS** (SharePoint → **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**) anota: **nombre, fecha, incidencia y número de aviso**.",
-              "title": "Regístralo en el Excel"
+              "title": "Apunta el aviso en el Excel",
+              "md": "Como se explica justo debajo."
             },
             {
-              "md": "Antes de nada, **coméntaselo primero a Alex**.",
-              "title": "Coméntaselo a Alex"
+              "title": "Coméntaselo a Alex",
+              "md": "Antes de nada, **coméntaselo primero a Alex**."
             },
             {
-              "md": "Si **Alex o Xevi** lo **autorizan**, el **aviso por escrito** (aviso 2) o la **sanción** (aviso 3) se lo **enviamos nosotros directamente** desde recepción. Sin su autorización, no se envía.",
-              "title": "Avisos 2 y 3: los enviamos nosotros"
+              "title": "Aviso por escrito y expulsiones: con autorización",
+              "md": "Si **Alex o Xevi** lo **autorizan**, el **aviso por escrito** o la **expulsión** se lo **enviamos nosotros directamente** desde recepción. Sin su autorización, no se envía."
             }
-          ],
-          "start": 1
+          ]
+        },
+        {
+          "id": "ca-apuntar",
+          "type": "text",
+          "md": "### Apuntar un aviso en el Excel\n\nSi Excel lo pide, activa las macros (**«Habilitar contenido»**)."
+        },
+        {
+          "id": "ca-excel",
+          "type": "steps",
+          "start": 1,
+          "items": [
+            {
+              "title": "Entra en la pestaña FORM de tu centro",
+              "md": "Solo en la de **tu centro**. No escribas en la de otro."
+            },
+            {
+              "title": "Elige el tipo",
+              "md": "En **Tipo**, elige **Abonado** o **Coche**."
+            },
+            {
+              "title": "Escribe quién es",
+              "md": "El **nombre del abonado** o la **matrícula**."
+            },
+            {
+              "title": "Rellena el aviso",
+              "md": "Pon **quién lo apunta**, el **motivo** y **qué ha pasado**. Si dejas la **fecha** vacía, se pone la de hoy. Si es un **coche**, añade **modelo y color**."
+            },
+            {
+              "title": "Pulsa AÑADIR AVISO",
+              "md": "Y confirma."
+            }
+          ]
+        },
+        {
+          "id": "ca-fichas",
+          "type": "callout",
+          "variant": "tip",
+          "title": "No hace falta crear fichas nuevas",
+          "md": "Si la persona ya tiene avisos, se suma el siguiente. Si salen **nombres parecidos**, elige el correcto para no duplicarlo."
         },
         {
           "id": "ca-sistema",
-          "md": "1. **Recordatorio verbal** por parte del personal de sala.\n2. **Aviso formal por escrito**, enviado por recepción con la autorización de **Alex o Xevi**.\n3. **Sanción:** una semana sin acceso a ningún centro Fibra Max (también con su autorización) y/o en casos que lo requieran expulsión inmediata y denegación de acceso al gimnasio.",
           "type": "callout",
-          "title": "Sistema de avisos y sanciones",
-          "variant": "warning"
+          "variant": "warning",
+          "title": "Qué toca según el nivel",
+          "md": "**Abonados**\n\n1. Aviso verbal y anotarlo.\n2. Aviso formal por escrito.\n3. Expulsión 1 semana.\n4. Valorar expulsión definitiva.\n\n**Parking**\n\n1. Un aviso más y se llama a la grúa.\n2. A partir del segundo, llamar a la grúa."
+        },
+        {
+          "id": "ca-graves",
+          "type": "callout",
+          "variant": "danger",
+          "title": "Casos graves (solo abonados)",
+          "md": "En **Sanción directa** se puede poner **expulsión de X semanas o definitiva**, sin esperar a los niveles. El **Nivel** solo se rellena si lo quieres poner a mano."
+        },
+        {
+          "id": "ca-buscar",
+          "type": "text",
+          "md": "### Buscar a alguien\n\n- Botón **BUSCAR ABONADO** en tu formulario.\n- O pestaña **BUSCAR**: escribe parte del nombre, apellido o matrícula en la **casilla rosa** y pulsa **Enter**."
         }
       ],
       "children": [],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-12-16"
     },
     {
       "id": "protocolos",
@@ -4706,6 +4778,12 @@
       "date": "2026-12-16",
       "image": "/capturas/mp-al-corriente-ticket.png",
       "title": "Poner el abono «Al corriente» en Matchpoint"
+    },
+    {
+      "id": "control-actitudes",
+      "date": "2026-12-16",
+      "title": "Nuevo Excel de Control de actitudes",
+      "md": "Para apuntar **avisos a abonados o coches** (parking). Está en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**.\n\n⚠️ **Ábrelo desde la carpeta del escritorio vinculada al OneDrive**, no desde el navegador, o no funcionará bien (igual que el de mantenimiento).\n\nCómo apuntar un aviso, qué toca según el nivel y cómo buscar a alguien en [Control de actitudes y normativa de sala](#control-actitudes)."
     }
   ],
   "priceTables": [
