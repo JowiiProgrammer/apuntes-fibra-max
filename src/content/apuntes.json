@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 161,
+  "version": 162,
   "sections": [
     {
       "id": "tarifas",
@@ -2014,16 +2014,16 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "Cuando nos llega de administración el fichero de **recibos devueltos** del banco, descárgalo y guárdalo.",
-                  "title": "Recibe el fichero"
+                  "md": "Cuando nos llega de administración el documento de **recibos devueltos** del banco, descárgalo y guárdalo. **No siempre es un fichero del banco**: a veces es un PDF o un listado.",
+                  "title": "Recibe el documento"
                 },
                 {
                   "md": "Entra en Matchpoint: **Económicas → Devoluciones** y pulsa **Nueva devolución**. Se abre el asistente **Registrar devoluciones** de 4 pasos. **Hasta el último paso no se guarda nada.**",
                   "title": "Matchpoint → Registrar devoluciones"
                 },
                 {
-                  "md": "- En **¿Cómo te llegan las devoluciones?** deja **Fichero del banco** (**1**). Si el banco solo da un PDF o un listado, elige **A mano** y marca los cargos devueltos uno a uno.\n- Pulsa **Seleccionar archivo** (**2**) y elige el fichero (.xml, .txt o .q19).\n- **Fecha de la devolución** (**3**): la que indica el banco. La **cuenta del club** no se toca.\n- Pulsa **Siguiente: revisar** (**4**).",
-                  "title": "Paso 1 · Fichero del banco"
+                  "md": "- En **¿Cómo te llegan las devoluciones?** (**1**) elige según lo que te hayan pasado. **No siempre es Fichero del banco:**\n  - **A mano**: si te llega un PDF o un listado. Marca los cargos devueltos **uno a uno**.\n  - **Fichero del banco**: solo si te llega el fichero (.xml, .txt o .q19). Pulsa **Seleccionar archivo** (**2**) y elígelo.\n- **Fecha de la devolución** (**3**): la que indica el banco. La **cuenta del club** no se toca.\n- Pulsa **Siguiente: revisar** (**4**).",
+                  "title": "Paso 1 · A mano o Fichero del banco"
                 }
               ],
               "start": 1
@@ -2033,7 +2033,7 @@
               "alt": "Registrar devoluciones, paso 1: fichero del banco",
               "src": "/capturas/devoluciones-1-fichero.png",
               "type": "screenshot",
-              "caption": "Paso 1: Fichero del banco (1), Seleccionar archivo (2), fecha (3) y Siguiente (4).",
+              "caption": "Paso 1: A mano o Fichero del banco (1), Seleccionar archivo si es fichero (2), fecha (3) y Siguiente (4).",
               "annotations": [
                 {
                   "h": 6.9,
@@ -2272,13 +2272,13 @@
             {
               "id": "rd-pasos-enviar",
               "type": "steps",
-              "start": 10,
               "items": [
                 {
-                  "title": "Pulsa «Enviar todo lo pendiente»",
-                  "md": "Con los nombres ya en la lista, pulsa **Enviar todo lo pendiente** (**3**). Así se les manda el aviso del recibo devuelto a todos los que están **Pendiente**."
+                  "md": "Con los nombres ya en la lista, pulsa **Enviar todo lo pendiente** (**3**). Así se les manda el aviso del recibo devuelto a todos los que están **Pendiente**.",
+                  "title": "Pulsa «Enviar todo lo pendiente»"
                 }
-              ]
+              ],
+              "start": 10
             },
             {
               "id": "rd-shot-subir",
@@ -2314,17 +2314,17 @@
                   "kind": "marker"
                 },
                 {
-                  "kind": "box",
+                  "h": 18.5,
+                  "w": 16.2,
                   "x": 17.7,
                   "y": 76.5,
-                  "w": 16.2,
-                  "h": 18.5
+                  "kind": "box"
                 },
                 {
-                  "kind": "marker",
                   "n": 3,
                   "x": 25.8,
-                  "y": 69
+                  "y": 69,
+                  "kind": "marker"
                 }
               ]
             },
@@ -5027,10 +5027,10 @@
     },
     {
       "id": "recibos-enviar-pendiente",
-      "date": "2026-12-17",
-      "title": "Recibos devueltos: «Enviar todo lo pendiente»",
       "md": "Cuando os pasemos los ficheros de recibos devueltos:\n\n1. Súbelos a **Matchpoint** como siempre y descarga el **Excel de resumen** que sale al final (**Exportar**).\n2. En el Cuadro de mando, **Control abonados → Recibos devueltos → Subir Excel**. Se añaden a la lista todos los nombres.\n3. Pulsa **Enviar todo lo pendiente**.\n\nMás en [Recibos devueltos](#recibos-devueltos).",
-      "image": "/capturas/erp-recibos-devueltos-subir-excel.png"
+      "date": "2026-12-17",
+      "image": "/capturas/erp-recibos-devueltos-subir-excel.png",
+      "title": "Recibos devueltos: «Enviar todo lo pendiente»"
     }
   ],
   "priceTables": [
