@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 163,
+  "version": 164,
   "sections": [
     {
       "id": "tarifas",
@@ -3697,18 +3697,18 @@
               "title": "Recoge los datos"
             },
             {
-              "md": "Envía estos datos por email a **Mónica**: es quien hace las facturas.",
-              "title": "Envíaselos a Mónica"
+              "title": "Envíaselos a Carlos Huertas",
+              "md": "Envía estos datos por email a **Carlos Huertas**: es quien hace las facturas."
             },
             {
-              "md": "Mejor si pones al cliente en **copia oculta**, porque le llegará la factura cuando Mónica la haya hecho.",
+              "md": "Mejor si pones al cliente en **copia oculta**, porque le llegará la factura cuando Carlos Huertas la haya hecho.",
               "title": "Copia oculta al cliente"
             }
           ]
         }
       ],
       "children": [],
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-17"
     },
     {
       "id": "tareas",
@@ -3968,15 +3968,15 @@
     },
     {
       "id": "solicitudes-personal",
-      "lead": "Todo lo que tenga que ver con horarios y organización laboral se pide por email.",
+      "lead": "Todo lo que tenga que ver con horarios y organización laboral se pide por email a Alex, con Carlos Huertas en copia.",
       "group": "Turnos",
       "title": "Cambios de turno, permisos y vacaciones",
       "blocks": [
         {
           "id": "sp-regla",
-          "md": "Cualquier solicitud de **cambio de turno**, **días personales**, **permisos** o cualquier otro tema de **horarios y organización laboral** se envía **por email** y **siempre con Recursos Humanos en copia**. Así se lleva un mejor control y seguimiento de todas las solicitudes.",
+          "md": "Cualquier solicitud de **vacaciones**, **días personales**, **cambio de turno**, **permisos** o cualquier otro tema de **horarios y organización laboral** se envía **por email a Alex** y **siempre con Carlos Huertas en copia**. Así se lleva un mejor control y seguimiento de todas las solicitudes.",
           "type": "callout",
-          "title": "Siempre por email y con Recursos Humanos en copia",
+          "title": "Siempre por email a Alex y con Carlos Huertas en copia",
           "variant": "danger"
         },
         {
@@ -3984,12 +3984,12 @@
           "type": "steps",
           "items": [
             {
-              "md": "Cambio de turno, día personal, permiso… Indica claramente **qué pides** y **para qué fecha o turno**.",
-              "title": "Escribe un email con tu solicitud"
+              "title": "Escribe un email a Alex con tu solicitud",
+              "md": "Vacaciones, día personal, cambio de turno, permiso… Indica claramente **qué pides** y **para qué fecha o turno**."
             },
             {
-              "md": "No se envía nunca sin copia a Recursos Humanos.",
-              "title": "Pon a Recursos Humanos en copia"
+              "title": "Pon a Carlos Huertas en copia",
+              "md": "No se envía nunca sin copia a Carlos Huertas."
             },
             {
               "md": "No des nada por concedido hasta tener la confirmación.",
@@ -3999,7 +3999,7 @@
         },
         {
           "id": "sp-vacaciones",
-          "md": "Las vacaciones se piden igual, por email y con Recursos Humanos en copia, **adjuntando el formulario de solicitud** de vacaciones (descárgalo aquí abajo, rellénalo y fírmalo).",
+          "md": "Las vacaciones se piden igual, **por email a Alex con Carlos Huertas en copia**, **adjuntando el formulario de solicitud** de vacaciones (descárgalo aquí abajo, rellénalo y fírmalo).",
           "type": "callout",
           "title": "Vacaciones",
           "variant": "warning"
@@ -4013,7 +4013,7 @@
         }
       ],
       "children": [],
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-12-17"
     },
     {
       "id": "extraordinarias",
@@ -5031,6 +5031,12 @@
       "date": "2026-12-17",
       "image": "/capturas/erp-recibos-devueltos-subir-excel.png",
       "title": "Recibos devueltos: «Enviar todo lo pendiente»"
+    },
+    {
+      "id": "facturas-vacaciones-carlos",
+      "date": "2026-12-17",
+      "title": "Facturas y vacaciones: ahora con Carlos Huertas",
+      "md": "- **Solicitud de facturas:** los datos se envían por email a **Carlos Huertas**. Más en [Solicitud de facturas](#solicitud-facturas).\n- **Vacaciones y días personales:** se piden **por email a Alex con Carlos Huertas en copia**. Más en [Cambios de turno, permisos y vacaciones](#solicitudes-personal)."
     }
   ],
   "priceTables": [
