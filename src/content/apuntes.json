@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 160,
+  "version": 161,
   "sections": [
     {
       "id": "tarifas",
@@ -2263,18 +2263,29 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "En el [Cuadro de mando](https://erp.fibra-max.com/) ve a **Control abonados → Recibos devueltos**, pestaña **Recibos** (**1**), y pulsa **Subir Excel** (**2**). Elige el Excel de las devoluciones que acabas de exportar.\n\nYa **no** se le envía el Excel a Carlos Huertas: lo subimos nosotros aquí. Y ya **no** se apunta nada en el Excel **Recibos Devueltos**.",
+                  "md": "En el [Cuadro de mando](https://erp.fibra-max.com/) ve a **Control abonados → Recibos devueltos**, pestaña **Recibos** (**1**), y pulsa **Subir Excel** (**2**). Elige el Excel de las devoluciones que acabas de exportar (el de resumen que sale al final en Matchpoint). Si hay varios ficheros, súbelos todos.\n\nUna vez subidos, verás que se **añaden a la lista** todos los nombres de los recibos devueltos.\n\nYa **no** se le envía el Excel a Carlos Huertas: lo subimos nosotros aquí. Y ya **no** se apunta nada en el Excel **Recibos Devueltos**.",
                   "title": "Sube el Excel al Cuadro de mando"
                 }
               ],
               "start": 9
             },
             {
+              "id": "rd-pasos-enviar",
+              "type": "steps",
+              "start": 10,
+              "items": [
+                {
+                  "title": "Pulsa «Enviar todo lo pendiente»",
+                  "md": "Con los nombres ya en la lista, pulsa **Enviar todo lo pendiente** (**3**). Así se les manda el aviso del recibo devuelto a todos los que están **Pendiente**."
+                }
+              ]
+            },
+            {
               "id": "rd-shot-subir",
-              "alt": "Recibos devueltos del Cuadro de mando con el botón Subir Excel",
+              "alt": "Recibos devueltos del Cuadro de mando con los botones Subir Excel y Enviar todo lo pendiente",
               "src": "/capturas/erp-recibos-devueltos-subir-excel.png",
               "type": "screenshot",
-              "caption": "Control abonados → Recibos devueltos: pestaña Recibos (1) y Subir Excel (2).",
+              "caption": "Control abonados → Recibos devueltos: pestaña Recibos (1), Subir Excel (2) y Enviar todo lo pendiente (3).",
               "annotations": [
                 {
                   "h": 14,
@@ -2301,6 +2312,19 @@
                   "x": 12.9,
                   "y": 69,
                   "kind": "marker"
+                },
+                {
+                  "kind": "box",
+                  "x": 17.7,
+                  "y": 76.5,
+                  "w": 16.2,
+                  "h": 18.5
+                },
+                {
+                  "kind": "marker",
+                  "n": 3,
+                  "x": 25.8,
+                  "y": 69
                 }
               ]
             },
@@ -2313,11 +2337,11 @@
                   "title": "Ponle la Cuota penalización"
                 }
               ],
-              "start": 10
+              "start": 11
             },
             {
               "id": "rd-avisos",
-              "md": "Los avisos de recibo devuelto ya **se envían solos**: no hay que mandar el primer aviso ni los del día 15 y 24. Y ya **no se hace baja directa** por recibos devueltos: se queda con la Cuota penalización.",
+              "md": "Los avisos de recibo devuelto los manda el **Cuadro de mando** al pulsar **Enviar todo lo pendiente**: no hay que escribir el email a mano ni mandar los del día 15 y 24. Y ya **no se hace baja directa** por recibos devueltos: se queda con la Cuota penalización.",
               "type": "callout",
               "title": "Avisos automáticos",
               "variant": "info"
@@ -4488,110 +4512,110 @@
         },
         {
           "id": "ca-shot-abonado",
-          "type": "screenshot",
-          "src": "/capturas/excel-actitudes-form-abonado.png",
           "alt": "Pestaña FORM GRANOLLERS del Excel de Control de actitudes con el formulario de aviso",
+          "src": "/capturas/excel-actitudes-form-abonado.png",
+          "type": "screenshot",
           "caption": "Pestaña FORM de tu centro (1), Tipo (2), abonado o matrícula (3), quién lo apunta, fecha, motivo y qué ha pasado (4) y AÑADIR AVISO (5).",
           "annotations": [
             {
-              "kind": "box",
+              "h": 3.6,
+              "w": 12.2,
               "x": 10,
               "y": 96.2,
-              "w": 12.2,
-              "h": 3.6
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 1,
               "x": 16.1,
-              "y": 92
+              "y": 92,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 4,
+              "w": 41.8,
               "x": 21,
               "y": 14,
-              "w": 41.8,
-              "h": 4
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 2,
               "x": 65.5,
-              "y": 15.9
+              "y": 15.9,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 4,
+              "w": 41.8,
               "x": 21,
               "y": 18.1,
-              "w": 41.8,
-              "h": 4
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 3,
               "x": 65.5,
-              "y": 20.1
+              "y": 20.1,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 22.2,
+              "w": 41.8,
               "x": 21,
               "y": 26.2,
-              "w": 41.8,
-              "h": 22.2
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 4,
               "x": 65.5,
-              "y": 37
+              "y": 37,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 5.9,
+              "w": 20.3,
               "x": 21,
               "y": 57.7,
-              "w": 20.3,
-              "h": 5.9
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 5,
               "x": 31,
-              "y": 67.5
+              "y": 67.5,
+              "kind": "marker"
             }
           ]
         },
         {
           "id": "ca-shot-coche",
-          "type": "screenshot",
-          "src": "/capturas/excel-actitudes-form-coche.png",
           "alt": "Formulario con el Tipo Coche: aparecen las casillas Modelo y Color",
+          "src": "/capturas/excel-actitudes-form-coche.png",
+          "type": "screenshot",
           "caption": "Con Tipo «Coche» (2) salen las casillas Modelo y Color (4).",
           "annotations": [
             {
-              "kind": "box",
+              "h": 4,
+              "w": 41.8,
               "x": 21,
               "y": 14,
-              "w": 41.8,
-              "h": 4
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 2,
               "x": 65.5,
-              "y": 15.9
+              "y": 15.9,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 8,
+              "w": 41.8,
               "x": 21,
               "y": 48.5,
-              "w": 41.8,
-              "h": 8
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 4,
               "x": 65.5,
-              "y": 52.5
+              "y": 52.5,
+              "kind": "marker"
             }
           ]
         },
@@ -4623,36 +4647,36 @@
         },
         {
           "id": "ca-shot-buscar",
-          "type": "screenshot",
-          "src": "/capturas/excel-actitudes-buscar.png",
           "alt": "Pestaña BUSCAR del Excel con la casilla rosa de búsqueda y los resultados",
+          "src": "/capturas/excel-actitudes-buscar.png",
+          "type": "screenshot",
           "caption": "Pestaña BUSCAR: escribe en la casilla rosa (1) y pulsa Enter. Salen las fichas que coinciden, con su nivel y lo que toca (2). Nombres tapados.",
           "annotations": [
             {
-              "kind": "box",
+              "h": 8.3,
+              "w": 42.3,
               "x": 5.3,
               "y": 20.2,
-              "w": 42.3,
-              "h": 8.3
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 1,
               "x": 30,
-              "y": 13
+              "y": 13,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 42.5,
+              "w": 95.2,
               "x": 2.4,
               "y": 57,
-              "w": 95.2,
-              "h": 42.5
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 2,
               "x": 1.3,
-              "y": 62
+              "y": 62,
+              "kind": "marker"
             }
           ]
         },
@@ -4682,36 +4706,36 @@
         },
         {
           "id": "ca-shot-eliminar",
-          "type": "screenshot",
-          "src": "/capturas/excel-actitudes-eliminar-ficha.png",
           "alt": "Pestaña FICHAS con el botón ELIMINAR FICHA y su ventana",
+          "src": "/capturas/excel-actitudes-eliminar-ficha.png",
+          "type": "screenshot",
           "caption": "Pestaña FICHAS: ELIMINAR FICHA (1) y escribe el nombre o la matrícula (2).",
           "annotations": [
             {
-              "kind": "box",
+              "h": 21.1,
+              "w": 15.7,
               "x": 40,
               "y": 43.3,
-              "w": 15.7,
-              "h": 21.1
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 1,
               "x": 37.5,
-              "y": 53
+              "y": 53,
+              "kind": "marker"
             },
             {
-              "kind": "box",
+              "h": 13,
+              "w": 30,
               "x": 67.5,
               "y": 86,
-              "w": 30,
-              "h": 13
+              "kind": "box"
             },
             {
-              "kind": "marker",
               "n": 2,
               "x": 65.5,
-              "y": 92
+              "y": 92,
+              "kind": "marker"
             }
           ]
         },
@@ -4998,8 +5022,15 @@
       "id": "control-actitudes",
       "md": "Para apuntar **avisos a abonados o coches** (parking). Es el Excel **CONTROL ABONADOS FIBRA MAX**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Cada centro tiene su pestaña y su color.\n\n⚠️ **Ábrelo desde la carpeta del escritorio vinculada al OneDrive**, no desde el navegador, o no funcionará bien (igual que el de mantenimiento).\n\nCómo apuntar un aviso, qué toca según el nivel, cómo buscar a alguien y cómo eliminar una ficha en [Control de actitudes y normativa de sala](#control-actitudes).",
       "date": "2026-12-16",
-      "title": "Nuevo Excel de Control de actitudes",
-      "image": "/capturas/excel-actitudes-form-abonado.png"
+      "image": "/capturas/excel-actitudes-form-abonado.png",
+      "title": "Nuevo Excel de Control de actitudes"
+    },
+    {
+      "id": "recibos-enviar-pendiente",
+      "date": "2026-12-17",
+      "title": "Recibos devueltos: «Enviar todo lo pendiente»",
+      "md": "Cuando os pasemos los ficheros de recibos devueltos:\n\n1. Súbelos a **Matchpoint** como siempre y descarga el **Excel de resumen** que sale al final (**Exportar**).\n2. En el Cuadro de mando, **Control abonados → Recibos devueltos → Subir Excel**. Se añaden a la lista todos los nombres.\n3. Pulsa **Enviar todo lo pendiente**.\n\nMás en [Recibos devueltos](#recibos-devueltos).",
+      "image": "/capturas/erp-recibos-devueltos-subir-excel.png"
     }
   ],
   "priceTables": [
