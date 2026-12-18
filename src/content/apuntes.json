@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 165,
+  "version": 166,
   "sections": [
     {
       "id": "tarifas",
@@ -2333,15 +2333,22 @@
               "type": "steps",
               "items": [
                 {
-                  "title": "Día 25: baja directa",
-                  "md": "El **día 25**, a **todos los que tengan un recibo devuelto sin pagar**, dales de baja con la [baja directa](#bajas-directas) (Motivo: **recibos devueltos**)."
+                  "md": "El **día 25**, a **todos los que tengan un recibo devuelto sin pagar**, dales de baja con la [baja directa](#bajas-directas) (Motivo: **recibos devueltos**).",
+                  "title": "Día 25: baja directa"
                 },
                 {
-                  "title": "Si viene a pagar después",
-                  "md": "Si viene a pagar después del día 25, lo **reactivamos** y **deshacemos el proceso de baja**."
+                  "md": "Si viene a pagar después del día 25, lo **reactivamos** y **deshacemos el proceso de baja**.",
+                  "title": "Si viene a pagar después"
                 }
               ],
               "start": 11
+            },
+            {
+              "id": "rd-quitar-penalizacion",
+              "type": "callout",
+              "variant": "warning",
+              "title": "Si alguien ya tiene puesta la Cuota penalización",
+              "md": "Ya no se usa. En su perfil ve a **Abonos → lápiz**, **quita la Cuota penalización** y vuelve a ponerle **su cuota de siempre** en **Tipo de abono**. Revisa el **próximo pago** y guarda.\n\nA partir de ahí sigue el proceso normal: si el **día 25** sigue sin pagar el recibo devuelto, **baja directa**."
             },
             {
               "id": "rd-avisos",
@@ -3747,10 +3754,10 @@
             {
               "id": "cal-dia-25",
               "type": "checklist",
-              "title": "Día 25",
               "items": [
                 "Recibos devueltos: dar de baja directa a todos los que tengan un recibo devuelto sin pagar"
-              ]
+              ],
+              "title": "Día 25"
             },
             {
               "id": "cal-renov",
@@ -4065,16 +4072,16 @@
               "type": "steps",
               "items": [
                 {
-                  "title": "Facturación y Cobro → Deudas",
-                  "md": "En su ficha de Matchpoint ve a **Facturación y Cobro → Deudas**: ahí está todo lo que tiene pendiente."
+                  "md": "En su ficha de Matchpoint ve a **Facturación y Cobro → Deudas**: ahí está todo lo que tiene pendiente.",
+                  "title": "Facturación y Cobro → Deudas"
                 },
                 {
-                  "title": "Cobra",
-                  "md": "Cobra el **recibo devuelto** y los **6 €** en **efectivo** o **tarjeta** (o **transferencia** si ya lo ha pagado así)."
+                  "md": "Cobra el **recibo devuelto** y los **6 €** en **efectivo** o **tarjeta** (o **transferencia** si ya lo ha pagado así).",
+                  "title": "Cobra"
                 },
                 {
-                  "title": "Si estaba de baja, reactívalo",
-                  "md": "Si se le dio de baja el día 25, **reactívalo** y **deshaz el proceso de baja**."
+                  "md": "Si se le dio de baja el día 25, **reactívalo** y **deshaz el proceso de baja**.",
+                  "title": "Si estaba de baja, reactívalo"
                 }
               ],
               "start": 1
@@ -5048,9 +5055,9 @@
     },
     {
       "id": "fin-cuota-penalizacion",
+      "md": "**Se quita la Cuota penalización de 20 €.** Volvemos a hacer lo de antes:\n\n- **El día 25**, todos los que tengan un **recibo devuelto sin pagar** se dan de **[baja directa](#bajas-directas)** (Motivo: recibos devueltos).\n- Si viene a pagar después, paga el recibo más los **6 €**, lo **reactivamos** y **deshacemos la baja**.\n- **Si alguien ya tiene puesta la Cuota penalización:** en **Abonos → lápiz**, quítasela y vuelve a ponerle **su cuota de siempre**. Revisa el próximo pago.\n\nLo demás sigue igual: Matchpoint, Subir Excel y **Enviar todo lo pendiente** en el Cuadro de mando. Más en [Recibos devueltos](#recibos-devueltos).",
       "date": "2026-12-18",
-      "title": "Importante: vuelve la baja directa por recibos devueltos",
-      "md": "**Se quita la Cuota penalización de 20 €.** Volvemos a hacer lo de antes:\n\n- **El día 25**, todos los que tengan un **recibo devuelto sin pagar** se dan de **[baja directa](#bajas-directas)** (Motivo: recibos devueltos).\n- Si viene a pagar después, paga el recibo más los **6 €**, lo **reactivamos** y **deshacemos la baja**.\n\nLo demás sigue igual: Matchpoint, Subir Excel y **Enviar todo lo pendiente** en el Cuadro de mando. Más en [Recibos devueltos](#recibos-devueltos)."
+      "title": "Importante: vuelve la baja directa por recibos devueltos"
     }
   ],
   "priceTables": [
