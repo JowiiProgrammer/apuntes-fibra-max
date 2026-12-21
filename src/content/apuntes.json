@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 167,
+  "version": 169,
   "sections": [
     {
       "id": "tarifas",
@@ -2729,6 +2729,73 @@
       "updatedAt": "2026-11-23"
     },
     {
+      "id": "musica-spotify",
+      "group": "Operativa",
+      "title": "Música: no se escucha (Spotify)",
+      "lead": "Si en la sala no suena la música, revisa que Spotify esté conectado al dispositivo de audio del centro.",
+      "updatedAt": "2026-12-21",
+      "children": [],
+      "blocks": [
+        {
+          "id": "ms-info",
+          "type": "callout",
+          "variant": "info",
+          "title": "Cada centro tiene su dispositivo",
+          "md": "La música sale por el **dispositivo de audio del centro**, no por el ordenador. Cada centro tiene el suyo. En **Granollers** es **GRNLL-AUDIO**."
+        },
+        {
+          "id": "ms-pasos",
+          "type": "steps",
+          "start": 1,
+          "items": [
+            {
+              "title": "Abre «Conectar a un dispositivo»",
+              "md": "En Spotify, abajo a la derecha, pulsa el icono de **conectar a un dispositivo** (**1**). Se abre el panel **Connect**."
+            },
+            {
+              "title": "Comprueba el dispositivo",
+              "md": "Arriba tiene que salir **en verde** el dispositivo del centro: en Granollers, **GRNLL-AUDIO** (**2**).\n\nSi está sonando en **Este ordenador** o en otro dispositivo, pulsa **GRNLL-AUDIO** para pasar la música ahí."
+            }
+          ]
+        },
+        {
+          "id": "ms-shot",
+          "type": "screenshot",
+          "src": "/capturas/spotify-connect-granollers.png",
+          "alt": "Spotify, panel Connect con el dispositivo GRNLL-AUDIO seleccionado",
+          "caption": "Icono de conectar a un dispositivo (1) y GRNLL-AUDIO seleccionado, en verde (2).",
+          "annotations": [
+            {
+              "kind": "box",
+              "x": 45.4,
+              "y": 88.3,
+              "w": 7.4,
+              "h": 10.5
+            },
+            {
+              "kind": "marker",
+              "n": 1,
+              "x": 49,
+              "y": 81
+            },
+            {
+              "kind": "box",
+              "x": 4,
+              "y": 21.5,
+              "w": 92,
+              "h": 12.5
+            },
+            {
+              "kind": "marker",
+              "n": 2,
+              "x": 60,
+              "y": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "stock",
       "lead": "Qué hacer cuando llega un pedido: regularizar el stock en el Cuadro de mando.",
       "group": "Operativa",
@@ -2870,77 +2937,77 @@
     },
     {
       "id": "pedido-vending",
+      "lead": "Cada centro pide lo que falta en su máquina vending con el Excel NEVERA VENDING CARRILES & PEDIDO.",
       "group": "Operativa",
       "title": "Pedido de la máquina vending",
-      "lead": "Cada centro pide lo que falta en su máquina vending con el Excel NEVERA VENDING CARRILES & PEDIDO.",
-      "updatedAt": "2026-12-18",
-      "children": [],
       "blocks": [
         {
           "id": "pv-donde",
+          "md": "Excel **NEVERA VENDING CARRILES & PEDIDO**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Es el mismo para todos los centros (Cabrera, Granollers, Blanes, Mataró y Mollet), cada uno con su hoja.",
           "type": "callout",
-          "variant": "info",
           "title": "Dónde está",
-          "md": "Excel **NEVERA VENDING CARRILES & PEDIDO**, en el OneDrive: **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**. Es el mismo para todos los centros (Cabrera, Granollers, Blanes, Mataró y Mollet), cada uno con su hoja."
+          "variant": "info"
         },
         {
           "id": "pv-onedrive",
+          "md": "Ábrelo siempre desde el **OneDrive**. Si lo descargas y trabajas en una copia, los cambios no llegan a los demás.",
           "type": "callout",
-          "variant": "warning",
           "title": "Siempre el de OneDrive, nunca una copia",
-          "md": "Ábrelo siempre desde el **OneDrive**. Si lo descargas y trabajas en una copia, los cambios no llegan a los demás."
+          "variant": "warning"
         },
         {
           "id": "pv-pasos",
           "type": "steps",
-          "start": 1,
           "items": [
             {
-              "title": "Abre la hoja de tu centro",
-              "md": "**Pedido Cabrera**, **Pedido Granollers**, **Pedido Blanes**, **Pedido Mataró** o **Pedido Mollet**. Cada centro trabaja solo en la suya, así que se puede editar a la vez."
+              "md": "**Pedido Cabrera**, **Pedido Granollers**, **Pedido Blanes**, **Pedido Mataró** o **Pedido Mollet**. Cada centro trabaja solo en la suya, así que se puede editar a la vez.",
+              "title": "Abre la hoja de tu centro"
             },
             {
-              "title": "Pon lo que falta",
-              "md": "En cada producto que haga falta reponer, escribe **cuántas cajas o paquetes faltan** en la **casilla rosa** (columna **Faltan**). Lo que está bien, déjalo en blanco.\n\nLos productos en **gris y tachado** no están en la máquina de tu centro: no cuentan y no hay que tocarlos."
+              "md": "En cada producto que haga falta reponer, escribe **cuántas cajas o paquetes faltan** en la **casilla rosa** (columna **Faltan**). Lo que está bien, déjalo en blanco.\n\nLos productos en **gris y tachado** no están en la máquina de tu centro: no cuentan y no hay que tocarlos.",
+              "title": "Pon lo que falta"
             },
             {
-              "title": "Observaciones (opcional)",
-              "md": "Texto libre si hace falta aclarar algo. Sale en el PDF."
+              "md": "Texto libre si hace falta aclarar algo. Sale en el PDF.",
+              "title": "Observaciones (opcional)"
             },
             {
-              "title": "Saca el PDF",
-              "md": "Con tu hoja abierta: **Archivo → Exportar → Crear PDF**. Se exporta **solo la hoja activa**. Ese PDF es el pedido."
+              "md": "Con tu hoja abierta: **Archivo → Exportar → Crear PDF**. Se exporta **solo la hoja activa**. Ese PDF es el pedido.",
+              "title": "Saca el PDF"
             },
             {
-              "title": "Envíaselo a Alex",
-              "md": "Envía el PDF a **Alex** por el grupo de WhatsApp **«FIBRA MAX PEDIDOS SUPLEMENTACION»**, como los [pedidos de suplementación](#pedido-suplementacion)."
+              "md": "Envía el PDF a **Alex** por el grupo de WhatsApp **«FIBRA MAX PEDIDOS SUPLEMENTACION»**, como los [pedidos de suplementación](#pedido-suplementacion).",
+              "title": "Envíaselo a Alex"
             },
             {
-              "title": "Borra las cantidades",
-              "md": "Después de enviarlo, **borra las cantidades** de tu hoja (selecciona la columna **Faltan** y pulsa **Supr**) para dejarla lista para el próximo pedido."
+              "md": "Después de enviarlo, **borra las cantidades** de tu hoja (selecciona la columna **Faltan** y pulsa **Supr**) para dejarla lista para el próximo pedido.",
+              "title": "Borra las cantidades"
             }
-          ]
+          ],
+          "start": 1
         },
         {
           "id": "pv-hojas",
-          "type": "text",
-          "md": "### Qué hay en el Excel\n\n- **Instrucciones**: cómo usarlo y los cambios habituales.\n- **Pedido + centro**: una hoja por centro, donde se marca lo que falta.\n- **Productos**: lista de todos los productos, con **CAJA** o **PAQUETE** en cada uno. Lo que se escribe aquí sale en todas las hojas de pedido.\n- **Carriles**: qué producto hay en cada carril de la máquina de cada centro. De aquí sale qué productos tiene cada centro.\n- **Listas**: lista de centros."
+          "md": "### Qué hay en el Excel\n\n- **Instrucciones**: cómo usarlo y los cambios habituales.\n- **Pedido + centro**: una hoja por centro, donde se marca lo que falta.\n- **Productos**: lista de todos los productos, con **CAJA** o **PAQUETE** en cada uno. Lo que se escribe aquí sale en todas las hojas de pedido.\n- **Carriles**: qué producto hay en cada carril de la máquina de cada centro. De aquí sale qué productos tiene cada centro.\n- **Listas**: lista de centros.",
+          "type": "text"
         },
         {
           "id": "pv-cambios",
+          "md": "- **Producto nuevo:** en **Productos**, escríbelo en la primera fila libre (marca, producto, sabor, formato y CAJA o PAQUETE), sin dejar huecos. Después asígnalo a sus carriles en **Carriles**: mientras no esté en un carril, sale en gris.\n- **Cambia el producto de un carril:** en **Carriles**, busca el carril y elige el producto en el desplegable. Si el carril es nuevo, añade una fila con el centro, el carril y el producto.\n- **Un carril queda vacío:** en **Carriles**, borra el producto de ese carril (o escribe «Carril vacío» en Notas).\n- **Cambia el nombre de un producto:** cámbialo en **Productos** y vuelve a elegirlo en sus carriles de **Carriles**.",
           "type": "callout",
-          "variant": "tip",
           "title": "Si cambia algo en la máquina",
-          "md": "- **Producto nuevo:** en **Productos**, escríbelo en la primera fila libre (marca, producto, sabor, formato y CAJA o PAQUETE), sin dejar huecos. Después asígnalo a sus carriles en **Carriles**: mientras no esté en un carril, sale en gris.\n- **Cambia el producto de un carril:** en **Carriles**, busca el carril y elige el producto en el desplegable. Si el carril es nuevo, añade una fila con el centro, el carril y el producto.\n- **Un carril queda vacío:** en **Carriles**, borra el producto de ese carril (o escribe «Carril vacío» en Notas).\n- **Cambia el nombre de un producto:** cámbialo en **Productos** y vuelve a elegirlo en sus carriles de **Carriles**."
+          "variant": "tip"
         },
         {
           "id": "pv-no",
+          "md": "- **No insertes ni borres filas o columnas** en Pedido, Productos o Carriles: descuadra las fórmulas. Escribe en las filas libres de debajo.\n- **No cambies el nombre del centro** de la casilla **Centro** de cada hoja: tiene que ser igual que en Listas y Carriles.\n- **No trabajes en una copia descargada.**",
           "type": "callout",
-          "variant": "danger",
           "title": "No hagas",
-          "md": "- **No insertes ni borres filas o columnas** en Pedido, Productos o Carriles: descuadra las fórmulas. Escribe en las filas libres de debajo.\n- **No cambies el nombre del centro** de la casilla **Centro** de cada hoja: tiene que ser igual que en Listas y Carriles.\n- **No trabajes en una copia descargada.**"
+          "variant": "danger"
         }
-      ]
+      ],
+      "children": [],
+      "updatedAt": "2026-12-18"
     },
     {
       "id": "venta-suplementacion",
@@ -5135,15 +5202,22 @@
     },
     {
       "id": "pedido-vending",
+      "md": "Para pedir lo que falta en la máquina vending hay un Excel nuevo: **NEVERA VENDING CARRILES & PEDIDO**, en **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**.\n\n1. Ábrelo **siempre desde OneDrive**, sin copias.\n2. Ve a la hoja **Pedido + tu centro**.\n3. Pon las **cajas o paquetes que faltan** en las casillas rosas.\n4. Exporta la hoja a **PDF** y envíasela a **Alex** por el grupo **«FIBRA MAX PEDIDOS SUPLEMENTACION»**.\n5. **Borra las cantidades** después de enviarlo.\n\nLo gris y tachado no está en tu máquina: no se toca. Más en [Pedido de la máquina vending](#pedido-vending).",
       "date": "2026-12-18",
-      "title": "Nuevo Excel: pedido de la máquina vending",
-      "md": "Para pedir lo que falta en la máquina vending hay un Excel nuevo: **NEVERA VENDING CARRILES & PEDIDO**, en **FIBRA-TEAM - COMUN RECEPCIONES → COMUN**.\n\n1. Ábrelo **siempre desde OneDrive**, sin copias.\n2. Ve a la hoja **Pedido + tu centro**.\n3. Pon las **cajas o paquetes que faltan** en las casillas rosas.\n4. Exporta la hoja a **PDF** y envíasela a **Alex** por el grupo **«FIBRA MAX PEDIDOS SUPLEMENTACION»**.\n5. **Borra las cantidades** después de enviarlo.\n\nLo gris y tachado no está en tu máquina: no se toca. Más en [Pedido de la máquina vending](#pedido-vending)."
+      "title": "Nuevo Excel: pedido de la máquina vending"
     },
     {
       "id": "regala-fibra",
+      "md": "En la web hay un apartado nuevo, **REGALA FIBRA**, para **regalar un abono** a otra persona:\n\n- Quien regala lo **paga por la web**.\n- A la persona que recibe el regalo **le llega un email** para que **rellene todos sus datos**.\n- Solo se puede con los abonos de **3, 6 y 12 meses**.\n\nDe momento sale un **anuncio al principio de la web** para que la gente lo sepa.\n\nAcaba de activarse y **no se ha podido probar**: si alguien os comenta algo o da algún problema, **avisad a Carlos**.",
       "date": "2026-12-18",
-      "title": "Nuevo en la web: REGALA FIBRA",
-      "md": "En la web hay un apartado nuevo, **REGALA FIBRA**, para **regalar un abono** a otra persona:\n\n- Quien regala lo **paga por la web**.\n- A la persona que recibe el regalo **le llega un email** para que **rellene todos sus datos**.\n- Solo se puede con los abonos de **3, 6 y 12 meses**.\n\nDe momento sale un **anuncio al principio de la web** para que la gente lo sepa.\n\nAcaba de activarse y **no se ha podido probar**: si alguien os comenta algo o da algún problema, **avisad a Joel**."
+      "title": "Nuevo en la web: REGALA FIBRA"
+    },
+    {
+      "id": "musica-spotify",
+      "date": "2026-12-21",
+      "title": "Si no se escucha la música (Spotify)",
+      "md": "Si en la sala no suena la música, revisa en Spotify que esté **conectado al dispositivo del centro**: abajo a la derecha, icono de **conectar a un dispositivo**, y que salga **en verde** el del centro (en Granollers, **GRNLL-AUDIO**).\n\nMás en [Música: no se escucha](#musica-spotify).",
+      "image": "/capturas/spotify-connect-granollers.png"
     }
   ],
   "priceTables": [
