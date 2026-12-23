@@ -22,6 +22,8 @@ export type Block =
   | { id: string; type: 'pending'; note?: string }
   /** Documento para descargar (PDF, plantilla…) servido desde public/. */
   | { id: string; type: 'download'; title: string; href: string; note?: string; /** Nombre del archivo al descargarlo. */ fileName?: string }
+  /** Vídeo (MP4) servido desde public/videos/. `chapters`: botones para saltar a un momento. */
+  | { id: string; type: 'video'; title: string; src: string; note?: string; chapters?: { /** Segundos. */ t: number; label: string }[] }
 
 export type BlockType = Block['type']
 

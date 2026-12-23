@@ -57,6 +57,7 @@ export function newBlock(type: BlockType): Block {
     case 'message': return { id, type, title: 'Mensaje', text: '' }
     case 'pending': return { id, type, note: '' }
     case 'download': return { id, type, title: '', href: '', note: '' }
+    case 'video': return { id, type, title: '', src: '', note: '' }
   }
 }
 

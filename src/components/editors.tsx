@@ -18,6 +18,7 @@ export const BLOCK_LABELS: Record<BlockType, string> = {
   screenshot: 'Captura',
   pending: 'Pendiente',
   download: 'Descarga',
+  video: 'Vídeo',
 }
 
 /** Campo que guarda al salir (blur) y no en cada tecla: evita reescribir todo el
@@ -212,6 +213,15 @@ function BlockForm({ block, save }: { block: Block; save: (b: Block) => void }) 
             <span className="muted small grow">{block.fileName || (block.href ? block.href.split('/').pop() : 'Sin archivo')}</span>
           </div>
           <p className="muted small">Solo plantillas en blanco: la web es pública, nada con datos personales.</p>
+          <Field value={block.note ?? ''} placeholder="Nota (opcional)" onCommit={(note) => save({ ...block, note })} />
+        </>
+      )
+
+    case 'video':
+      return (
+        <>
+          <Field value={block.title} placeholder="Título del vídeo" onCommit={(title) => save({ ...block, title })} />
+          <Field value={block.src} placeholder="Ruta del MP4 (ej. /videos/mi-video.mp4)" onCommit={(src) => save({ ...block, src })} />
           <Field value={block.note ?? ''} placeholder="Nota (opcional)" onCommit={(note) => save({ ...block, note })} />
         </>
       )

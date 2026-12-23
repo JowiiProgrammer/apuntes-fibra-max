@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 170,
+  "version": 171,
   "sections": [
     {
       "id": "tarifas",
@@ -2736,40 +2736,40 @@
       "blocks": [
         {
           "id": "mu-prohibido",
+          "md": "- **Spotify:** hay que **quitarlo y eliminarlo de los PC**.\n- **YouTube o similar:** hay que **quitar todas las reproducciones de los televisores** en los centros que los tienen (**Granollers, Blanes y Mataró**).",
           "type": "callout",
-          "variant": "danger",
           "title": "Ni Spotify ni YouTube",
-          "md": "- **Spotify:** hay que **quitarlo y eliminarlo de los PC**.\n- **YouTube o similar:** hay que **quitar todas las reproducciones de los televisores** en los centros que los tienen (**Granollers, Blanes y Mataró**)."
+          "variant": "danger"
         },
         {
           "id": "mu-pasos",
           "type": "steps",
-          "start": 1,
           "items": [
             {
-              "title": "Ve al ordenador de los altavoces",
-              "md": "La música se controla **desde el ordenador que está conectado a los altavoces**, no desde otro."
+              "md": "La música se controla **desde el ordenador que está conectado a los altavoces**, no desde otro.",
+              "title": "Ve al ordenador de los altavoces"
             },
             {
-              "title": "Entra en Imagina Sounds",
-              "md": "Abre [www.imaginasounds.es](https://www.imaginasounds.es) en el navegador."
+              "md": "Abre [www.imaginasounds.es](https://www.imaginasounds.es) en el navegador.",
+              "title": "Entra en Imagina Sounds"
             },
             {
-              "title": "Inicia sesión con la cuenta de tu centro",
-              "md": "Cada centro tiene **su propio usuario y contraseña**. Usa siempre los del tuyo."
+              "md": "Cada centro tiene **su propio usuario y contraseña**. Usa siempre los del tuyo.",
+              "title": "Inicia sesión con la cuenta de tu centro"
             },
             {
-              "title": "Pon la música",
-              "md": "Dale a reproducir y comprueba que **suena en la sala**."
+              "md": "Dale a reproducir y comprueba que **suena en la sala**.",
+              "title": "Pon la música"
             }
-          ]
+          ],
+          "start": 1
         },
         {
           "id": "mu-claves",
+          "md": "No se ponen aquí porque esta web es **pública**. Si no los tienes, pídeselos a **Joel**.",
           "type": "callout",
-          "variant": "info",
           "title": "Usuario y contraseña",
-          "md": "No se ponen aquí porque esta web es **pública**. Si no los tienes, pídeselos a **Joel**."
+          "variant": "info"
         }
       ],
       "children": [],
@@ -3893,46 +3893,185 @@
         },
         {
           "id": "incidencias-mantenimiento",
-          "lead": "Cuando algo se rompe o hay que arreglarlo (máquinas, vestuarios, sala, clima…). Es el único Excel que se usa.",
+          "lead": "Cuando algo se rompe o hay que arreglarlo (máquinas, vestuarios, sala, clima…). Excel nuevo, con botones y una pestaña por centro.",
           "title": "Incidencias de mantenimiento",
           "blocks": [
             {
               "id": "im-donde",
-              "md": "Excel **MANTENIMIENTO FIBRA MAX**. Desde el escritorio: acceso **SharePoint FIBRA** → **FIBRA-TEAM - COMUN RECEPCIONES → COMUN → MANTENIMIENTO FIBRA MAX**. Es el mismo para **todos los centros**.",
               "type": "callout",
+              "variant": "info",
               "title": "Dónde está",
-              "variant": "info"
+              "md": "Excel **MANTENIMIENTO FIBRA MAX(NUEVO)**. Desde el escritorio: **SharePoint FIBRA** → **FIBRA-TEAM - COMUN RECEPCIONES** → **COMUN** → **MANTENIMIENTO FIBRA MAX(NUEVO)**. Es el mismo para **todos los centros**."
             },
             {
               "id": "im-escritorio",
-              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive**. **Si lo abres desde el navegador no funciona bien.**",
               "type": "callout",
-              "title": "Ábrelo desde la carpeta del escritorio, no desde el navegador",
-              "variant": "warning"
+              "variant": "warning",
+              "title": "Ábrelo siempre desde la carpeta del escritorio",
+              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive** (SharePoint FIBRA). **Nunca desde el navegador:** ahí no funcionan los botones.\n\nSi al abrirlo sale una **barra amarilla**, pulsa **Habilitar contenido**."
+            },
+            {
+              "id": "im-nombres",
+              "type": "callout",
+              "variant": "danger",
+              "title": "Lo primero: añade tu nombre en LISTAS",
+              "md": "Antes de apuntar nada, ve a la pestaña **LISTAS** → columna **TRABAJADORES** → **AÑADIR**, escribe **nombre y apellidos** y acepta. Hacedlo con **todos los trabajadores del centro** que no salgan. Así cada uno podrá elegirse en **Quién lo apunta**."
+            },
+            {
+              "id": "im-video",
+              "type": "video",
+              "title": "Vídeo: el Excel de mantenimiento, paso a paso",
+              "src": "/videos/mantenimiento-fibra-max.mp4",
+              "note": "No tiene sonido: se sigue con los textos. Las averías y los nombres son inventados. Pulsa un tema para ir directo a esa parte.",
+              "chapters": [
+                {
+                  "t": 4,
+                  "label": "Cómo abrirlo"
+                },
+                {
+                  "t": 27,
+                  "label": "Lo primero: tu nombre en LISTAS"
+                },
+                {
+                  "t": 42,
+                  "label": "Cada centro, su pestaña"
+                },
+                {
+                  "t": 52,
+                  "label": "Apuntar una avería"
+                },
+                {
+                  "t": 97,
+                  "label": "Avería de una máquina"
+                },
+                {
+                  "t": 122,
+                  "label": "Avería repetida"
+                },
+                {
+                  "t": 134,
+                  "label": "La lista de tu centro"
+                },
+                {
+                  "t": 152,
+                  "label": "Marcar realizada"
+                },
+                {
+                  "t": 178,
+                  "label": "Buscar"
+                },
+                {
+                  "t": 192,
+                  "label": "Imprimir para mantenimiento"
+                },
+                {
+                  "t": 199,
+                  "label": "Añadir o eliminar máquinas"
+                },
+                {
+                  "t": 220,
+                  "label": "Pestaña PENDIENTES"
+                },
+                {
+                  "t": 259,
+                  "label": "Pestaña HISTORIAL"
+                },
+                {
+                  "t": 278,
+                  "label": "Pestaña RESUMEN"
+                },
+                {
+                  "t": 291,
+                  "label": "Pestaña LISTAS"
+                },
+                {
+                  "t": 329,
+                  "label": "Pestaña MAQUINAS"
+                }
+              ]
+            },
+            {
+              "id": "im-t1",
+              "type": "text",
+              "md": "### Apuntar una avería"
             },
             {
               "id": "im-pasos",
               "type": "steps",
               "items": [
                 {
-                  "md": "En la primera fila libre rellena:\n\n- **Fecha** de hoy.\n- **Centro** y **Persona** (tú), del desplegable.\n- **Zona** (maquinaria, sala, vestuarios, pádel…) y el **detalle** (columna de al lado), también del desplegable: las opciones cambian según la zona.\n- **Nº máquina**, si es una máquina.\n- **Comentarios:** explica bien qué pasa y dónde.",
-                  "title": "Añade una fila en la hoja MANTENIMIENTO"
+                  "title": "Abre la pestaña de tu centro",
+                  "md": "**FORM GRANOLLERS**, **FORM BLANES**, **FORM CABRERA**, **FORM MATARÓ**, **FORM MOLLET** o **FORM PREMIA**. Arriba se apunta y abajo salen las averías de tu centro."
                 },
                 {
-                  "md": "**Respuesta**, **Fecha realizado** y **Nº incidencia** las rellena **solo Alex Lobillo** (mantenimiento).",
-                  "title": "No toques las primeras columnas"
+                  "title": "Rellena el formulario",
+                  "md": "- **Zona** y **Detalle**, del desplegable. Los detalles cambian según la zona.\n- **Si es una máquina:** elige su **número** (el de la pegatina) **o su nombre**; con uno basta. Comprueba en **Máquina seleccionada** que es la correcta.\n- **¿Qué pasa?:** explica bien qué pasa y dónde.\n- **Quién lo apunta:** tú.\n- **Fecha:** vacía = hoy.\n- **Estado:** vacío = Pendiente.\n- **Responsable:** opcional, quién se encarga de arreglarlo.\n\nObligatorio: **zona, qué pasa y quién lo apunta**. Si eliges una máquina, la zona se pone sola."
+                },
+                {
+                  "title": "Pulsa «AÑADIR AVERÍA» y confirma",
+                  "md": "Se guarda con su número y sale en la lista de abajo."
                 }
               ],
               "start": 1
             },
             {
+              "id": "im-repetida",
+              "type": "callout",
+              "variant": "warning",
+              "title": "Si sale «Posible avería repetida», léelo",
+              "md": "- **SÍ:** es la misma, no se duplica.\n- **NO:** es otra avería, se guarda.\n- **CANCELAR:** vuelves al formulario."
+            },
+            {
+              "id": "im-t2",
+              "type": "text",
+              "md": "### Marcar una avería como realizada"
+            },
+            {
+              "id": "im-cerrar",
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Haz clic en la fila de la avería",
+                  "md": "En la lista de tu centro."
+                },
+                {
+                  "title": "Pulsa «MARCAR REALIZADA»",
+                  "md": "Comprueba el número, escribe **quién la ha reparado** y, si quieres, una **nota de cierre**."
+                },
+                {
+                  "title": "Confirma",
+                  "md": "Pasa sola a **HISTORIAL** y desaparece de pendientes. Hazlo **solo cuando esté arreglada**."
+                }
+              ],
+              "start": 1
+            },
+            {
+              "id": "im-t3",
+              "type": "text",
+              "md": "### Los demás botones de tu pestaña\n\n- **BUSCAR:** por número de avería, número de máquina o palabras. Desde tu pestaña busca solo en tu centro; desde PENDIENTES o HISTORIAL, en todos.\n- **IMPRIMIR PENDIENTES:** abre la vista previa con las de tu centro.\n- **AÑADIR MÁQUINA / ELIMINAR MÁQUINA:** cuando llega o se retira una. Al eliminarla no se borran sus averías.\n- **Mostrar en la lista:** cambia entre **PENDIENTES** y **REALIZADAS**.\n\nEn **Plazo**, las que salen en rojo como **VENCIDA** han pasado los días previstos para su zona."
+            },
+            {
               "id": "im-completado",
-              "md": "Cuando la incidencia está arreglada pasa a la hoja **COMPLETADO**. En la hoja **TAREAS** están las tareas de mantenimiento de los centros (semanales, mensuales y trimestrales).",
-              "type": "text"
+              "type": "text",
+              "md": "### Las otras pestañas\n\n- **PENDIENTES:** las averías abiertas de todos los centros. Aquí se cambia el **estado** (pendiente de técnico, pieza pedida, garantía, reclamado, en curso) y el **responsable**.\n- **HISTORIAL:** todo lo arreglado. Se rellena solo.\n- **RESUMEN:** abiertas, vencidas y realizadas por centro y zona, y las máquinas que más fallan. Se actualiza solo.\n- **LISTAS:** trabajadores, zonas con su plazo, detalles, estados y responsables. Lo que cambies aquí **se aplica a todos los centros**.\n- **MAQUINAS:** el inventario de máquinas de cada centro.\n\nPara filtrar en PENDIENTES o HISTORIAL sin cambiárselo a los demás: **Vista → Vista de hoja → Nueva**, y luego filtra por centro."
+            },
+            {
+              "id": "im-errores",
+              "type": "callout",
+              "variant": "tip",
+              "title": "Si te equivocas",
+              "md": "- **Apuntada por error:** pestaña **PENDIENTES**, clic en su fila y **ELIMINAR AVERÍA**. Se borra del todo; si está arreglada, usa **MARCAR REALIZADA**.\n- **Cerrada por error:** pestaña **HISTORIAL**, clic en su fila y **REABRIR AVERÍA**."
+            },
+            {
+              "id": "im-no",
+              "type": "callout",
+              "variant": "danger",
+              "title": "No cambies el nombre de las pestañas ni muevas columnas",
+              "md": "Los botones dejarían de funcionar."
             }
           ],
           "children": [],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-23"
         },
         {
           "id": "trabajadores-externos",
@@ -5200,9 +5339,15 @@
     },
     {
       "id": "imagina-sounds",
+      "md": "**A partir de ya:**\n\n- **YouTube o similar:** quitad todas las reproducciones de los **televisores** (Granollers, Blanes y Mataró).\n- **Spotify:** quitadlo y **eliminadlo de los PC**.\n- La música se pone desde la plataforma nueva: [www.imaginasounds.es](https://www.imaginasounds.es). Cada centro entra con **su usuario y contraseña**.\n- Se controla **desde el ordenador conectado a los altavoces**.\n\nMás en [Música del centro](#musica).",
       "date": "2026-12-23",
-      "title": "Importante: fuera Spotify y YouTube, ahora Imagina Sounds",
-      "md": "**A partir de ya:**\n\n- **YouTube o similar:** quitad todas las reproducciones de los **televisores** (Granollers, Blanes y Mataró).\n- **Spotify:** quitadlo y **eliminadlo de los PC**.\n- La música se pone desde la plataforma nueva: [www.imaginasounds.es](https://www.imaginasounds.es). Cada centro entra con **su usuario y contraseña**.\n- Se controla **desde el ordenador conectado a los altavoces**.\n\nMás en [Música del centro](#musica)."
+      "title": "Importante: fuera Spotify y YouTube, ahora Imagina Sounds"
+    },
+    {
+      "id": "mantenimiento-nuevo",
+      "date": "2026-12-23",
+      "title": "Nuevo Excel de mantenimiento",
+      "md": "Las averías se apuntan ahora en **MANTENIMIENTO FIBRA MAX(NUEVO)**, con una pestaña por centro y botones.\n\n- **Ábrelo siempre desde la carpeta del escritorio** (SharePoint FIBRA → FIBRA-TEAM - COMUN RECEPCIONES → COMUN), nunca desde el navegador.\n- **Lo primero:** en la pestaña **LISTAS**, columna **TRABAJADORES**, añadid vuestro nombre y el de todos los trabajadores del centro.\n- Para apuntar una avería: la pestaña de tu centro y **AÑADIR AVERÍA**.\n\nCon **vídeo paso a paso** en [Incidencias de mantenimiento](#incidencias-mantenimiento)."
     }
   ],
   "priceTables": [

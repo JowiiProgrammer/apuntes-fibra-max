@@ -31,6 +31,7 @@ Ver `docs/blueprint.md` para PRD y plan.
 - Los bloques `steps` tienen `start` para continuar la numeración tras una captura.
 - Los bloques `message` son textos para copiar (WhatsApp, email) con botón «Copiar»; los
   `[huecos]` entre corchetes se resaltan para rellenarlos antes de enviar.
+- Los bloques `video` (title, src, note, chapters) muestran un MP4 de `public/videos/`; no se suben desde la web.
 - Los bloques `download` (title, href, note) muestran un botón «Descargar»; los documentos van en
   `public/documentos/` (solo plantillas en blanco, nunca documentos con datos personales).
 - Novedades: array `novedades` del JSON ({id, date AAAA-MM-DD, title, md}). Salen en el botón
@@ -42,4 +43,4 @@ Ver `docs/blueprint.md` para PRD y plan.
 - Texto de UI y contenido en español de España, tuteando.
 - Antes de commitear: `npm run build` sin errores.
 
-Última actualización: 2026-11-26
+Última actualización: 2026-12-23

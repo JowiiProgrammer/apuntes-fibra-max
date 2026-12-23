@@ -1,5 +1,5 @@
 import { AlertTriangle, Check, Copy, Download, FileText, Info, Lightbulb, MessageSquareQuote, MessageSquareText, OctagonAlert, PencilLine } from 'lucide-react'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import type { Block, CalloutVariant } from '../types'
 import { Markdown } from './Markdown'
 import { PriceTableView } from './PriceTable'
@@ -78,6 +78,9 @@ export function BlockView({ block }: { block: Block }) {
         </div>
       )
 
+    case 'video':
+      return <VideoBlock block={block} />
+
     case 'pending':
       return (
         <div className="pending">
@@ -86,6 +89,34 @@ export function BlockView({ block }: { block: Block }) {
         </div>
       )
   }
+}
+
+const mmss = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`
+
+function VideoBlock({ block }: { block: Extract<Block, { type: 'video' }> }) {
+  const ref = useRef<HTMLVideoElement>(null)
+  const jump = (t: number) => {
+    const v = ref.current
+    if (!v) return
+    v.currentTime = t
+    void v.play().catch(() => {})
+    v.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+  }
+  if (!block.src) return null
+  return (
+    <figure className="video">
+      <p className="video__title">{block.title}</p>
+      <video ref={ref} src={block.src} controls playsInline preload="metadata" aria-label={block.title} />
+      {block.note && <figcaption>{block.note}</figcaption>}
+      {!!block.chapters?.length && (
+        <div className="video__chapters">
+          {block.chapters.map((c) => (
+            <button key={c.t} className="chip" onClick={() => jump(c.t)}><b>{mmss(c.t)}</b> {c.label}</button>
+          ))}
+        </div>
+      )}
+    </figure>
+  )
 }
 
 // Los ticks son de uso puntual (repasar el turno): no se guardan.

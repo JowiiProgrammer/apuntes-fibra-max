@@ -334,6 +334,11 @@ kbd {
 .download__title { margin: 0; font-weight: 700; }
 .download__text .small { margin: 2px 0 0; }
 .download .btn { flex: none; text-decoration: none; }
+.video { margin: 0; }
+.video__title { margin: 0 0 8px; font-weight: 700; }
+.video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.video figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.video__chapters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .empty-note { padding: 12px 14px; border-radius: var(--radius-sm); background: var(--bg); color: var(--muted); font-size: 13.5px; }
 
 /* Tabla de precios: mismo lenguaje que el "Resumen del cobro" del Cuadro de mando */
