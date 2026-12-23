@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 171,
+  "version": 172,
   "sections": [
     {
       "id": "tarifas",
@@ -3898,31 +3898,31 @@
           "blocks": [
             {
               "id": "im-donde",
+              "md": "Excel **MANTENIMIENTO FIBRA MAX(NUEVO)**. Desde el escritorio: **SharePoint FIBRA** → **FIBRA-TEAM - COMUN RECEPCIONES** → **COMUN** → **MANTENIMIENTO FIBRA MAX(NUEVO)**. Es el mismo para **todos los centros**.",
               "type": "callout",
-              "variant": "info",
               "title": "Dónde está",
-              "md": "Excel **MANTENIMIENTO FIBRA MAX(NUEVO)**. Desde el escritorio: **SharePoint FIBRA** → **FIBRA-TEAM - COMUN RECEPCIONES** → **COMUN** → **MANTENIMIENTO FIBRA MAX(NUEVO)**. Es el mismo para **todos los centros**."
+              "variant": "info"
             },
             {
               "id": "im-escritorio",
+              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive** (SharePoint FIBRA). **Nunca desde el navegador:** ahí no funcionan los botones.\n\nSi al abrirlo sale una **barra amarilla**, pulsa **Habilitar contenido**.",
               "type": "callout",
-              "variant": "warning",
               "title": "Ábrelo siempre desde la carpeta del escritorio",
-              "md": "Ábrelo con **Excel en el ordenador**, desde la **carpeta del escritorio vinculada al OneDrive** (SharePoint FIBRA). **Nunca desde el navegador:** ahí no funcionan los botones.\n\nSi al abrirlo sale una **barra amarilla**, pulsa **Habilitar contenido**."
+              "variant": "warning"
             },
             {
               "id": "im-nombres",
+              "md": "Antes de apuntar nada, ve a la pestaña **LISTAS** → columna **TRABAJADORES** → **AÑADIR**, escribe **nombre y apellidos** y acepta. Hacedlo con **todos los trabajadores del centro** que no salgan. Así cada uno podrá elegirse en **Quién lo apunta**.",
               "type": "callout",
-              "variant": "danger",
               "title": "Lo primero: añade tu nombre en LISTAS",
-              "md": "Antes de apuntar nada, ve a la pestaña **LISTAS** → columna **TRABAJADORES** → **AÑADIR**, escribe **nombre y apellidos** y acepta. Hacedlo con **todos los trabajadores del centro** que no salgan. Así cada uno podrá elegirse en **Quién lo apunta**."
+              "variant": "danger"
             },
             {
               "id": "im-video",
-              "type": "video",
-              "title": "Vídeo: el Excel de mantenimiento, paso a paso",
               "src": "/videos/mantenimiento-fibra-max.mp4",
               "note": "No tiene sonido: se sigue con los textos. Las averías y los nombres son inventados. Pulsa un tema para ir directo a esa parte.",
+              "type": "video",
+              "title": "Vídeo: el Excel de mantenimiento, paso a paso",
               "chapters": [
                 {
                   "t": 4,
@@ -3992,82 +3992,89 @@
             },
             {
               "id": "im-t1",
-              "type": "text",
-              "md": "### Apuntar una avería"
+              "md": "### Apuntar una avería",
+              "type": "text"
             },
             {
               "id": "im-pasos",
               "type": "steps",
               "items": [
                 {
-                  "title": "Abre la pestaña de tu centro",
-                  "md": "**FORM GRANOLLERS**, **FORM BLANES**, **FORM CABRERA**, **FORM MATARÓ**, **FORM MOLLET** o **FORM PREMIA**. Arriba se apunta y abajo salen las averías de tu centro."
+                  "md": "**FORM GRANOLLERS**, **FORM BLANES**, **FORM CABRERA**, **FORM MATARÓ**, **FORM MOLLET** o **FORM PREMIA**. Arriba se apunta y abajo salen las averías de tu centro.",
+                  "title": "Abre la pestaña de tu centro"
                 },
                 {
-                  "title": "Rellena el formulario",
-                  "md": "- **Zona** y **Detalle**, del desplegable. Los detalles cambian según la zona.\n- **Si es una máquina:** elige su **número** (el de la pegatina) **o su nombre**; con uno basta. Comprueba en **Máquina seleccionada** que es la correcta.\n- **¿Qué pasa?:** explica bien qué pasa y dónde.\n- **Quién lo apunta:** tú.\n- **Fecha:** vacía = hoy.\n- **Estado:** vacío = Pendiente.\n- **Responsable:** opcional, quién se encarga de arreglarlo.\n\nObligatorio: **zona, qué pasa y quién lo apunta**. Si eliges una máquina, la zona se pone sola."
+                  "md": "- **Zona** y **Detalle**, del desplegable. Los detalles cambian según la zona.\n- **Si es una máquina:** elige su **número** (el de la pegatina) **o su nombre**; con uno basta. Comprueba en **Máquina seleccionada** que es la correcta.\n- **¿Qué pasa?:** explica bien qué pasa y dónde.\n- **Quién lo apunta:** tú.\n- **Fecha:** vacía = hoy.\n- **Estado:** vacío = Pendiente.\n- **Responsable:** opcional, quién se encarga de arreglarlo.\n\nObligatorio: **zona, qué pasa y quién lo apunta**. Si eliges una máquina, la zona se pone sola.",
+                  "title": "Rellena el formulario"
                 },
                 {
-                  "title": "Pulsa «AÑADIR AVERÍA» y confirma",
-                  "md": "Se guarda con su número y sale en la lista de abajo."
+                  "md": "Se guarda con su número y sale en la lista de abajo.",
+                  "title": "Pulsa «AÑADIR AVERÍA» y confirma"
                 }
               ],
               "start": 1
             },
             {
-              "id": "im-repetida",
+              "id": "im-sin-numero",
               "type": "callout",
-              "variant": "warning",
+              "variant": "info",
+              "title": "¿La máquina no tiene número? Escribe el nombre a mano",
+              "md": "Pasa en **Mollet** y **Premià**, que todavía no tienen las máquinas en el inventario, y con cualquier máquina sin pegatina.\n\n- Deja vacío **Nº máquina**.\n- Escribe el nombre a mano en **Máquina (o elígela por nombre)**, aunque no salga en el desplegable.\n- Si pone «Sin inventario todavía» o «Esa máquina no está en el inventario», es normal: **se guarda igual**.\n\nEscribid siempre el mismo nombre para la misma máquina. Si hay varias iguales, explicad en **¿Qué pasa?** cuál es y dónde está."
+            },
+            {
+              "id": "im-repetida",
+              "md": "- **SÍ:** es la misma, no se duplica.\n- **NO:** es otra avería, se guarda.\n- **CANCELAR:** vuelves al formulario.",
+              "type": "callout",
               "title": "Si sale «Posible avería repetida», léelo",
-              "md": "- **SÍ:** es la misma, no se duplica.\n- **NO:** es otra avería, se guarda.\n- **CANCELAR:** vuelves al formulario."
+              "variant": "warning"
             },
             {
               "id": "im-t2",
-              "type": "text",
-              "md": "### Marcar una avería como realizada"
+              "md": "### Marcar una avería como realizada",
+              "type": "text"
             },
             {
               "id": "im-cerrar",
               "type": "steps",
               "items": [
                 {
-                  "title": "Haz clic en la fila de la avería",
-                  "md": "En la lista de tu centro."
+                  "md": "En la lista de tu centro.",
+                  "title": "Haz clic en la fila de la avería"
                 },
                 {
-                  "title": "Pulsa «MARCAR REALIZADA»",
-                  "md": "Comprueba el número, escribe **quién la ha reparado** y, si quieres, una **nota de cierre**."
+                  "md": "Comprueba el número, escribe **quién la ha reparado** y, si quieres, una **nota de cierre**.",
+                  "title": "Pulsa «MARCAR REALIZADA»"
                 },
                 {
-                  "title": "Confirma",
-                  "md": "Pasa sola a **HISTORIAL** y desaparece de pendientes. Hazlo **solo cuando esté arreglada**."
+                  "md": "Pasa sola a **HISTORIAL** y desaparece de pendientes. Hazlo **solo cuando esté arreglada**.",
+                  "title": "Confirma"
                 }
               ],
               "start": 1
             },
             {
               "id": "im-t3",
-              "type": "text",
-              "md": "### Los demás botones de tu pestaña\n\n- **BUSCAR:** por número de avería, número de máquina o palabras. Desde tu pestaña busca solo en tu centro; desde PENDIENTES o HISTORIAL, en todos.\n- **IMPRIMIR PENDIENTES:** abre la vista previa con las de tu centro.\n- **AÑADIR MÁQUINA / ELIMINAR MÁQUINA:** cuando llega o se retira una. Al eliminarla no se borran sus averías.\n- **Mostrar en la lista:** cambia entre **PENDIENTES** y **REALIZADAS**.\n\nEn **Plazo**, las que salen en rojo como **VENCIDA** han pasado los días previstos para su zona."
+              "md": "### Los demás botones de tu pestaña\n\n- **BUSCAR:** por número de avería, número de máquina o palabras. Desde tu pestaña busca solo en tu centro; desde PENDIENTES o HISTORIAL, en todos.\n- **IMPRIMIR PENDIENTES:** abre la vista previa con las de tu centro.\n- **AÑADIR MÁQUINA / ELIMINAR MÁQUINA:** cuando llega o se retira una. Al eliminarla no se borran sus averías.\n- **Mostrar en la lista:** cambia entre **PENDIENTES** y **REALIZADAS**.\n\nEn **Plazo**, las que salen en rojo como **VENCIDA** han pasado los días previstos para su zona.",
+              "type": "text"
             },
             {
               "id": "im-completado",
-              "type": "text",
-              "md": "### Las otras pestañas\n\n- **PENDIENTES:** las averías abiertas de todos los centros. Aquí se cambia el **estado** (pendiente de técnico, pieza pedida, garantía, reclamado, en curso) y el **responsable**.\n- **HISTORIAL:** todo lo arreglado. Se rellena solo.\n- **RESUMEN:** abiertas, vencidas y realizadas por centro y zona, y las máquinas que más fallan. Se actualiza solo.\n- **LISTAS:** trabajadores, zonas con su plazo, detalles, estados y responsables. Lo que cambies aquí **se aplica a todos los centros**.\n- **MAQUINAS:** el inventario de máquinas de cada centro.\n\nPara filtrar en PENDIENTES o HISTORIAL sin cambiárselo a los demás: **Vista → Vista de hoja → Nueva**, y luego filtra por centro."
+              "md": "### Las otras pestañas\n\n- **PENDIENTES:** las averías abiertas de todos los centros. Aquí se cambia el **estado** (pendiente de técnico, pieza pedida, garantía, reclamado, en curso) y el **responsable**.\n- **HISTORIAL:** todo lo arreglado. Se rellena solo.\n- **RESUMEN:** abiertas, vencidas y realizadas por centro y zona, y las máquinas que más fallan. Se actualiza solo.\n- **LISTAS:** trabajadores, zonas con su plazo, detalles, estados y responsables. Lo que cambies aquí **se aplica a todos los centros**.\n- **MAQUINAS:** el inventario de máquinas de cada centro.\n\nPara filtrar en PENDIENTES o HISTORIAL sin cambiárselo a los demás: **Vista → Vista de hoja → Nueva**, y luego filtra por centro.",
+              "type": "text"
             },
             {
               "id": "im-errores",
+              "md": "- **Apuntada por error:** pestaña **PENDIENTES**, clic en su fila y **ELIMINAR AVERÍA**. Se borra del todo; si está arreglada, usa **MARCAR REALIZADA**.\n- **Cerrada por error:** pestaña **HISTORIAL**, clic en su fila y **REABRIR AVERÍA**.",
               "type": "callout",
-              "variant": "tip",
               "title": "Si te equivocas",
-              "md": "- **Apuntada por error:** pestaña **PENDIENTES**, clic en su fila y **ELIMINAR AVERÍA**. Se borra del todo; si está arreglada, usa **MARCAR REALIZADA**.\n- **Cerrada por error:** pestaña **HISTORIAL**, clic en su fila y **REABRIR AVERÍA**."
+              "variant": "tip"
             },
             {
               "id": "im-no",
+              "md": "Los botones dejarían de funcionar.",
               "type": "callout",
-              "variant": "danger",
               "title": "No cambies el nombre de las pestañas ni muevas columnas",
-              "md": "Los botones dejarían de funcionar."
+              "variant": "danger"
             }
           ],
           "children": [],
@@ -5345,9 +5352,9 @@
     },
     {
       "id": "mantenimiento-nuevo",
+      "md": "Las averías se apuntan ahora en **MANTENIMIENTO FIBRA MAX(NUEVO)**, con una pestaña por centro y botones.\n\n- **Ábrelo siempre desde la carpeta del escritorio** (SharePoint FIBRA → FIBRA-TEAM - COMUN RECEPCIONES → COMUN), nunca desde el navegador.\n- **Lo primero:** en la pestaña **LISTAS**, columna **TRABAJADORES**, añadid vuestro nombre y el de todos los trabajadores del centro.\n- Para apuntar una avería: la pestaña de tu centro y **AÑADIR AVERÍA**.\n- **Si la máquina no tiene número** (Mollet, Premià o sin pegatina): escribid su nombre a mano.\n\nCon **vídeo paso a paso** en [Incidencias de mantenimiento](#incidencias-mantenimiento).",
       "date": "2026-12-23",
-      "title": "Nuevo Excel de mantenimiento",
-      "md": "Las averías se apuntan ahora en **MANTENIMIENTO FIBRA MAX(NUEVO)**, con una pestaña por centro y botones.\n\n- **Ábrelo siempre desde la carpeta del escritorio** (SharePoint FIBRA → FIBRA-TEAM - COMUN RECEPCIONES → COMUN), nunca desde el navegador.\n- **Lo primero:** en la pestaña **LISTAS**, columna **TRABAJADORES**, añadid vuestro nombre y el de todos los trabajadores del centro.\n- Para apuntar una avería: la pestaña de tu centro y **AÑADIR AVERÍA**.\n\nCon **vídeo paso a paso** en [Incidencias de mantenimiento](#incidencias-mantenimiento)."
+      "title": "Nuevo Excel de mantenimiento"
     }
   ],
   "priceTables": [
