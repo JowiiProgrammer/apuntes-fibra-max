@@ -1,6 +1,6 @@
 {
   "title": "Apuntes de Recepción",
-  "version": 169,
+  "version": 170,
   "sections": [
     {
       "id": "tarifas",
@@ -2729,71 +2729,51 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "id": "musica-spotify",
+      "id": "musica",
+      "lead": "La música se pone desde Imagina Sounds. Ya no se usa Spotify ni YouTube.",
       "group": "Operativa",
-      "title": "Música: no se escucha (Spotify)",
-      "lead": "Si en la sala no suena la música, revisa que Spotify esté conectado al dispositivo de audio del centro.",
-      "updatedAt": "2026-12-21",
-      "children": [],
+      "title": "Música del centro (Imagina Sounds)",
       "blocks": [
         {
-          "id": "ms-info",
+          "id": "mu-prohibido",
           "type": "callout",
-          "variant": "info",
-          "title": "Cada centro tiene su dispositivo",
-          "md": "La música sale por el **dispositivo de audio del centro**, no por el ordenador. Cada centro tiene el suyo. En **Granollers** es **GRNLL-AUDIO**."
+          "variant": "danger",
+          "title": "Ni Spotify ni YouTube",
+          "md": "- **Spotify:** hay que **quitarlo y eliminarlo de los PC**.\n- **YouTube o similar:** hay que **quitar todas las reproducciones de los televisores** en los centros que los tienen (**Granollers, Blanes y Mataró**)."
         },
         {
-          "id": "ms-pasos",
+          "id": "mu-pasos",
           "type": "steps",
           "start": 1,
           "items": [
             {
-              "title": "Abre «Conectar a un dispositivo»",
-              "md": "En Spotify, abajo a la derecha, pulsa el icono de **conectar a un dispositivo** (**1**). Se abre el panel **Connect**."
+              "title": "Ve al ordenador de los altavoces",
+              "md": "La música se controla **desde el ordenador que está conectado a los altavoces**, no desde otro."
             },
             {
-              "title": "Comprueba el dispositivo",
-              "md": "Arriba tiene que salir **en verde** el dispositivo del centro: en Granollers, **GRNLL-AUDIO** (**2**).\n\nSi está sonando en **Este ordenador** o en otro dispositivo, pulsa **GRNLL-AUDIO** para pasar la música ahí."
+              "title": "Entra en Imagina Sounds",
+              "md": "Abre [www.imaginasounds.es](https://www.imaginasounds.es) en el navegador."
+            },
+            {
+              "title": "Inicia sesión con la cuenta de tu centro",
+              "md": "Cada centro tiene **su propio usuario y contraseña**. Usa siempre los del tuyo."
+            },
+            {
+              "title": "Pon la música",
+              "md": "Dale a reproducir y comprueba que **suena en la sala**."
             }
           ]
         },
         {
-          "id": "ms-shot",
-          "type": "screenshot",
-          "src": "/capturas/spotify-connect-granollers.png",
-          "alt": "Spotify, panel Connect con el dispositivo GRNLL-AUDIO seleccionado",
-          "caption": "Icono de conectar a un dispositivo (1) y GRNLL-AUDIO seleccionado, en verde (2).",
-          "annotations": [
-            {
-              "kind": "box",
-              "x": 45.4,
-              "y": 88.3,
-              "w": 7.4,
-              "h": 10.5
-            },
-            {
-              "kind": "marker",
-              "n": 1,
-              "x": 49,
-              "y": 81
-            },
-            {
-              "kind": "box",
-              "x": 4,
-              "y": 21.5,
-              "w": 92,
-              "h": 12.5
-            },
-            {
-              "kind": "marker",
-              "n": 2,
-              "x": 60,
-              "y": 16
-            }
-          ]
+          "id": "mu-claves",
+          "type": "callout",
+          "variant": "info",
+          "title": "Usuario y contraseña",
+          "md": "No se ponen aquí porque esta web es **pública**. Si no los tienes, pídeselos a **Joel**."
         }
-      ]
+      ],
+      "children": [],
+      "updatedAt": "2026-12-23"
     },
     {
       "id": "stock",
@@ -3999,7 +3979,7 @@
               "type": "steps",
               "items": [
                 {
-                  "md": "- **Abre el centro:** abre las puertas y desactiva la alarma.\n- **Pon el centro en marcha:** enciende los cuadros de luces.\n- **Ficha:** haz el fichaje de entrada.\n- **Pon la música:** enciende el equipo de música.\n- **Prepara recepción:** enciende el ordenador y deja el puesto listo.",
+                  "md": "- **Abre el centro:** abre las puertas y desactiva la alarma.\n- **Pon el centro en marcha:** enciende los cuadros de luces.\n- **Ficha:** haz el fichaje de entrada.\n- **Pon la música:** enciende el equipo de música y ponla desde [Imagina Sounds](#musica).\n- **Prepara recepción:** enciende el ordenador y deja el puesto listo.",
                   "title": "Al llegar al centro"
                 },
                 {
@@ -5214,10 +5194,15 @@
     },
     {
       "id": "musica-spotify",
+      "md": "**Ya no se usa Spotify.** Ahora la música se pone desde Imagina Sounds: [Música del centro](#musica).",
       "date": "2026-12-21",
-      "title": "Si no se escucha la música (Spotify)",
-      "md": "Si en la sala no suena la música, revisa en Spotify que esté **conectado al dispositivo del centro**: abajo a la derecha, icono de **conectar a un dispositivo**, y que salga **en verde** el del centro (en Granollers, **GRNLL-AUDIO**).\n\nMás en [Música: no se escucha](#musica-spotify).",
-      "image": "/capturas/spotify-connect-granollers.png"
+      "title": "Si no se escucha la música (Spotify) · ya no se usa"
+    },
+    {
+      "id": "imagina-sounds",
+      "date": "2026-12-23",
+      "title": "Importante: fuera Spotify y YouTube, ahora Imagina Sounds",
+      "md": "**A partir de ya:**\n\n- **YouTube o similar:** quitad todas las reproducciones de los **televisores** (Granollers, Blanes y Mataró).\n- **Spotify:** quitadlo y **eliminadlo de los PC**.\n- La música se pone desde la plataforma nueva: [www.imaginasounds.es](https://www.imaginasounds.es). Cada centro entra con **su usuario y contraseña**.\n- Se controla **desde el ordenador conectado a los altavoces**.\n\nMás en [Música del centro](#musica)."
     }
   ],
   "priceTables": [
